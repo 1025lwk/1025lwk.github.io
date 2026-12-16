@@ -1,0 +1,334 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><title>（1）简单问题建模 | 1025's Blog</title><meta name="author" content="1025"><meta name="copyright" content="1025"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="问题建模就是将题目描述的现实情景或抽象规则，转换成计算机能够处理和计算的形式。它是在阅读完题目后、动手写代码前最关键的一…"><meta property="og:type" content="article"><meta property="og:title" content="（1）简单问题建模"><meta property="og:url" content="https://lwkblog.github.io/course/csp-semifinal/023/index.html"><meta property="og:site_name" content="1025&#39;s Blog"><meta property="og:description" content="问题建模就是将题目描述的现实情景或抽象规则，转换成计算机能够处理和计算的形式。它是在阅读完题目后、动手写代码前最关键的一…"><meta property="og:locale" content="zh_CN"><meta property="og:image" content="https://lwkblog.github.io/img/posts/csp-j1.jpg"><meta property="article:published_time" content="2026-12-16T03:26:00.000Z"><meta property="article:modified_time" content="2026-12-16T15:13:47.310Z"><meta property="article:author" content="1025"><meta property="article:tag" content="CSP-J&#x2F;S"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://lwkblog.github.io/img/posts/csp-j1.jpg"><link rel="shortcut icon" href="https://www.logosc.cn/oss/icons/2022/05/27/nOPDe9rUUvMC63B.png"><link rel="canonical" href="https://lwkblog.github.io/course/csp-semifinal/023/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"><link rel="preconnect" href="//fonts.googleapis.com" crossorigin=""><link rel="preconnect" href="//busuanzi.ibruce.info"><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="/fontawesome/css/all.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="/css/vendor/fancybox.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Titillium+Web&amp;display=swap" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = { 
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.xml","preload":false,"languages":{"hits_empty":"找不到您查询的内容：${query}"}},
+  translate: undefined,
+  noticeOutdate: undefined,
+  highlight: {"plugin":"highlighjs","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false},
+  copy: {
+    success: '复制成功',
+    error: '复制错误',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '天',
+  date_suffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: {"limitCount":50,"languages":{"author":"作者: 1025","link":"链接: ","source":"来源: 1025's Blog","info":"著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。"}},
+  lightbox: 'fancybox',
+  Snackbar: undefined,
+  source: {
+    justifiedGallery: {
+      js: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.js',
+      css: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.css'
+    }
+  },
+  isPhotoFigcaption: true,
+  islazyload: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  }
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '（1）简单问题建模',
+  isPost: true,
+  isHome: false,
+  isHighlightShrink: false,
+  isToc: true,
+  postUpdate: '2026-12-16 23:13:47'
+}</script><noscript><style type="text/css">#nav {
+    opacity: 1
+  }
+  .justified-gallery img {
+    opacity: 1
+  }
+
+  #recent-posts time,
+  #post-meta time {
+    display: inline !important
+  }</style></noscript><script>(win=>{
+    win.saveToLocal = {
+      set: function setWithExpiry(key, value, ttl) {
+        if (ttl === 0) return
+        const now = new Date()
+        const expiryDay = ttl * 86400000
+        const item = {
+          value: value,
+          expiry: now.getTime() + expiryDay,
+        }
+        localStorage.setItem(key, JSON.stringify(item))
+      },
+
+      get: function getWithExpiry(key) {
+        const itemStr = localStorage.getItem(key)
+
+        if (!itemStr) {
+          return undefined
+        }
+        const item = JSON.parse(itemStr)
+        const now = new Date()
+
+        if (now.getTime() > item.expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return item.value
+      }
+    }
+  
+    win.getScript = url => new Promise((resolve, reject) => {
+      const script = document.createElement('script')
+      script.src = url
+      script.async = true
+      script.onerror = reject
+      script.onload = script.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        script.onload = script.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(script)
+    })
+  
+    win.getCSS = url => new Promise((resolve, reject) => {
+      const link = document.createElement('link')
+      link.rel = 'stylesheet'
+      link.href = url
+      link.onload = () => resolve()
+      link.onerror = () => reject()
+      document.head.appendChild(link)
+    })
+  
+      win.activateDarkMode = function () {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      win.activateLightMode = function () {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+      const t = saveToLocal.get('theme')
+    
+          if (t === 'dark') activateDarkMode()
+          else if (t === 'light') activateLightMode()
+        
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        if (asideStatus === 'hide') {
+          document.documentElement.classList.add('hide-aside')
+        } else {
+          document.documentElement.classList.remove('hide-aside')
+        }
+      }
+    
+    const detectApple = () => {
+      if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+    })(window)</script><meta name="generator" content="Hexo 5.4.2"></head><body><div id="loading-box"><div class="loading-left-bg"></div><div class="loading-right-bg"></div><div class="spinner-box"><div class="configure-border-1"><div class="configure-core"></div></div><div class="configure-border-2"><div class="configure-core"></div></div><div class="loading-word">加载中...</div></div></div><script>const preloader = {
+  endLoading: () => {
+    document.body.style.overflow = 'auto';
+    document.getElementById('loading-box').classList.add("loaded")
+  },
+  initLoading: () => {
+    document.body.style.overflow = '';
+    document.getElementById('loading-box').classList.remove("loaded")
+
+  }
+}
+window.addEventListener('load',()=> { preloader.endLoading() })
+
+if (true) {
+  document.addEventListener('pjax:send', () => { preloader.initLoading() })
+  document.addEventListener('pjax:complete', () => { preloader.endLoading() })
+}</script><div id="web_bg"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img is-center"><img src="https://pic1.zhimg.com/50/v2-530bac941983a6aae866ab34b6290be2_720w.jpg?source=1940ef5c" onerror="onerror=null;src='/img/friend_404.gif'" alt="avatar"></div><div class="sidebar-site-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">492</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">10</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">98</div></a></div><hr><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page group hide" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> List</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/pictures/"><i class="fa-fw fas fa-images"></i><span> Gallery</span></a></li><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> Music</span></a></li><li><a class="site-page child" href="/movie/"><i class="fa-fw fas fa-video"></i><span> Movie</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url('/img/posts/csp-j1.jpg')"><nav id="nav"><span id="blog-info"><a href="/" title="1025's Blog"><img class="site-icon" src="/img/friend_404.gif"><span class="site-name">1025's Blog</span></a></span><div id="menus"><div id="search-button"><a class="site-page social-icon search" href="javascript:void(0);"><i class="fas fa-search fa-fw"></i><span> 搜索</span></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page group hide" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> List</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/pictures/"><i class="fa-fw fas fa-images"></i><span> Gallery</span></a></li><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> Music</span></a></li><li><a class="site-page child" href="/movie/"><i class="fa-fw fas fa-video"></i><span> Movie</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div><div id="toggle-menu"><a class="site-page" href="javascript:void(0);"><i class="fas fa-bars fa-fw"></i></a></div></div></nav><div id="post-info"><h1 class="post-title">（1）简单问题建模</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-12-16T03:26:00.000Z" title="发表于 2026-12-16 11:26:00">2026-12-16</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-16T15:13:47.310Z" title="更新于 2026-12-16 23:13:47">2026-12-16</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/CSP-J-S%E5%A4%8D%E8%B5%9B%E7%9F%A5%E8%AF%86%E7%82%B9%E5%A4%A7%E5%85%A8%EF%BC%88md%EF%BC%89/">CSP-J-S复赛知识点大全（md）</a><i class="fas fa-angle-right post-meta-separator"></i><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/CSP-J-S%E5%A4%8D%E8%B5%9B%E7%9F%A5%E8%AF%86%E7%82%B9%E5%A4%A7%E5%85%A8%EF%BC%88md%EF%BC%89/%EF%BC%884%EF%BC%89%E7%BB%BC%E5%90%88%E5%BA%94%E7%94%A8/">（4）综合应用</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">字数总计:</span><span class="word-count">2.5k</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">阅读时长:</span><span>7分钟</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" data-flag-title="（1）简单问题建模"><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">阅读量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="post-content" id="article-container"><blockquote><p><strong>考试定位</strong>：简单问题建模是 CSP‑J 复赛（第二轮认证）<strong>贯穿所有题目的核心能力</strong>。它不单独成为一道题，但每一道题都要求选手将题目描述的实际问题转化为计算机可解的模型。能否快速、准确地将问题抽象为<strong>数据结构、图论、数学公式或搜索状态</strong>，直接决定了后续算法选择的正确性和代码实现的难度。在近年的复赛中，建模能力在“网络连接”、“表达式”、“公路”、“地图探险”等题中体现得淋漓尽致。掌握常见的建模方法，意味着你能够将陌生的题目映射到熟悉的模型上，大幅降低解题难度，是冲击高分不可或缺的思维技能。</p></blockquote><h3 id="一、什么是问题建模">一、什么是问题建模</h3><p>问题建模就是将题目描述的<strong>现实情景</strong>或<strong>抽象规则</strong>，转换成计算机能够处理和计算的形式。它是在阅读完题目后、动手写代码前最关键的一步。一个好的模型应该：</p><ul><li><strong>准确</strong>：无歧义地反映原题的所有约束和目标。</li><li><strong>简洁</strong>：能用基本的数据结构或算法清晰表达。</li><li><strong>可解</strong>：能够在题目限定的时间和空间内求解。</li></ul><p><strong>建模的核心任务</strong>：</p><ol><li>识别问题中的<strong>实体</strong>和<strong>关系</strong>，将实体抽象为<strong>变量、结点、状态</strong>，将关系抽象为<strong>边、转移、运算</strong>。</li><li>确定问题的<strong>目标</strong>，将其量化为求极值、判断可行性、计数、构造方案等。</li><li>选择或设计合适的<strong>算法或数据结构</strong>来处理模型。</li></ol><hr><h3 id="二、复赛中高频建模类型">二、复赛中高频建模类型</h3><h4 id="2-1-图论建模">2.1 图论建模</h4><p>将问题中的<strong>对象及对象之间的联系</strong>用点（顶点）和边来表示。</p><table><thead><tr><th style="text-align:left">问题情景</th><th style="text-align:left">建模方式</th><th style="text-align:left">典型算法</th></tr></thead><tbody><tr><td style="text-align:left">城市路线、朋友关系</td><td style="text-align:left">点=地点/人，边=道路/关系</td><td style="text-align:left">BFS 最短路、DFS 连通性</td></tr><tr><td style="text-align:left">任务依赖、课程先修</td><td style="text-align:left">有向边表示先后关系</td><td style="text-align:left">拓扑排序</td></tr><tr><td style="text-align:left">信息传递、循环依赖</td><td style="text-align:left">每个点出度为1，寻找最小环</td><td style="text-align:left">DFS 时间戳，并查集</td></tr><tr><td style="text-align:left">网络连接、服务映射</td><td style="text-align:left">点=计算机，边=连接请求</td><td style="text-align:left">哈希映射模拟</td></tr></tbody></table><blockquote><p><strong>真题示例</strong>：P7911 网络连接（服务机与客户机的映射建模），P2661 信息传递（最小环建模），P11228 地图探险（网格图 BFS）。</p></blockquote><h4 id="2-2-数学建模">2.2 数学建模</h4><p>将问题描述转化为<strong>数学表达式、方程或不等式</strong>，直接计算或推导规律。</p><table><thead><tr><th style="text-align:left">问题情景</th><th style="text-align:left">建模方式</th><th style="text-align:left">典型算法</th></tr></thead><tbody><tr><td style="text-align:left">求解满足条件的整数</td><td style="text-align:left">建立方程，化简，枚举或二分</td><td style="text-align:left">解二元二次方程（P8814 解密）</td></tr><tr><td style="text-align:left">求最优策略/极值</td><td style="text-align:left">转化为数学函数或贪心条件</td><td style="text-align:left">取模最大值规律（P7909 分糖果）</td></tr><tr><td style="text-align:left">拆分数字、进制转换</td><td style="text-align:left">将整数按位权展开，幂次枚举</td><td style="text-align:left">枚举 2 的幂次（P7071 拆分）</td></tr><tr><td style="text-align:left">日期、时间计算</td><td style="text-align:left">统一为时间戳或整数偏移</td><td style="text-align:left">循环进位模拟（P1024 回文日期）</td></tr></tbody></table><blockquote><p><strong>真题示例</strong>：P8814 解密（数学方程），P7909 分糖果（取模规律），P7071 优秀的拆分（二进制分解）。</p></blockquote><h4 id="2-3-状态空间建模（搜索模型）">2.3 状态空间建模（搜索模型）</h4><p>将问题的每一种局面定义为一个<strong>状态</strong>，状态之间的合法变化定义为<strong>转移</strong>，然后使用搜索算法在状态空间中求解。</p><table><thead><tr><th style="text-align:left">问题情景</th><th style="text-align:left">建模方式</th><th style="text-align:left">典型算法</th></tr></thead><tbody><tr><td style="text-align:left">迷宫、棋盘行走</td><td style="text-align:left">状态=当前位置，转移=方向移动</td><td style="text-align:left">BFS/DFS + 方向数组</td></tr><tr><td style="text-align:left">容器倒水、过河问题</td><td style="text-align:left">状态=各容器水量/位置，转移=操作</td><td style="text-align:left">BFS + 去重（哈希表/集合）</td></tr><tr><td style="text-align:left">字符串变换、密码锁</td><td style="text-align:left">状态=字符串或数字序列，转移=允许的变换</td><td style="text-align:left">BFS + 去重</td></tr><tr><td style="text-align:left">灯开关、翻硬币</td><td style="text-align:left">状态=二进制序列，转移=按规则翻转</td><td style="text-align:left">BFS/DFS + 二进制位运算</td></tr></tbody></table><blockquote><p><strong>真题示例</strong>：P1032 字串变换（字符串状态 BFS），P1135 奇怪的电梯（电梯楼层 BFS），P1605 迷宫（网格 DFS）。</p></blockquote><h4 id="2-4-数据结构建模">2.4 数据结构建模</h4><p>利用栈、队列、集合、映射等标准数据结构，直接模拟题目规定的操作流程或关系。</p><table><thead><tr><th style="text-align:left">问题情景</th><th style="text-align:left">建模方式</th><th style="text-align:left">典型数据结构</th></tr></thead><tbody><tr><td style="text-align:left">括号匹配、表达式求值</td><td style="text-align:left">操作数/运算符的入出栈</td><td style="text-align:left">栈 (<code>stack</code>)</td></tr><tr><td style="text-align:left">排队叫号、缓冲处理</td><td style="text-align:left">先入先出的等待队列</td><td style="text-align:left">队列 (<code>queue</code>)</td></tr><tr><td style="text-align:left">文件目录、组织结构</td><td style="text-align:left">树形结构，父结点与子结点</td><td style="text-align:left">树 (邻接表存储)</td></tr><tr><td style="text-align:left">去重、计数、映射</td><td style="text-align:left">键值对存储，快速查找</td><td style="text-align:left">哈希表 (<code>unordered_set/map</code>)</td></tr><tr><td style="text-align:left">时间窗口内过期淘汰</td><td style="text-align:left">维护有效期内的对象</td><td style="text-align:left">队列/双指针 + 过期弹出</td></tr></tbody></table><blockquote><p><strong>真题示例</strong>：P7073 表达式（后缀表达式栈模型），P5661 公交换乘（时间窗口队列），P11227 扑克牌（哈希集合去重）。</p></blockquote><h4 id="2-5-计数与组合建模">2.5 计数与组合建模</h4><p>将问题中的方案、排列、选择等转化为<strong>排列组合公式</strong>或<strong>动态规划计数</strong>。</p><table><thead><tr><th style="text-align:left">问题情景</th><th style="text-align:left">建模方式</th><th style="text-align:left">典型方法</th></tr></thead><tbody><tr><td style="text-align:left">路径条数、走法计数</td><td style="text-align:left">递推式 <code>dp[i][j] = dp[i-1][j] + dp[i][j-1]</code></td><td style="text-align:left">DP / 杨辉三角组合数</td></tr><tr><td style="text-align:left">分配、分组、选数</td><td style="text-align:left">物品选与不选，子集枚举</td><td style="text-align:left">背包 DP 求方案数</td></tr><tr><td style="text-align:left">全排列/组合构造</td><td style="text-align:left">枚举所有顺序，DFS 回溯</td><td style="text-align:left">搜索 + 剪枝</td></tr></tbody></table><blockquote><p><strong>真题示例</strong>：P1002 过河卒（路径计数 DP），P1164 小A点菜（背包方案计数），P1706 全排列问题（排列枚举）。</p></blockquote><hr><h3 id="三、建模的通用思路">三、建模的通用思路</h3><ol><li><strong>提取关键实体</strong>：题目中哪些是“对象”？人、城市、字符串、时间点、数字等。</li><li><strong>识别关系与约束</strong>：它们之间有什么联系？“距离”、“大小”、“依赖”、“包含”等。</li><li><strong>确定目标</strong>：我们需要求什么？最大值？最小步数？所有方案？可行性？</li><li><strong>匹配已知模型</strong>：这个模式我见过吗？是否类似某道做过的题？属于上面哪种类型？</li><li><strong>设计算法流程</strong>：确定了模型后，选择相应的算法并设计步骤。</li><li><strong>验证边界</strong>：极端情况（n=1、空数据、最大值）下模型是否依然成立？</li></ol><hr><h3 id="四、真题练习">四、真题练习</h3><h4 id="4-1-主要练习平台">4.1 主要练习平台</h4><table><thead><tr><th style="text-align:left">资源</th><th style="text-align:left">链接/编号</th></tr></thead><tbody><tr><td style="text-align:left"><strong>洛谷 CSP‑J 历年复赛真题</strong></td><td style="text-align:left"><code>https://www.luogu.com.cn/problem/list?tag=344</code></td></tr><tr><td style="text-align:left"><strong>洛谷 CSP‑J 真题题单</strong></td><td style="text-align:left"><code>https://www.luogu.com.cn/training/527071</code></td></tr><tr><td style="text-align:left"><strong>洛谷官方题单：入门与基础</strong></td><td style="text-align:left"><code>https://www.luogu.com.cn/training/100</code></td></tr><tr><td style="text-align:left"><strong>牛客网 CSP‑J 复赛真题</strong></td><td style="text-align:left"><code>https://ac.nowcoder.com/acm/skill/detail/noip-pj/1279</code></td></tr></tbody></table><h4 id="4-2-典型真题示例（按建模类型）">4.2 典型真题示例（按建模类型）</h4><h5 id="📌-图论建模">📌 图论建模</h5><blockquote><p><strong>【CSP‑J 2024】地图探险</strong> (P11228)<br>考察：二维网格中的最短路径，建模为无权图上的 BFS。<br>练习链接：<code>https://www.luogu.com.cn/problem/P11228</code></p></blockquote><blockquote><p><strong>【洛谷 P2661】信息传递</strong> (NOIP 2015)<br>考察：有向图找最小环，建模为找图中最短的环长度。<br>练习链接：<code>https://www.luogu.com.cn/problem/P2661</code></p></blockquote><h5 id="📌-数学建模">📌 数学建模</h5><blockquote><p><strong>【CSP‑J 2022】解密</strong> (P8814)<br>考察：二元二次方程组，通过数学推导降次，然后枚举或二分。<br>练习链接：<code>https://www.luogu.com.cn/problem/P8814</code></p></blockquote><blockquote><p><strong>【CSP‑J 2021】分糖果</strong> (P7909)<br>考察：求区间内 k mod n 的最大值，建模为数学规律找最优 k。<br>练习链接：<code>https://www.luogu.com.cn/problem/P7909</code></p></blockquote><h5 id="📌-状态空间建模（搜索）">📌 状态空间建模（搜索）</h5><blockquote><p><strong>【CSP‑J 2020】表达式</strong> (P7073)<br>考察：后缀逻辑表达式求值，建模为表达式树 + DFS 递归计算。<br>练习链接：<code>https://www.luogu.com.cn/problem/P7073</code></p></blockquote><blockquote><p><strong>【洛谷 P1032】字串变换</strong><br>考察：字符串变换的最少步数，建模为字符串状态 BFS。<br>练习链接：<code>https://www.luogu.com.cn/problem/P1032</code></p></blockquote><h5 id="📌-数据结构建模">📌 数据结构建模</h5><blockquote><p><strong>【CSP‑J 2021】网络连接</strong> (P7911)<br>考察：判断地址合法性、建立服务机地址映射，建模为字符串解析 + 哈希表。<br>练习链接：<code>https://www.luogu.com.cn/problem/P7911</code></p></blockquote><blockquote><p><strong>【CSP‑J 2019】公交换乘</strong> (P5661)<br>考察：地铁赠票的过期与使用，建模为带时间窗口的队列/双指针。<br>练习链接：<code>https://www.luogu.com.cn/problem/P5661</code></p></blockquote><h5 id="📌-计数与组合建模">📌 计数与组合建模</h5><blockquote><p><strong>【NOIP 2002】过河卒</strong> (P1002)<br>考察：网格路径计数，建模为二维 DP 递推，处理障碍。<br>练习链接：<code>https://www.luogu.com.cn/problem/P1002</code></p></blockquote><blockquote><p><strong>【洛谷 P1164】小A点菜</strong><br>考察：刚好花完钱的点菜方案数，建模为 01 背包计数问题。<br>练习链接：<code>https://www.luogu.com.cn/problem/P1164</code></p></blockquote><h4 id="4-3-知识点分类真题索引">4.3 知识点分类真题索引</h4><table><thead><tr><th style="text-align:left">建模类型</th><th style="text-align:left">典型真题 (洛谷题号)</th><th style="text-align:left">核心模型</th></tr></thead><tbody><tr><td style="text-align:left">图论建模</td><td style="text-align:left">P11228 地图探险, P2661 信息传递</td><td style="text-align:left">网格图 BFS，有向图最小环</td></tr><tr><td style="text-align:left">数学建模</td><td style="text-align:left">P8814 解密, P7909 分糖果</td><td style="text-align:left">方程化简，取模规律</td></tr><tr><td style="text-align:left">状态搜索建模</td><td style="text-align:left">P7073 表达式, P1032 字串变换</td><td style="text-align:left">表达式树 DFS，字符串 BFS</td></tr><tr><td style="text-align:left">数据结构建模</td><td style="text-align:left">P7911 网络连接, P5661 公交换乘</td><td style="text-align:left">哈希映射，时间窗口队列</td></tr><tr><td style="text-align:left">计数组合建模</td><td style="text-align:left">P1002 过河卒, P1164 小A点菜</td><td style="text-align:left">路径 DP 计数，背包方案数</td></tr></tbody></table><blockquote><p><strong>备考建议</strong>：建模能力来源于大量题型的积累与反思。在复赛准备中，不能只追求做题数量，更要<strong>每做完一道题都总结它是如何建模的</strong>。重点做到：</p><ol><li><strong>读完题后，先在草稿纸上画出题目隐含的“点”和“边”，或写出数学关系式</strong>，然后再看代码。</li><li><strong>养成“模式识别”的习惯</strong>：这道题和我之前做过的哪道题像？用了什么算法？为什么？</li><li><strong>对于BFS题目，明确状态的定义和转移条件</strong>；对于DP题目，明确状态和转移方程；对于图论题，明确结点和边。</li><li><strong>多练习上述经典真题</strong>，尤其是同一年份的题目组合，体会不同建模方法在同一张卷子中的呈现。</li><li><strong>遇到不会的题，不要直接看题解，先思考10分钟可能的建模方向</strong>，哪怕不完全正确，也锻炼了自己的抽象能力。长此以往，建模将成为你的本能反应。</li></ol></blockquote><hr></article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta">文章作者: </span><span class="post-copyright-info"><a href="https://lwkblog.github.io">1025</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta">文章链接: </span><span class="post-copyright-info"><a href="https://lwkblog.github.io/course/csp-semifinal/023/">https://lwkblog.github.io/course/csp-semifinal/023/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta">版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来自 <a href="https://lwkblog.github.io" target="_blank">1025's Blog</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/CSP-J-S/">CSP-J/S</a></div><div class="post_share"><div class="social-share" data-image="/img/posts/csp-j1.jpg" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="/css/vendor/share.min.css" media="print" onload="this.media='all'"><script src="/js/vendor/social-share.min.js" defer></script></div></div><div class="post-reward"><div class="reward-button"><i class="fas fa-qrcode"></i> 打赏</div><div class="reward-main"><ul class="reward-all"><li class="reward-item"><a href="/img/wechat.jpg" target="_blank"><img class="post-qr-code-img" src="/img/wechat.jpg" alt="wechat"></a><div class="post-qr-code-desc">wechat</div></li></ul></div></div><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><div><a href="/course/csp-j-prelim-training/001/" title="提高模拟卷2"><img class="cover" src="/img/posts/csp-j1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">提高模拟卷2</div></div></a></div><div><a href="/course/csp-j-prelim-training/003/" title="提高组答案2(1)"><img class="cover" src="/img/posts/csp-j1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">提高组答案2(1)</div></div></a></div><div><a href="/course/csp-j-prelim-training/002/" title="提高模拟卷3"><img class="cover" src="/img/posts/csp-j1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">提高模拟卷3</div></div></a></div><div><a href="/course/csp-j-prelim-training/005/" title="普及模拟卷5"><img class="cover" src="/img/posts/csp-j1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">普及模拟卷5</div></div></a></div><div><a href="/course/csp-j-prelim-training/004/" title="提高组答案3(1)"><img class="cover" src="/img/posts/csp-j1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">提高组答案3(1)</div></div></a></div><div><a href="/course/csp-j-prelim-training/006/" title="普及组模拟卷7"><img class="cover" src="/img/posts/csp-j1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">普及组模拟卷7</div></div></a></div></div></div><hr><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div><div id="comment-switch"><span class="first-comment">Valine</span><span class="switch-btn"></span><span class="second-comment">Disqus</span></div></div><div class="comment-wrap"><div><div class="vcomment" id="vcomment"></div></div><div><div id="disqus_thread"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info"><div class="is-center"><div class="avatar-img"><img src="https://pic1.zhimg.com/50/v2-530bac941983a6aae866ab34b6290be2_720w.jpg?source=1940ef5c" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"></div><div class="author-info__name">1025</div><div class="author-info__description"></div></div><div class="card-info-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">492</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">10</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">98</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://codeforces.com/profile/2607563994"><i class="fa-solid fa-code-compare"></i><span>MyCodeforces</span></a><div class="card-info-social-icons is-center"><a class="social-icon" href="https://github.com/1025lwk/1025lwk.github.io" target="_blank" title="My GitHub"><i class="fa-brands fa-git-alt"></i></a><a class="social-icon" href="https://atcoder.jp/users/1025hl" target="_blank" title="MyAtcoder"><i class="fa-solid fa-font"></i></a><a class="social-icon" href="https://www.luogu.com.cn/training/169412" target="_blank" title="Practice"><i class="fa-solid fa-poo"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">欢迎来到我的博客，这里是我的世界~Hi~ o(*￣▽￣*)ブ</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E4%BB%80%E4%B9%88%E6%98%AF%E9%97%AE%E9%A2%98%E5%BB%BA%E6%A8%A1"><span class="toc-number">1.</span> <span class="toc-text">一、什么是问题建模</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E5%A4%8D%E8%B5%9B%E4%B8%AD%E9%AB%98%E9%A2%91%E5%BB%BA%E6%A8%A1%E7%B1%BB%E5%9E%8B"><span class="toc-number">2.</span> <span class="toc-text">二、复赛中高频建模类型</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#2-1-%E5%9B%BE%E8%AE%BA%E5%BB%BA%E6%A8%A1"><span class="toc-number">2.1.</span> <span class="toc-text">2.1 图论建模</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#2-2-%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1"><span class="toc-number">2.2.</span> <span class="toc-text">2.2 数学建模</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#2-3-%E7%8A%B6%E6%80%81%E7%A9%BA%E9%97%B4%E5%BB%BA%E6%A8%A1%EF%BC%88%E6%90%9C%E7%B4%A2%E6%A8%A1%E5%9E%8B%EF%BC%89"><span class="toc-number">2.3.</span> <span class="toc-text">2.3 状态空间建模（搜索模型）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#2-4-%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%BB%BA%E6%A8%A1"><span class="toc-number">2.4.</span> <span class="toc-text">2.4 数据结构建模</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#2-5-%E8%AE%A1%E6%95%B0%E4%B8%8E%E7%BB%84%E5%90%88%E5%BB%BA%E6%A8%A1"><span class="toc-number">2.5.</span> <span class="toc-text">2.5 计数与组合建模</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E5%BB%BA%E6%A8%A1%E7%9A%84%E9%80%9A%E7%94%A8%E6%80%9D%E8%B7%AF"><span class="toc-number">3.</span> <span class="toc-text">三、建模的通用思路</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%9B%9B%E3%80%81%E7%9C%9F%E9%A2%98%E7%BB%83%E4%B9%A0"><span class="toc-number">4.</span> <span class="toc-text">四、真题练习</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#4-1-%E4%B8%BB%E8%A6%81%E7%BB%83%E4%B9%A0%E5%B9%B3%E5%8F%B0"><span class="toc-number">4.1.</span> <span class="toc-text">4.1 主要练习平台</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#4-2-%E5%85%B8%E5%9E%8B%E7%9C%9F%E9%A2%98%E7%A4%BA%E4%BE%8B%EF%BC%88%E6%8C%89%E5%BB%BA%E6%A8%A1%E7%B1%BB%E5%9E%8B%EF%BC%89"><span class="toc-number">4.2.</span> <span class="toc-text">4.2 典型真题示例（按建模类型）</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%F0%9F%93%8C-%E5%9B%BE%E8%AE%BA%E5%BB%BA%E6%A8%A1"><span class="toc-number">4.2.1.</span> <span class="toc-text">📌 图论建模</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%F0%9F%93%8C-%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1"><span class="toc-number">4.2.2.</span> <span class="toc-text">📌 数学建模</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%F0%9F%93%8C-%E7%8A%B6%E6%80%81%E7%A9%BA%E9%97%B4%E5%BB%BA%E6%A8%A1%EF%BC%88%E6%90%9C%E7%B4%A2%EF%BC%89"><span class="toc-number">4.2.3.</span> <span class="toc-text">📌 状态空间建模（搜索）</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%F0%9F%93%8C-%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%BB%BA%E6%A8%A1"><span class="toc-number">4.2.4.</span> <span class="toc-text">📌 数据结构建模</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%F0%9F%93%8C-%E8%AE%A1%E6%95%B0%E4%B8%8E%E7%BB%84%E5%90%88%E5%BB%BA%E6%A8%A1"><span class="toc-number">4.2.5.</span> <span class="toc-text">📌 计数与组合建模</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#4-3-%E7%9F%A5%E8%AF%86%E7%82%B9%E5%88%86%E7%B1%BB%E7%9C%9F%E9%A2%98%E7%B4%A2%E5%BC%95"><span class="toc-number">4.3.</span> <span class="toc-text">4.3 知识点分类真题索引</span></a></li></ol></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/course/cie/002/" title="知识点大纲"><img src="/images/site/default-cover-1.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="知识点大纲"></a><div class="content"><a class="title" href="/course/cie/002/" title="知识点大纲">知识点大纲</a><time datetime="2026-12-16T07:59:00.000Z" title="发表于 2026-12-16 15:59:00">2026-12-16</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/course/cie/001/" title="真题训练"><img src="/images/site/default-cover-1.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="真题训练"></a><div class="content"><a class="title" href="/course/cie/001/" title="真题训练">真题训练</a><time datetime="2026-12-16T07:58:00.000Z" title="发表于 2026-12-16 15:58:00">2026-12-16</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/course/lanqiao-preliminary/010/" title="（10）参考答案与简析"><img src="/images/site/default-cover-2.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="（10）参考答案与简析"></a><div class="content"><a class="title" href="/course/lanqiao-preliminary/010/" title="（10）参考答案与简析">（10）参考答案与简析</a><time datetime="2026-12-16T07:57:00.000Z" title="发表于 2026-12-16 15:57:00">2026-12-16</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/course/lanqiao-preliminary/009/" title="（9）信息安全"><img src="/images/site/default-cover-2.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="（9）信息安全"></a><div class="content"><a class="title" href="/course/lanqiao-preliminary/009/" title="（9）信息安全">（9）信息安全</a><time datetime="2026-12-16T07:56:00.000Z" title="发表于 2026-12-16 15:56:00">2026-12-16</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/course/lanqiao-preliminary/008/" title="（8）计算机网络"><img src="/images/site/default-cover-2.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="（8）计算机网络"></a><div class="content"><a class="title" href="/course/lanqiao-preliminary/008/" title="（8）计算机网络">（8）计算机网络</a><time datetime="2026-12-16T07:55:00.000Z" title="发表于 2026-12-16 15:55:00">2026-12-16</time></div></div></div></div></div></div></main><footer id="footer" style="background-image: url('/img/posts/csp-j1.jpg')"><div id="footer-wrap"><div class="copyright">&copy;2023 - 2026 By 1025</div><div class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly</a></div><div class="footer_custom_text">Hi, welcome to my <a target="_blank" rel="noopener" href="https://lwkblog.gitee.io/">blog</a>!</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="浅色和深色模式转换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside_config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="chat_btn" type="button" title="聊天"><i class="fas fa-sms"></i></button><a id="to_comment" href="#post-comment" title="直达评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><span id="loading-status"></span><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="is-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span> 数据库加载中</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="搜索文章" type="text"></div></div><hr><div id="local-search-results"></div></div></div><div id="search-mask"></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/vendor/fancybox.umd.min.js"></script><script src="/js/search/local-search.js"></script><div class="js-pjax"><script>if (!window.MathJax) {
+  window.MathJax = {
+    tex: {
+      inlineMath: [ ['$','$'], ["\\(","\\)"]],
+      tags: 'ams'
+    },
+    chtml: {
+      scale: 1.1
+    },
+    options: {
+      renderActions: {
+        findScript: [10, doc => {
+          for (const node of document.querySelectorAll('script[type^="math/tex"]')) {
+            const display = !!node.type.match(/; *mode=display/)
+            const math = new doc.options.MathItem(node.textContent, doc.inputJax[0], display)
+            const text = document.createTextNode('')
+            node.parentNode.replaceChild(text, node)
+            math.start = {node: text, delim: '', n: 0}
+            math.end = {node: text, delim: '', n: 0}
+            doc.math.push(math)
+          }
+        }, ''],
+        insertScript: [200, () => {
+          document.querySelectorAll('mjx-container').forEach(node => {
+            if (node.hasAttribute('display')) {
+              btf.wrap(node, 'div', { class: 'mathjax-overflow' })
+            } else {
+              btf.wrap(node, 'span', { class: 'mathjax-overflow' })
+            }
+          });
+        }, '', false]
+      }
+    }
+  }
+  
+  const script = document.createElement('script')
+  script.src = 'https://cdn.jsdelivr.net/npm/mathjax/es5/tex-mml-chtml.min.js'
+  script.id = 'MathJax-script'
+  script.async = true
+  document.head.appendChild(script)
+} else {
+  MathJax.startup.document.state(0)
+  MathJax.texReset()
+  MathJax.typeset()
+}</script><script>function loadValine () {
+  function initValine () {
+    const valine = new Valine(Object.assign({
+      el: '#vcomment',
+      appId: 'T4ZmL3yRi9k7xz6QEtS0H2jO-gzGzoHsz',
+      appKey: 'dxkZy1hOCexMwxvUS4TBskNa',
+      avatar: 'monsterid',
+      serverURLs: '',
+      emojiMaps: "",
+      path: window.location.pathname,
+      visitor: false
+    }, null))
+  }
+
+  if (typeof Valine === 'function') initValine() 
+  else getScript('https://cdn.jsdelivr.net/npm/valine/dist/Valine.min.js').then(initValine)
+}
+
+if ('Valine' === 'Valine' || !true) {
+  if (true) btf.loadComment(document.getElementById('vcomment'),loadValine)
+  else setTimeout(loadValine, 0)
+} else {
+  function loadOtherComment () {
+    loadValine()
+  }
+}</script><script>function loadDisqus () {
+  var disqus_config = function () {
+    this.page.url = 'https://lwkblog.github.io/course/csp-semifinal/023/'
+    this.page.identifier = '/course/csp-semifinal/023/'
+    this.page.title = '（1）简单问题建模'
+  };
+
+  window.disqusReset = () => {
+    DISQUS.reset({
+      reload: true,
+      config: disqus_config
+    })
+  }
+
+  if (window.DISQUS) disqusReset()
+  else {
+    (function() { 
+      var d = document, s = d.createElement('script');
+      s.src = 'https://.disqus.com/embed.js';
+      s.setAttribute('data-timestamp', +new Date());
+      (d.head || d.body).appendChild(s);
+    })();
+  }
+
+  document.getElementById('darkmode').addEventListener('click', () => {
+    setTimeout(() => window.disqusReset(), 200)
+  })
+}
+
+if ('Valine' === 'Disqus' || !true) {
+  if (true) btf.loadComment(document.getElementById('disqus_thread'), loadDisqus)
+  else loadDisqus()
+} else {
+  function loadOtherComment () {
+    loadDisqus()
+  }
+}</script></div><script defer id="fluttering_ribbon" mobile="true" src="/js/vendor/canvas-fluttering-ribbon.min.js"></script><script id="canvas_nest" defer color="0,0,255" opacity="0.5" zindex="-1" count="99" mobile="false" src="/js/vendor/canvas-nest.min.js"></script><script src="/js/vendor/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
+POWERMODE.shake = false;
+POWERMODE.mobile = true;
+document.body.addEventListener('input', POWERMODE);</script><script id="click-show-text" src="/js/vendor/click-show-text.min.js" data-mobile="true" data-text="Dfs,Bfs,Dijkstra,Spfa,Floyd,Kruskal,Dp,BSGS,A*,RMQ,CDQ,FFT,NNT,Ploya" data-fontsize="20px" data-random="false" async></script><script src="/js/vendor/pjax.min.js"></script><script>let pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+var pjax = new Pjax({
+  elements: 'a:not([target="_blank"]):not([href="/music/"])',
+  selectors: pjaxSelectors,
+  cacheBust: false,
+  analytics: false,
+  scrollRestoration: false
+})
+
+document.addEventListener('pjax:send', function () {
+
+  // removeEventListener scroll 
+  window.tocScrollFn && window.removeEventListener('scroll', window.tocScrollFn)
+  window.scrollCollect && window.removeEventListener('scroll', scrollCollect)
+
+  document.getElementById('rightside').style.cssText = "opacity: ''; transform: ''"
+  
+  if (window.aplayers) {
+    for (let i = 0; i < window.aplayers.length; i++) {
+      if (!window.aplayers[i].options.fixed) {
+        window.aplayers[i].destroy()
+      }
+    }
+  }
+
+  typeof typed === 'object' && typed.destroy()
+
+  //reset readmode
+  const $bodyClassList = document.body.classList
+  $bodyClassList.contains('read-mode') && $bodyClassList.remove('read-mode')
+
+  typeof disqusjs === 'object' && disqusjs.destroy()
+})
+
+document.addEventListener('pjax:complete', function () {
+  window.refreshFn()
+
+  document.querySelectorAll('script[data-pjax]').forEach(item => {
+    const newScript = document.createElement('script')
+    const content = item.text || item.textContent || item.innerHTML || ""
+    Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+    newScript.appendChild(document.createTextNode(content))
+    item.parentNode.replaceChild(newScript, item)
+  })
+
+  GLOBAL_CONFIG.islazyload && window.lazyLoadInstance.update()
+
+  typeof chatBtnFn === 'function' && chatBtnFn()
+  typeof panguInit === 'function' && panguInit()
+
+  // google analytics
+  typeof gtag === 'function' && gtag('config', '', {'page_path': window.location.pathname});
+
+  // baidu analytics
+  typeof _hmt === 'object' && _hmt.push(['_trackPageview',window.location.pathname]);
+
+  typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
+
+  // prismjs
+  typeof Prism === 'object' && Prism.highlightAll()
+})
+
+document.addEventListener('pjax:error', (e) => {
+  if (e.request.status === 404) {
+    pjax.loadUrl('/404.html')
+  }
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>

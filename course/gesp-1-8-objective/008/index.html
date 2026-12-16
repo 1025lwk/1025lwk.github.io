@@ -1,0 +1,334 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><title>【GESP】C++二级考试大纲知识点梳理（3）计算机程序设计语言相关知识 | 1025's Blog</title><meta name="author" content="1025"><meta name="copyright" content="1025"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="一、了解程序设计语言的几大分类及特点（机器语言、汇编语言、高级语言）"><meta property="og:type" content="article"><meta property="og:title" content="【GESP】C++二级考试大纲知识点梳理（3）计算机程序设计语言相关知识"><meta property="og:url" content="https://lwkblog.github.io/course/gesp-1-8-objective/008/index.html"><meta property="og:site_name" content="1025&#39;s Blog"><meta property="og:description" content="一、了解程序设计语言的几大分类及特点（机器语言、汇编语言、高级语言）"><meta property="og:locale" content="zh_CN"><meta property="og:image" content="https://lwkblog.github.io/images/site/default-cover-2.jpg"><meta property="article:published_time" content="2026-12-16T05:26:00.000Z"><meta property="article:modified_time" content="2026-12-16T15:13:59.821Z"><meta property="article:author" content="1025"><meta property="article:tag" content="GESP"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://lwkblog.github.io/images/site/default-cover-2.jpg"><link rel="shortcut icon" href="https://www.logosc.cn/oss/icons/2022/05/27/nOPDe9rUUvMC63B.png"><link rel="canonical" href="https://lwkblog.github.io/course/gesp-1-8-objective/008/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"><link rel="preconnect" href="//fonts.googleapis.com" crossorigin=""><link rel="preconnect" href="//busuanzi.ibruce.info"><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="/fontawesome/css/all.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="/css/vendor/fancybox.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Titillium+Web&amp;display=swap" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = { 
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.xml","preload":false,"languages":{"hits_empty":"找不到您查询的内容：${query}"}},
+  translate: undefined,
+  noticeOutdate: undefined,
+  highlight: {"plugin":"highlighjs","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false},
+  copy: {
+    success: '复制成功',
+    error: '复制错误',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '天',
+  date_suffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: {"limitCount":50,"languages":{"author":"作者: 1025","link":"链接: ","source":"来源: 1025's Blog","info":"著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。"}},
+  lightbox: 'fancybox',
+  Snackbar: undefined,
+  source: {
+    justifiedGallery: {
+      js: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.js',
+      css: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.css'
+    }
+  },
+  isPhotoFigcaption: true,
+  islazyload: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  }
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '【GESP】C++二级考试大纲知识点梳理（3）计算机程序设计语言相关知识',
+  isPost: true,
+  isHome: false,
+  isHighlightShrink: false,
+  isToc: true,
+  postUpdate: '2026-12-16 23:13:59'
+}</script><noscript><style type="text/css">#nav {
+    opacity: 1
+  }
+  .justified-gallery img {
+    opacity: 1
+  }
+
+  #recent-posts time,
+  #post-meta time {
+    display: inline !important
+  }</style></noscript><script>(win=>{
+    win.saveToLocal = {
+      set: function setWithExpiry(key, value, ttl) {
+        if (ttl === 0) return
+        const now = new Date()
+        const expiryDay = ttl * 86400000
+        const item = {
+          value: value,
+          expiry: now.getTime() + expiryDay,
+        }
+        localStorage.setItem(key, JSON.stringify(item))
+      },
+
+      get: function getWithExpiry(key) {
+        const itemStr = localStorage.getItem(key)
+
+        if (!itemStr) {
+          return undefined
+        }
+        const item = JSON.parse(itemStr)
+        const now = new Date()
+
+        if (now.getTime() > item.expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return item.value
+      }
+    }
+  
+    win.getScript = url => new Promise((resolve, reject) => {
+      const script = document.createElement('script')
+      script.src = url
+      script.async = true
+      script.onerror = reject
+      script.onload = script.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        script.onload = script.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(script)
+    })
+  
+    win.getCSS = url => new Promise((resolve, reject) => {
+      const link = document.createElement('link')
+      link.rel = 'stylesheet'
+      link.href = url
+      link.onload = () => resolve()
+      link.onerror = () => reject()
+      document.head.appendChild(link)
+    })
+  
+      win.activateDarkMode = function () {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      win.activateLightMode = function () {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+      const t = saveToLocal.get('theme')
+    
+          if (t === 'dark') activateDarkMode()
+          else if (t === 'light') activateLightMode()
+        
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        if (asideStatus === 'hide') {
+          document.documentElement.classList.add('hide-aside')
+        } else {
+          document.documentElement.classList.remove('hide-aside')
+        }
+      }
+    
+    const detectApple = () => {
+      if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+    })(window)</script><meta name="generator" content="Hexo 5.4.2"></head><body><div id="loading-box"><div class="loading-left-bg"></div><div class="loading-right-bg"></div><div class="spinner-box"><div class="configure-border-1"><div class="configure-core"></div></div><div class="configure-border-2"><div class="configure-core"></div></div><div class="loading-word">加载中...</div></div></div><script>const preloader = {
+  endLoading: () => {
+    document.body.style.overflow = 'auto';
+    document.getElementById('loading-box').classList.add("loaded")
+  },
+  initLoading: () => {
+    document.body.style.overflow = '';
+    document.getElementById('loading-box').classList.remove("loaded")
+
+  }
+}
+window.addEventListener('load',()=> { preloader.endLoading() })
+
+if (true) {
+  document.addEventListener('pjax:send', () => { preloader.initLoading() })
+  document.addEventListener('pjax:complete', () => { preloader.endLoading() })
+}</script><div id="web_bg"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img is-center"><img src="https://pic1.zhimg.com/50/v2-530bac941983a6aae866ab34b6290be2_720w.jpg?source=1940ef5c" onerror="onerror=null;src='/img/friend_404.gif'" alt="avatar"></div><div class="sidebar-site-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">492</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">10</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">98</div></a></div><hr><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page group hide" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> List</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/pictures/"><i class="fa-fw fas fa-images"></i><span> Gallery</span></a></li><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> Music</span></a></li><li><a class="site-page child" href="/movie/"><i class="fa-fw fas fa-video"></i><span> Movie</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url('/images/site/default-cover-2.jpg')"><nav id="nav"><span id="blog-info"><a href="/" title="1025's Blog"><img class="site-icon" src="/img/friend_404.gif"><span class="site-name">1025's Blog</span></a></span><div id="menus"><div id="search-button"><a class="site-page social-icon search" href="javascript:void(0);"><i class="fas fa-search fa-fw"></i><span> 搜索</span></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page group hide" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> List</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/pictures/"><i class="fa-fw fas fa-images"></i><span> Gallery</span></a></li><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> Music</span></a></li><li><a class="site-page child" href="/movie/"><i class="fa-fw fas fa-video"></i><span> Movie</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div><div id="toggle-menu"><a class="site-page" href="javascript:void(0);"><i class="fas fa-bars fa-fw"></i></a></div></div></nav><div id="post-info"><h1 class="post-title">【GESP】C++二级考试大纲知识点梳理（3）计算机程序设计语言相关知识</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-12-16T05:26:00.000Z" title="发表于 2026-12-16 13:26:00">2026-12-16</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-16T15:13:59.821Z" title="更新于 2026-12-16 23:13:59">2026-12-16</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/GESP1-8%E7%BA%A7%E5%AE%A2%E8%A7%82%E9%A2%98%E7%9F%A5%E8%AF%86%E7%82%B9%E5%A4%A7%E5%85%A8/">GESP1~8级客观题知识点大全</a><i class="fas fa-angle-right post-meta-separator"></i><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/GESP1-8%E7%BA%A7%E5%AE%A2%E8%A7%82%E9%A2%98%E7%9F%A5%E8%AF%86%E7%82%B9%E5%A4%A7%E5%85%A8/GESP-2%E7%BA%A7/">GESP-2级</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">字数总计:</span><span class="word-count">2.5k</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">阅读时长:</span><span>7分钟</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" data-flag-title="【GESP】C++二级考试大纲知识点梳理（3）计算机程序设计语言相关知识"><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">阅读量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="post-content" id="article-container"><blockquote><p>本文由《GESP-2级/【GESP】C++二级考试大纲知识点梳理（3）计算机程序设计语言相关知识.pdf》的课件 PDF 转换而来。</p></blockquote><h3 id="【GESP】C-二级考试大纲知识点梳理（�）计">【GESP】C++二级考试大纲知识点梳理（�）计</h3><h3 id="算机程序设计语言相关知识">算机程序设计语言相关知识</h3><p>一、了解程序设计语言的几大分类及特点（机器语言、汇编语言、高级语言）</p><p>（一）机器语言</p><p>（二）汇编语言</p><p>（三） 高级语言</p><p>（四）总结对比</p><p>二、了解常⻅的高级语言（C++、Python 等）</p><p>(一) C++</p><p>�.特点</p><p>�.优势</p><p>�.缺点</p><p>�. 应用场景</p><p>（二） Python</p><p>�.特点</p><p>�.优势</p><p>�.缺点</p><p>�.应用场景</p><p>（三） Java</p><p>�.特点</p><p>�.优势</p><p>�.缺点</p><p>�.应用场景</p><p>（四） JavaScript</p><p>�.特点</p><p>�.优势</p><p>�.缺点</p><p>�.应用场景</p><p>（五） C#</p><p>�.特点</p><p>�.优势</p><p>�.缺点</p><p>�.应用场景</p><p>（六） Go（Golang）</p><p>�.特点</p><p>�.优势</p><p>�.缺点</p><p>�.应用场景</p><p>（七） PHP</p><p>�.特点</p><p>�.优势</p><p>�.缺点</p><p>�.应用场景</p><p>（八）总结对比</p><p>GESP C++二级官方考试大纲中，共有9条考点，本文针对C++（3）号知识点进行总结梳理。</p><p>（3）了解程序设计语言的几大分类及特点（机器语言、汇编语言、高级语言），了解常⻅的高级</p><p>语言（C++、Python 等）。</p><h4 id="一、了解程序设计语言的几大分类及特点（机器语言、汇编语">一、了解程序设计语言的几大分类及特点（机器语言、汇编语</h4><h4 id="言、高级语言）">言、高级语言）</h4><p>程序设计语言可以分为以下几大分类：机器语言、汇编语言和高级语言。它们各有特点，适用于不</p><p>同的开发场景。</p><p>（一）机器语言</p><ul><li>定义：直接由二进制代码（0和1）组成，是计算机能够直接识别和执行的语言。</li><li>优点：</li></ul><p>不需要翻译，计算机可以直接运行。</p><p>○</p><p>执行效率最高，充分利用硬件性能。</p><p>○</p><ul><li>缺点：</li></ul><p>难以理解：仅由0和1构成，难以阅读和编写。</p><p>○</p><p>平台相关性：每种计算机的机器语言不同，可移植性极差。</p><p>○</p><p>维护困难：复杂的编码和调试过程。</p><p>○</p><ul><li>适用场景：极少直接编写机器语言程序，通常用于硬件开发或对性能要求极高的系统级开发。</li></ul><p>（二）汇编语言</p><ul><li>定义：通过助记符（Mnemonic，如 MOV 、 ADD 等）代替机器语言中的二进制操作码。</li><li>优点：</li></ul><p>比机器语言更易读易写。</p><p>○</p><p>可以直接控制硬件，适合底层系统开发。</p><p>○</p><p>执行效率接近机器语言。</p><p>○</p><ul><li>缺点：</li></ul><p>与硬件绑定：每种汇编语言依赖特定的CPU架构，移植性差。</p><p>○</p><p>需要翻译：需通过汇编器转为机器语言，增加了开发步骤。</p><p>○</p><p>学习曲线陡峭：仍然需要理解底层硬件的工作机制。</p><p>○</p><ul><li>适用场景：</li></ul><p>嵌入式系统开发。</p><p>○</p><p>操作系统内核开发。</p><p>○</p><p>对性能优化要求极高的场景。</p><p>○</p><p>（三） 高级语言</p><ul><li>定义：面向人类逻辑思维，语法接近自然语言和数学表达式的语言，例如C、C++、Java、</li></ul><p>Python。</p><ul><li>优点：</li></ul><p>易读性强：更接近自然语言，代码可读性好。</p><p>○</p><p>开发效率高：提供高级抽象，程序员无需关注硬件细节。</p><p>○</p><p>平台无关性：通过编译器或解释器可在不同平台运行。</p><p>○</p><p>丰富的生态：通常有大量库和工具支持。</p><p>○</p><ul><li>缺点：</li></ul><p>性能稍低：相比机器语言或汇编语言，运行效率稍逊。</p><p>○</p><p>依赖转换工具：需要编译器或解释器将代码转换为机器语言。</p><p>○</p><ul><li>适用场景：</li></ul><p>应用程序开发。</p><p>○</p><p>跨平台应用。</p><p>○</p><p>科学计算和数据处理。</p><p>○</p><p>（四）总结对比</p><p>特点 机器语言 汇编语言 高级语言</p><p>可读性 差 中等 高</p><p>开发效率 低 中等 高</p><p>执行效率 高 高 中等（依赖编译优</p><p>化）</p><p>移植性 差（与硬件相关） 差（依赖CPU架构） 高（独立于硬件，通</p><p>过工具移植）</p><p>应用领域 硬件开发、极限性能 嵌入式、底层开发 应用程序、跨平台开</p><p>优化 发</p><h4 id="二、了解常⻅的高级语言（C-、Python-等）">二、了解常⻅的高级语言（C++、Python 等）</h4><p>高级语言是现代编程中广泛使用的一类语言，因其高可读性、跨平台性和丰富的功能而受到欢迎。</p><p>以下是几种常⻅高级语言的详细介绍。</p><p>(一) C++</p><p>1.特点</p><ul><li>多范式支持：C++是面向对象的编程语言，同时支持面向过程和泛型编程。</li><li>高性能：提供底层硬件访问功能，允许手动内存管理，适合性能敏感型开发。</li><li>丰富的标准库：包括数据结构、算法、输入输出流等。</li><li>跨平台：通过标准编译器，可运行在多个操作系统上。</li><li>兼容性：与C语言高度兼容，允许混合使用。</li></ul><p>2.优势</p><ul><li>高性能，适用于实时系统。</li><li>灵活性高，可用于多种开发场景。</li><li>广泛应用于游戏开发、系统软件、嵌入式开发等领域。</li></ul><p>3.缺点</p><ul><li>学习曲线较陡。</li><li>复杂性高，容易引入内存泄漏等问题。</li></ul><ol start="4"><li>应用场景</li></ol><ul><li>游戏引擎开发（如Unreal Engine）。</li><li>操作系统内核开发。</li><li>图形渲染和多媒体处理。</li></ul><p>（二） Python</p><p>1.特点</p><ul><li>语法简洁：接近自然语言，代码可读性强。</li><li>解释型语言：通过解释器直接运行，无需编译。</li><li>跨平台：支持主流操作系统，代码移植性强。</li><li>动态类型：变量类型在运行时确定，灵活但易出错。</li><li>丰富的库：内置和第三方库覆盖数据分析、机器学习、网络编程等多个领域。</li></ul><p>2.优势</p><ul><li>开发效率高，适合快速原型开发。</li><li>社区活跃，学习资源丰富。</li><li>与其他语言兼容性好（如与C/C++的结合）。</li></ul><p>3.缺点</p><ul><li>运行效率低于编译型语言（如C++、Java）。</li><li>动态类型在大规模项目中可能导致类型安全问题。</li></ul><p>4.应用场景</p><ul><li>数据科学与人工智能（如TensorFlow、PyTorch）。</li><li>Web开发（如Django、Flask）。</li><li>自动化脚本、爬虫开发。</li></ul><p>（三） Java</p><p>1.特点</p><ul><li>面向对象：一切皆对象，提供丰富的类和接口。</li><li>平台无关性：基于Java虚拟机（JVM），实现“一次编写，处处运行”。</li><li>安全性高：内置内存管理和垃圾回收机制。</li><li>丰富的类库：覆盖网络、数据库、多线程等。</li></ul><p>2.优势</p><ul><li>稳定性高，适合大型系统开发。</li><li>支持多线程，便于开发高并发程序。</li><li>企业级应用开发的首选语言。</li></ul><p>3.缺点</p><ul><li>代码冗⻓，相较于Python开发效率稍低。</li><li>运行时性能稍逊于C++。</li></ul><p>4.应用场景</p><ul><li>企业级后端开发（如Spring框架）。</li><li>移动应用开发（Android）。</li><li>金融系统、电子商务平台。</li></ul><p>（四） JavaScript</p><p>1.特点</p><ul><li>动态语言：类型灵活，适合快速开发。</li><li>解释型：运行于浏览器中，无需编译。</li><li>事件驱动：擅⻓处理用户交互和实时响应。</li><li>广泛支持：是Web前端开发的核心语言。</li></ul><p>2.优势</p><ul><li>浏览器原生支持，无需额外安装环境。</li><li>丰富的生态系统，框架（如React、Vue）和库繁多。</li><li>与HTML、CSS无缝集成。</li></ul><p>3.缺点</p><ul><li>性能低于编译型语言。</li><li>动态类型可能导致运行时错误。</li></ul><p>4.应用场景</p><ul><li>Web前端开发。</li><li>服务端开发（如Node.js）。</li><li>跨平台应用开发（如Electron）。</li></ul><p>（五） C#</p><p>1.特点</p><ul><li>面向对象：设计简洁，易于开发和维护。</li><li>与Windows平台集成紧密：适用于微软技术栈。</li><li>强类型：编译阶段严格检查类型，提高安全性。</li><li>垃圾回收机制：自动管理内存，降低开发难度。</li></ul><p>2.优势</p><ul><li>适合开发Windows应用。</li><li>与Unity引擎结合紧密，是主流游戏开发语言之一。</li><li>语法易学，适合初学者。</li></ul><p>3.缺点</p><ul><li>跨平台能力有限（<a target="_blank" rel="noopener" href="http://xn--gqq.NET">但.NET</a> Core已增强此能力）。</li><li>社区资源相较Java、Python略少。</li></ul><p>4.应用场景</p><ul><li>游戏开发（如Unity）。</li><li>企业级应用开发。</li><li>桌面应用程序。</li></ul><p>（六） Go（Golang）</p><p>1.特点</p><ul><li>简洁高效：语法简单，编译速度快。</li><li>并发支持：原生支持协程（Goroutine），适合高并发场景。</li><li>静态类型：编译期检查，运行时稳定性高。</li><li>跨平台：可生成可执行文件，无需运行时依赖。</li></ul><p>2.优势</p><ul><li>性能接近C/C++。</li><li>轻量级，适合微服务开发。</li><li>编译速度快，部署简单。</li></ul><p>3.缺点</p><ul><li>功能有限，不适合复杂的GUI开发。</li><li>社区资源不如Java、Python丰富。</li></ul><p>4.应用场景</p><ul><li>后端开发（如Web服务）。</li><li>微服务架构。</li><li>分布式系统开发。</li></ul><p>（七） PHP</p><p>1.特点</p><ul><li>专为Web开发设计，易于嵌入HTML。</li><li>动态类型语言，灵活性高。</li><li>丰富的数据库支持，适合动态网站开发。</li></ul><p>2.优势</p><ul><li>入⻔简单，开发效率高。</li><li>社区成熟，文档完善。</li><li>庞大的CMS生态（如WordPress）。</li></ul><p>3.缺点</p><ul><li>性能较低，不适合高并发应用。</li><li>动态类型易引发运行时错误。</li></ul><p>4.应用场景</p><ul><li>动态网站开发。</li><li>内容管理系统（CMS）开发。</li><li>小型后端服务。</li></ul><p>（八）总结对比</p><p>语言 特点 优势 缺点 应用场景</p><p>C++ 高性能、多范式 系统级开发、游 学习曲线陡峭 操作系统、嵌入</p><p>支持 戏引擎开发 式、游戏开发</p><p>Python 简洁、高效、解 数据科学、人工 性能较低 数据分析、</p><p>释型 智能、Web开发 Web、AI开发</p><p>Java 面向对象、平台 企业级开发、稳 代码冗⻓ 后端、Android</p><p>无关性 定性高 开发</p><p>JS 动态语言、事件 Web开发、生态 动态类型易出错 前端开发、</p><p>驱动 丰富 Node.js后端</p><p>C# 面向对象、与 游戏开发、桌面 跨平台性有限 Unity、桌面应</p><p>Windows集成 应用 用开发</p><p>Go 简洁、高并发支 微服务、分布式 功能相对有限 后端开发、分布</p><p>持 系统开发 式系统</p><p>PHP 为Web设计，数 动态网站开发、 性能较低 CMS开发、小型</p><p>据库支持强 CMS支持 服务</p><p>根据具体需求选择合适的语言，可以更高效地完成开发任务。</p></article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta">文章作者: </span><span class="post-copyright-info"><a href="https://lwkblog.github.io">1025</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta">文章链接: </span><span class="post-copyright-info"><a href="https://lwkblog.github.io/course/gesp-1-8-objective/008/">https://lwkblog.github.io/course/gesp-1-8-objective/008/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta">版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来自 <a href="https://lwkblog.github.io" target="_blank">1025's Blog</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/GESP/">GESP</a></div><div class="post_share"><div class="social-share" data-image="/images/site/default-cover-2.jpg" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="/css/vendor/share.min.css" media="print" onload="this.media='all'"><script src="/js/vendor/social-share.min.js" defer></script></div></div><div class="post-reward"><div class="reward-button"><i class="fas fa-qrcode"></i> 打赏</div><div class="reward-main"><ul class="reward-all"><li class="reward-item"><a href="/img/wechat.jpg" target="_blank"><img class="post-qr-code-img" src="/img/wechat.jpg" alt="wechat"></a><div class="post-qr-code-desc">wechat</div></li></ul></div></div><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><div><a href="/course/gesp-1-6-knowledge/002/" title="（1）数据类型转换"><img class="cover" src="/images/site/default-cover-1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">（1）数据类型转换</div></div></a></div><div><a href="/course/gesp-1-6-knowledge/003/" title="（2）多层分支-循环结构"><img class="cover" src="/images/site/default-cover-1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">（2）多层分支-循环结构</div></div></a></div><div><a href="/course/gesp-1-6-knowledge/001/" title="编程题知识点整理"><img class="cover" src="/images/site/default-cover-1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">编程题知识点整理</div></div></a></div><div><a href="/course/gesp-1-6-knowledge/004/" title="（3）常用数学函数"><img class="cover" src="/images/site/default-cover-1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">（3）常用数学函数</div></div></a></div><div><a href="/course/gesp-1-6-knowledge/005/" title="（1）原反补码"><img class="cover" src="/images/site/default-cover-1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">（1）原反补码</div></div></a></div><div><a href="/course/gesp-1-6-knowledge/006/" title="（2）进制转换"><img class="cover" src="/images/site/default-cover-1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">（2）进制转换</div></div></a></div></div></div><hr><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div><div id="comment-switch"><span class="first-comment">Valine</span><span class="switch-btn"></span><span class="second-comment">Disqus</span></div></div><div class="comment-wrap"><div><div class="vcomment" id="vcomment"></div></div><div><div id="disqus_thread"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info"><div class="is-center"><div class="avatar-img"><img src="https://pic1.zhimg.com/50/v2-530bac941983a6aae866ab34b6290be2_720w.jpg?source=1940ef5c" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"></div><div class="author-info__name">1025</div><div class="author-info__description"></div></div><div class="card-info-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">492</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">10</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">98</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://codeforces.com/profile/2607563994"><i class="fa-solid fa-code-compare"></i><span>MyCodeforces</span></a><div class="card-info-social-icons is-center"><a class="social-icon" href="https://github.com/1025lwk/1025lwk.github.io" target="_blank" title="My GitHub"><i class="fa-brands fa-git-alt"></i></a><a class="social-icon" href="https://atcoder.jp/users/1025hl" target="_blank" title="MyAtcoder"><i class="fa-solid fa-font"></i></a><a class="social-icon" href="https://www.luogu.com.cn/training/169412" target="_blank" title="Practice"><i class="fa-solid fa-poo"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">欢迎来到我的博客，这里是我的世界~Hi~ o(*￣▽￣*)ブ</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E3%80%90GESP%E3%80%91C-%E4%BA%8C%E7%BA%A7%E8%80%83%E8%AF%95%E5%A4%A7%E7%BA%B2%E7%9F%A5%E8%AF%86%E7%82%B9%E6%A2%B3%E7%90%86%EF%BC%88%EF%BF%BD%EF%BC%89%E8%AE%A1"><span class="toc-number">1.</span> <span class="toc-text">【GESP】C++二级考试大纲知识点梳理（�）计</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E8%AF%AD%E8%A8%80%E7%9B%B8%E5%85%B3%E7%9F%A5%E8%AF%86"><span class="toc-number">2.</span> <span class="toc-text">算机程序设计语言相关知识</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E4%BA%86%E8%A7%A3%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E8%AF%AD%E8%A8%80%E7%9A%84%E5%87%A0%E5%A4%A7%E5%88%86%E7%B1%BB%E5%8F%8A%E7%89%B9%E7%82%B9%EF%BC%88%E6%9C%BA%E5%99%A8%E8%AF%AD%E8%A8%80%E3%80%81%E6%B1%87%E7%BC%96%E8%AF%AD"><span class="toc-number">2.1.</span> <span class="toc-text">一、了解程序设计语言的几大分类及特点（机器语言、汇编语</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%A8%80%E3%80%81%E9%AB%98%E7%BA%A7%E8%AF%AD%E8%A8%80%EF%BC%89"><span class="toc-number">2.2.</span> <span class="toc-text">言、高级语言）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E4%BA%86%E8%A7%A3%E5%B8%B8%E2%BB%85%E7%9A%84%E9%AB%98%E7%BA%A7%E8%AF%AD%E8%A8%80%EF%BC%88C-%E3%80%81Python-%E7%AD%89%EF%BC%89"><span class="toc-number">2.3.</span> <span class="toc-text">二、了解常⻅的高级语言（C++、Python 等）</span></a></li></ol></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/course/cie/002/" title="知识点大纲"><img src="/images/site/default-cover-1.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="知识点大纲"></a><div class="content"><a class="title" href="/course/cie/002/" title="知识点大纲">知识点大纲</a><time datetime="2026-12-16T07:59:00.000Z" title="发表于 2026-12-16 15:59:00">2026-12-16</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/course/cie/001/" title="真题训练"><img src="/images/site/default-cover-1.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="真题训练"></a><div class="content"><a class="title" href="/course/cie/001/" title="真题训练">真题训练</a><time datetime="2026-12-16T07:58:00.000Z" title="发表于 2026-12-16 15:58:00">2026-12-16</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/course/lanqiao-preliminary/010/" title="（10）参考答案与简析"><img src="/images/site/default-cover-2.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="（10）参考答案与简析"></a><div class="content"><a class="title" href="/course/lanqiao-preliminary/010/" title="（10）参考答案与简析">（10）参考答案与简析</a><time datetime="2026-12-16T07:57:00.000Z" title="发表于 2026-12-16 15:57:00">2026-12-16</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/course/lanqiao-preliminary/009/" title="（9）信息安全"><img src="/images/site/default-cover-2.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="（9）信息安全"></a><div class="content"><a class="title" href="/course/lanqiao-preliminary/009/" title="（9）信息安全">（9）信息安全</a><time datetime="2026-12-16T07:56:00.000Z" title="发表于 2026-12-16 15:56:00">2026-12-16</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/course/lanqiao-preliminary/008/" title="（8）计算机网络"><img src="/images/site/default-cover-2.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="（8）计算机网络"></a><div class="content"><a class="title" href="/course/lanqiao-preliminary/008/" title="（8）计算机网络">（8）计算机网络</a><time datetime="2026-12-16T07:55:00.000Z" title="发表于 2026-12-16 15:55:00">2026-12-16</time></div></div></div></div></div></div></main><footer id="footer" style="background-image: url('/images/site/default-cover-2.jpg')"><div id="footer-wrap"><div class="copyright">&copy;2023 - 2026 By 1025</div><div class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly</a></div><div class="footer_custom_text">Hi, welcome to my <a target="_blank" rel="noopener" href="https://lwkblog.gitee.io/">blog</a>!</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="浅色和深色模式转换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside_config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="chat_btn" type="button" title="聊天"><i class="fas fa-sms"></i></button><a id="to_comment" href="#post-comment" title="直达评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><span id="loading-status"></span><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="is-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span> 数据库加载中</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="搜索文章" type="text"></div></div><hr><div id="local-search-results"></div></div></div><div id="search-mask"></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/vendor/fancybox.umd.min.js"></script><script src="/js/search/local-search.js"></script><div class="js-pjax"><script>if (!window.MathJax) {
+  window.MathJax = {
+    tex: {
+      inlineMath: [ ['$','$'], ["\\(","\\)"]],
+      tags: 'ams'
+    },
+    chtml: {
+      scale: 1.1
+    },
+    options: {
+      renderActions: {
+        findScript: [10, doc => {
+          for (const node of document.querySelectorAll('script[type^="math/tex"]')) {
+            const display = !!node.type.match(/; *mode=display/)
+            const math = new doc.options.MathItem(node.textContent, doc.inputJax[0], display)
+            const text = document.createTextNode('')
+            node.parentNode.replaceChild(text, node)
+            math.start = {node: text, delim: '', n: 0}
+            math.end = {node: text, delim: '', n: 0}
+            doc.math.push(math)
+          }
+        }, ''],
+        insertScript: [200, () => {
+          document.querySelectorAll('mjx-container').forEach(node => {
+            if (node.hasAttribute('display')) {
+              btf.wrap(node, 'div', { class: 'mathjax-overflow' })
+            } else {
+              btf.wrap(node, 'span', { class: 'mathjax-overflow' })
+            }
+          });
+        }, '', false]
+      }
+    }
+  }
+  
+  const script = document.createElement('script')
+  script.src = 'https://cdn.jsdelivr.net/npm/mathjax/es5/tex-mml-chtml.min.js'
+  script.id = 'MathJax-script'
+  script.async = true
+  document.head.appendChild(script)
+} else {
+  MathJax.startup.document.state(0)
+  MathJax.texReset()
+  MathJax.typeset()
+}</script><script>function loadValine () {
+  function initValine () {
+    const valine = new Valine(Object.assign({
+      el: '#vcomment',
+      appId: 'T4ZmL3yRi9k7xz6QEtS0H2jO-gzGzoHsz',
+      appKey: 'dxkZy1hOCexMwxvUS4TBskNa',
+      avatar: 'monsterid',
+      serverURLs: '',
+      emojiMaps: "",
+      path: window.location.pathname,
+      visitor: false
+    }, null))
+  }
+
+  if (typeof Valine === 'function') initValine() 
+  else getScript('https://cdn.jsdelivr.net/npm/valine/dist/Valine.min.js').then(initValine)
+}
+
+if ('Valine' === 'Valine' || !true) {
+  if (true) btf.loadComment(document.getElementById('vcomment'),loadValine)
+  else setTimeout(loadValine, 0)
+} else {
+  function loadOtherComment () {
+    loadValine()
+  }
+}</script><script>function loadDisqus () {
+  var disqus_config = function () {
+    this.page.url = 'https://lwkblog.github.io/course/gesp-1-8-objective/008/'
+    this.page.identifier = '/course/gesp-1-8-objective/008/'
+    this.page.title = '【GESP】C++二级考试大纲知识点梳理（3）计算机程序设计语言相关知识'
+  };
+
+  window.disqusReset = () => {
+    DISQUS.reset({
+      reload: true,
+      config: disqus_config
+    })
+  }
+
+  if (window.DISQUS) disqusReset()
+  else {
+    (function() { 
+      var d = document, s = d.createElement('script');
+      s.src = 'https://.disqus.com/embed.js';
+      s.setAttribute('data-timestamp', +new Date());
+      (d.head || d.body).appendChild(s);
+    })();
+  }
+
+  document.getElementById('darkmode').addEventListener('click', () => {
+    setTimeout(() => window.disqusReset(), 200)
+  })
+}
+
+if ('Valine' === 'Disqus' || !true) {
+  if (true) btf.loadComment(document.getElementById('disqus_thread'), loadDisqus)
+  else loadDisqus()
+} else {
+  function loadOtherComment () {
+    loadDisqus()
+  }
+}</script></div><script defer id="fluttering_ribbon" mobile="true" src="/js/vendor/canvas-fluttering-ribbon.min.js"></script><script id="canvas_nest" defer color="0,0,255" opacity="0.5" zindex="-1" count="99" mobile="false" src="/js/vendor/canvas-nest.min.js"></script><script src="/js/vendor/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
+POWERMODE.shake = false;
+POWERMODE.mobile = true;
+document.body.addEventListener('input', POWERMODE);</script><script id="click-show-text" src="/js/vendor/click-show-text.min.js" data-mobile="true" data-text="Dfs,Bfs,Dijkstra,Spfa,Floyd,Kruskal,Dp,BSGS,A*,RMQ,CDQ,FFT,NNT,Ploya" data-fontsize="20px" data-random="false" async></script><script src="/js/vendor/pjax.min.js"></script><script>let pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+var pjax = new Pjax({
+  elements: 'a:not([target="_blank"]):not([href="/music/"])',
+  selectors: pjaxSelectors,
+  cacheBust: false,
+  analytics: false,
+  scrollRestoration: false
+})
+
+document.addEventListener('pjax:send', function () {
+
+  // removeEventListener scroll 
+  window.tocScrollFn && window.removeEventListener('scroll', window.tocScrollFn)
+  window.scrollCollect && window.removeEventListener('scroll', scrollCollect)
+
+  document.getElementById('rightside').style.cssText = "opacity: ''; transform: ''"
+  
+  if (window.aplayers) {
+    for (let i = 0; i < window.aplayers.length; i++) {
+      if (!window.aplayers[i].options.fixed) {
+        window.aplayers[i].destroy()
+      }
+    }
+  }
+
+  typeof typed === 'object' && typed.destroy()
+
+  //reset readmode
+  const $bodyClassList = document.body.classList
+  $bodyClassList.contains('read-mode') && $bodyClassList.remove('read-mode')
+
+  typeof disqusjs === 'object' && disqusjs.destroy()
+})
+
+document.addEventListener('pjax:complete', function () {
+  window.refreshFn()
+
+  document.querySelectorAll('script[data-pjax]').forEach(item => {
+    const newScript = document.createElement('script')
+    const content = item.text || item.textContent || item.innerHTML || ""
+    Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+    newScript.appendChild(document.createTextNode(content))
+    item.parentNode.replaceChild(newScript, item)
+  })
+
+  GLOBAL_CONFIG.islazyload && window.lazyLoadInstance.update()
+
+  typeof chatBtnFn === 'function' && chatBtnFn()
+  typeof panguInit === 'function' && panguInit()
+
+  // google analytics
+  typeof gtag === 'function' && gtag('config', '', {'page_path': window.location.pathname});
+
+  // baidu analytics
+  typeof _hmt === 'object' && _hmt.push(['_trackPageview',window.location.pathname]);
+
+  typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
+
+  // prismjs
+  typeof Prism === 'object' && Prism.highlightAll()
+})
+
+document.addEventListener('pjax:error', (e) => {
+  if (e.request.status === 404) {
+    pjax.loadUrl('/404.html')
+  }
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>

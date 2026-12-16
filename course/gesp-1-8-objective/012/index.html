@@ -1,0 +1,334 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><title>【GESP】C++三级考试大纲知识点梳理（2）数据的进制转换 | 1025's Blog</title><meta name="author" content="1025"><meta name="copyright" content="1025"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="一、各进制的定义与特点"><meta property="og:type" content="article"><meta property="og:title" content="【GESP】C++三级考试大纲知识点梳理（2）数据的进制转换"><meta property="og:url" content="https://lwkblog.github.io/course/gesp-1-8-objective/012/index.html"><meta property="og:site_name" content="1025&#39;s Blog"><meta property="og:description" content="一、各进制的定义与特点"><meta property="og:locale" content="zh_CN"><meta property="og:image" content="https://lwkblog.github.io/images/site/default-cover-2.jpg"><meta property="article:published_time" content="2026-12-16T05:30:00.000Z"><meta property="article:modified_time" content="2026-12-16T15:13:59.823Z"><meta property="article:author" content="1025"><meta property="article:tag" content="GESP"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://lwkblog.github.io/images/site/default-cover-2.jpg"><link rel="shortcut icon" href="https://www.logosc.cn/oss/icons/2022/05/27/nOPDe9rUUvMC63B.png"><link rel="canonical" href="https://lwkblog.github.io/course/gesp-1-8-objective/012/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"><link rel="preconnect" href="//fonts.googleapis.com" crossorigin=""><link rel="preconnect" href="//busuanzi.ibruce.info"><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="/fontawesome/css/all.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="/css/vendor/fancybox.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Titillium+Web&amp;display=swap" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = { 
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.xml","preload":false,"languages":{"hits_empty":"找不到您查询的内容：${query}"}},
+  translate: undefined,
+  noticeOutdate: undefined,
+  highlight: {"plugin":"highlighjs","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false},
+  copy: {
+    success: '复制成功',
+    error: '复制错误',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '天',
+  date_suffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: {"limitCount":50,"languages":{"author":"作者: 1025","link":"链接: ","source":"来源: 1025's Blog","info":"著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。"}},
+  lightbox: 'fancybox',
+  Snackbar: undefined,
+  source: {
+    justifiedGallery: {
+      js: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.js',
+      css: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.css'
+    }
+  },
+  isPhotoFigcaption: true,
+  islazyload: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  }
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '【GESP】C++三级考试大纲知识点梳理（2）数据的进制转换',
+  isPost: true,
+  isHome: false,
+  isHighlightShrink: false,
+  isToc: true,
+  postUpdate: '2026-12-16 23:13:59'
+}</script><noscript><style type="text/css">#nav {
+    opacity: 1
+  }
+  .justified-gallery img {
+    opacity: 1
+  }
+
+  #recent-posts time,
+  #post-meta time {
+    display: inline !important
+  }</style></noscript><script>(win=>{
+    win.saveToLocal = {
+      set: function setWithExpiry(key, value, ttl) {
+        if (ttl === 0) return
+        const now = new Date()
+        const expiryDay = ttl * 86400000
+        const item = {
+          value: value,
+          expiry: now.getTime() + expiryDay,
+        }
+        localStorage.setItem(key, JSON.stringify(item))
+      },
+
+      get: function getWithExpiry(key) {
+        const itemStr = localStorage.getItem(key)
+
+        if (!itemStr) {
+          return undefined
+        }
+        const item = JSON.parse(itemStr)
+        const now = new Date()
+
+        if (now.getTime() > item.expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return item.value
+      }
+    }
+  
+    win.getScript = url => new Promise((resolve, reject) => {
+      const script = document.createElement('script')
+      script.src = url
+      script.async = true
+      script.onerror = reject
+      script.onload = script.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        script.onload = script.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(script)
+    })
+  
+    win.getCSS = url => new Promise((resolve, reject) => {
+      const link = document.createElement('link')
+      link.rel = 'stylesheet'
+      link.href = url
+      link.onload = () => resolve()
+      link.onerror = () => reject()
+      document.head.appendChild(link)
+    })
+  
+      win.activateDarkMode = function () {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      win.activateLightMode = function () {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+      const t = saveToLocal.get('theme')
+    
+          if (t === 'dark') activateDarkMode()
+          else if (t === 'light') activateLightMode()
+        
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        if (asideStatus === 'hide') {
+          document.documentElement.classList.add('hide-aside')
+        } else {
+          document.documentElement.classList.remove('hide-aside')
+        }
+      }
+    
+    const detectApple = () => {
+      if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+    })(window)</script><meta name="generator" content="Hexo 5.4.2"></head><body><div id="loading-box"><div class="loading-left-bg"></div><div class="loading-right-bg"></div><div class="spinner-box"><div class="configure-border-1"><div class="configure-core"></div></div><div class="configure-border-2"><div class="configure-core"></div></div><div class="loading-word">加载中...</div></div></div><script>const preloader = {
+  endLoading: () => {
+    document.body.style.overflow = 'auto';
+    document.getElementById('loading-box').classList.add("loaded")
+  },
+  initLoading: () => {
+    document.body.style.overflow = '';
+    document.getElementById('loading-box').classList.remove("loaded")
+
+  }
+}
+window.addEventListener('load',()=> { preloader.endLoading() })
+
+if (true) {
+  document.addEventListener('pjax:send', () => { preloader.initLoading() })
+  document.addEventListener('pjax:complete', () => { preloader.endLoading() })
+}</script><div id="web_bg"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img is-center"><img src="https://pic1.zhimg.com/50/v2-530bac941983a6aae866ab34b6290be2_720w.jpg?source=1940ef5c" onerror="onerror=null;src='/img/friend_404.gif'" alt="avatar"></div><div class="sidebar-site-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">492</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">10</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">98</div></a></div><hr><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page group hide" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> List</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/pictures/"><i class="fa-fw fas fa-images"></i><span> Gallery</span></a></li><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> Music</span></a></li><li><a class="site-page child" href="/movie/"><i class="fa-fw fas fa-video"></i><span> Movie</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url('/images/site/default-cover-2.jpg')"><nav id="nav"><span id="blog-info"><a href="/" title="1025's Blog"><img class="site-icon" src="/img/friend_404.gif"><span class="site-name">1025's Blog</span></a></span><div id="menus"><div id="search-button"><a class="site-page social-icon search" href="javascript:void(0);"><i class="fas fa-search fa-fw"></i><span> 搜索</span></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page group hide" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> List</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/pictures/"><i class="fa-fw fas fa-images"></i><span> Gallery</span></a></li><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> Music</span></a></li><li><a class="site-page child" href="/movie/"><i class="fa-fw fas fa-video"></i><span> Movie</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div><div id="toggle-menu"><a class="site-page" href="javascript:void(0);"><i class="fas fa-bars fa-fw"></i></a></div></div></nav><div id="post-info"><h1 class="post-title">【GESP】C++三级考试大纲知识点梳理（2）数据的进制转换</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-12-16T05:30:00.000Z" title="发表于 2026-12-16 13:30:00">2026-12-16</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-16T15:13:59.823Z" title="更新于 2026-12-16 23:13:59">2026-12-16</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/GESP1-8%E7%BA%A7%E5%AE%A2%E8%A7%82%E9%A2%98%E7%9F%A5%E8%AF%86%E7%82%B9%E5%A4%A7%E5%85%A8/">GESP1~8级客观题知识点大全</a><i class="fas fa-angle-right post-meta-separator"></i><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/GESP1-8%E7%BA%A7%E5%AE%A2%E8%A7%82%E9%A2%98%E7%9F%A5%E8%AF%86%E7%82%B9%E5%A4%A7%E5%85%A8/GESP-3%E7%BA%A7/">GESP-3级</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">字数总计:</span><span class="word-count">1.3k</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">阅读时长:</span><span>4分钟</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" data-flag-title="【GESP】C++三级考试大纲知识点梳理（2）数据的进制转换"><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">阅读量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="post-content" id="article-container"><blockquote><p>本文由《GESP-3级/【GESP】C++三级考试大纲知识点梳理（2）数据的进制转换.pdf》的课件 PDF 转换而来。</p></blockquote><h3 id="【GESP】C-三级考试大纲知识点梳理（�）数">【GESP】C++三级考试大纲知识点梳理（�）数</h3><h3 id="据的进制转换">据的进制转换</h3><p>一、各进制的定义与特点</p><p>(一) 二进制（Binary）</p><p>(二) 八进制（Octal）</p><p>(三) 十进制（Decimal）</p><p>(四) 十六进制（Hexadecimal）</p><p>二、 进制之间的转换</p><p>（一） 二进制与十进制转换</p><p>(二) 二进制与八进制转换</p><p>（三） 二进制与十六进制转换</p><p>(四) 十进制与八进制转换</p><p>(五) 十进制与十六进制转换</p><p>(六) 八进制与十六进制转换</p><p>三、总结</p><h3 id="一、各进制的定义与特点">一、各进制的定义与特点</h3><h4 id="一-二进制（Binary）">(一) 二进制（Binary）</h4><ul><li>基数： 2</li><li>符号： 0 和 1</li><li>特点：</li></ul><p>是计算机系统的基础语言。</p><p>○</p><p>易于通过物理电路（高低电平）实现。</p><p>○</p><ul><li>权值分布： 从右到左，每一位的权值为 (2 n ) （n从 0 开始） 。</li></ul><p>示例： 二进制数 1011 表示 (1 × 23 + 0 × 22 + 1 × 21 + 1 × 20 = 11) （十进制）。</p><h4 id="二-八进制（Octal）">(二) 八进制（Octal）</h4><ul><li>基数： 8</li><li>符号： 0, 1, 2, 3, 4, 5, 6, 7</li><li>特点：</li></ul><p>是二进制的简化表示，每3个二进制位对应1个八进制位。</p><p>○</p><ul><li>权值分布： 从右到左，每一位的权值为 (8 n ) （n从 0 开始） 。</li></ul><p>示例： 八进制数 17 表示 (1 × 81 + 7 × 80 = 15) （十进制）。</p><h4 id="三-十进制（Decimal）">(三) 十进制（Decimal）</h4><ul><li>基数： 10</li><li>符号： 0, 1, 2, 3, 4, 5, 6, 7, 8, 9</li><li>特点：</li></ul><p>是人类日常使用的数字系统。</p><p>○</p><p>○</p><p>对应权值为 (10n) 。</p><p>示例： 十进制数 156 表示 (1 × 10 2 + 5 × 10 1 + 6 × 10 0 = 156) 。</p><h4 id="四-十六进制（Hexadecimal）">(四) 十六进制（Hexadecimal）</h4><ul><li>基数： 16</li><li>符号： 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F （ A~F 对应 10~15）</li><li>特点：</li></ul><p>是二进制的简化表示，每4个二进制位对应1个十六进制位。</p><p>○</p><ul><li>权值分布： 从右到左，每一位的权值为 (16 n ) （n从 0 开始） 。</li></ul><p>示例： 十六进制数 1F 表示 (1 × 161 + 15 × 160 = 31) （十进制）。</p><h3 id="二、-进制之间的转换">二、 进制之间的转换</h3><h4 id="（一）-二进制与十进制转换">（一） 二进制与十进制转换</h4><ul><li>二进制转十进制：</li></ul><p>○</p><p>按位展开，乘以对应的 (2n) ，求和。</p><p>○ 示例： 1011 转十进制</p><p>(1 × 23 + 0 × 22 + 1 × 21 + 1 × 20 = 11) 。</p><ul><li>十进制转二进制：</li></ul><p>使用“除2取余法”，逆序排列余数。</p><p>○</p><p>○ 示例： (11) 转二进制</p><p>○ (11 ÷ 2 = 5)</p><p>余</p><p>(1)</p><p>○ (5 ÷ 2 = 2)</p><p>余</p><p>(1)</p><p>○ (2 ÷ 2 = 1)</p><p>余</p><p>(0)</p><p>○ (1 ÷ 2 = 0)</p><p>余</p><p>(1)</p><p>○ 结果： 1011 。</p><h4 id="二-二进制与八进制转换">(二) 二进制与八进制转换</h4><ul><li>二进制转八进制：</li></ul><p>每3位一组（从右到左），不足补0，按组计算。</p><p>○</p><p>○ 示例： 110101 转八进制</p><p>分组： 110 101 ，分别计算： 6 和 5 ，结果： 65 。</p><ul><li>八进制转二进制：</li></ul><p>每个八进制位转换为3位二进制。</p><p>○</p><p>○ 示例： 65 转二进制</p><p>6 转二进制为 110 ， 5 转二进制为 101 ，结果： 110101 。</p><h4 id="（三）-二进制与十六进制转换">（三） 二进制与十六进制转换</h4><ul><li>二进制转十六进制：</li></ul><p>每4位一组（从右到左），不足补0，按组计算。</p><p>○</p><p>○ 示例： 11010111 转十六进制</p><p>分组： 1101 0111 ，分别计算： D 和 7 ，结果： D7 。</p><ul><li>十六进制转二进制：</li></ul><p>每个十六进制位转换为4位二进制。</p><p>○</p><p>○ 示例： D7 转二进制</p><p>D 转二进制为 1101 ， 7 转二进制为 0111 ，结果： 11010111 。</p><h4 id="四-十进制与八进制转换">(四) 十进制与八进制转换</h4><ul><li>十进制转八进制：</li></ul><p>使用“除8取余法”，逆序排列余数。</p><p>○</p><p>○ 示例： (156) 转八进制</p><p>(156 ÷ 8 = 19)</p><p>余</p><p>(4)</p><p>(19 ÷ 8 = 2)</p><p>余</p><p>(3)</p><p>(2 ÷ 8 = 0)</p><p>余</p><p>(2)</p><p>○ 结果： 234 。</p><ul><li>八进制转十进制：</li></ul><p>○ 按位展开，乘以对应的 (8 n ) ，求和。</p><p>○ 示例： 234 转十进制</p><p>(2 × 82 + 3 × 81 + 4 × 80 = 156) 。</p><h4 id="五-十进制与十六进制转换">(五) 十进制与十六进制转换</h4><ul><li>十进制转十六进制：</li></ul><p>使用“除16取余法”，逆序排列余数。</p><p>○</p><p>○ 示例： (254) 转十六进制</p><p>(254 ÷ 16 = 15) 余 (14(E))</p><p>(15 ÷ 16 = 0) 余 (15(F))</p><p>○ 结果： FE 。</p><ul><li>十六进制转十进制：</li></ul><p>○ 按位展开，乘以对应的 (16 n ) ，求和。</p><p>○ 示例： FE 转十进制</p><p>(15 × 16 1 + 14 × 16 0 = 254) 。</p><h4 id="六-八进制与十六进制转换">(六) 八进制与十六进制转换</h4><ul><li>八进制转十六进制：</li></ul><p>先将八进制转换为二进制，再将二进制转换为十六进制。</p><p>○</p><p>○ 示例： 65 （八进制） → 110101 （二进制） → 35 （十六进制）。</p><ul><li>十六进制转八进制：</li></ul><p>先将十六进制转换为二进制，再将二进制转换为八进制。</p><p>○</p><p>○ 示例： 2F （十六进制） → 00101111 （二进制） → 57 （八进制）。</p><h3 id="三、总结">三、总结</h3><p>转换方向 方法</p><p>二进制 → 十进制 按位展开，乘以对应的 (2 n ) ，求和。</p><p>十进制 → 二进制 除2取余法，逆序排列。</p><p>二进制 → 八进制 每3位一组，不足补0，按组计算。</p><p>八进制 → 二进制 每个八进制位转换为3位二进制。</p><p>二进制 → 十六进制 每4位一组，不足补0，按组计算。</p><p>十六进制 → 二进制 每个十六进制位转换为4位二进制。</p><p>十进制 → 八进制 除8取余法，逆序排列。</p><p>八进制 → 十进制 按位展开，乘以对应的 (8 n ) ，求和。</p><p>十进制 → 十六进制 除16取余法，逆序排列。</p><p>十六进制 → 十进制 按位展开，乘以对应的 (16 n ) ，求和。</p><p>这些进制之间的转换是计算机科学中的基础知识，广泛用于计算机编程、网络通信和硬件设计等领域。</p><p><img src="/images/course/gesp-1-8-objective/012/p05-186.jpg" alt="讲义插图"></p></article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta">文章作者: </span><span class="post-copyright-info"><a href="https://lwkblog.github.io">1025</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta">文章链接: </span><span class="post-copyright-info"><a href="https://lwkblog.github.io/course/gesp-1-8-objective/012/">https://lwkblog.github.io/course/gesp-1-8-objective/012/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta">版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来自 <a href="https://lwkblog.github.io" target="_blank">1025's Blog</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/GESP/">GESP</a></div><div class="post_share"><div class="social-share" data-image="/images/site/default-cover-2.jpg" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="/css/vendor/share.min.css" media="print" onload="this.media='all'"><script src="/js/vendor/social-share.min.js" defer></script></div></div><div class="post-reward"><div class="reward-button"><i class="fas fa-qrcode"></i> 打赏</div><div class="reward-main"><ul class="reward-all"><li class="reward-item"><a href="/img/wechat.jpg" target="_blank"><img class="post-qr-code-img" src="/img/wechat.jpg" alt="wechat"></a><div class="post-qr-code-desc">wechat</div></li></ul></div></div><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><div><a href="/course/gesp-1-6-knowledge/002/" title="（1）数据类型转换"><img class="cover" src="/images/site/default-cover-1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">（1）数据类型转换</div></div></a></div><div><a href="/course/gesp-1-6-knowledge/003/" title="（2）多层分支-循环结构"><img class="cover" src="/images/site/default-cover-1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">（2）多层分支-循环结构</div></div></a></div><div><a href="/course/gesp-1-6-knowledge/001/" title="编程题知识点整理"><img class="cover" src="/images/site/default-cover-1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">编程题知识点整理</div></div></a></div><div><a href="/course/gesp-1-6-knowledge/004/" title="（3）常用数学函数"><img class="cover" src="/images/site/default-cover-1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">（3）常用数学函数</div></div></a></div><div><a href="/course/gesp-1-6-knowledge/005/" title="（1）原反补码"><img class="cover" src="/images/site/default-cover-1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">（1）原反补码</div></div></a></div><div><a href="/course/gesp-1-6-knowledge/006/" title="（2）进制转换"><img class="cover" src="/images/site/default-cover-1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">（2）进制转换</div></div></a></div></div></div><hr><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div><div id="comment-switch"><span class="first-comment">Valine</span><span class="switch-btn"></span><span class="second-comment">Disqus</span></div></div><div class="comment-wrap"><div><div class="vcomment" id="vcomment"></div></div><div><div id="disqus_thread"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info"><div class="is-center"><div class="avatar-img"><img src="https://pic1.zhimg.com/50/v2-530bac941983a6aae866ab34b6290be2_720w.jpg?source=1940ef5c" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"></div><div class="author-info__name">1025</div><div class="author-info__description"></div></div><div class="card-info-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">492</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">10</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">98</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://codeforces.com/profile/2607563994"><i class="fa-solid fa-code-compare"></i><span>MyCodeforces</span></a><div class="card-info-social-icons is-center"><a class="social-icon" href="https://github.com/1025lwk/1025lwk.github.io" target="_blank" title="My GitHub"><i class="fa-brands fa-git-alt"></i></a><a class="social-icon" href="https://atcoder.jp/users/1025hl" target="_blank" title="MyAtcoder"><i class="fa-solid fa-font"></i></a><a class="social-icon" href="https://www.luogu.com.cn/training/169412" target="_blank" title="Practice"><i class="fa-solid fa-poo"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">欢迎来到我的博客，这里是我的世界~Hi~ o(*￣▽￣*)ブ</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E3%80%90GESP%E3%80%91C-%E4%B8%89%E7%BA%A7%E8%80%83%E8%AF%95%E5%A4%A7%E7%BA%B2%E7%9F%A5%E8%AF%86%E7%82%B9%E6%A2%B3%E7%90%86%EF%BC%88%EF%BF%BD%EF%BC%89%E6%95%B0"><span class="toc-number">1.</span> <span class="toc-text">【GESP】C++三级考试大纲知识点梳理（�）数</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%8D%AE%E7%9A%84%E8%BF%9B%E5%88%B6%E8%BD%AC%E6%8D%A2"><span class="toc-number">2.</span> <span class="toc-text">据的进制转换</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E5%90%84%E8%BF%9B%E5%88%B6%E7%9A%84%E5%AE%9A%E4%B9%89%E4%B8%8E%E7%89%B9%E7%82%B9"><span class="toc-number">3.</span> <span class="toc-text">一、各进制的定义与特点</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%B8%80-%E4%BA%8C%E8%BF%9B%E5%88%B6%EF%BC%88Binary%EF%BC%89"><span class="toc-number">3.1.</span> <span class="toc-text">(一) 二进制（Binary）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%BA%8C-%E5%85%AB%E8%BF%9B%E5%88%B6%EF%BC%88Octal%EF%BC%89"><span class="toc-number">3.2.</span> <span class="toc-text">(二) 八进制（Octal）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%B8%89-%E5%8D%81%E8%BF%9B%E5%88%B6%EF%BC%88Decimal%EF%BC%89"><span class="toc-number">3.3.</span> <span class="toc-text">(三) 十进制（Decimal）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%9B%9B-%E5%8D%81%E5%85%AD%E8%BF%9B%E5%88%B6%EF%BC%88Hexadecimal%EF%BC%89"><span class="toc-number">3.4.</span> <span class="toc-text">(四) 十六进制（Hexadecimal）</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BA%8C%E3%80%81-%E8%BF%9B%E5%88%B6%E4%B9%8B%E9%97%B4%E7%9A%84%E8%BD%AC%E6%8D%A2"><span class="toc-number">4.</span> <span class="toc-text">二、 进制之间的转换</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%EF%BC%88%E4%B8%80%EF%BC%89-%E4%BA%8C%E8%BF%9B%E5%88%B6%E4%B8%8E%E5%8D%81%E8%BF%9B%E5%88%B6%E8%BD%AC%E6%8D%A2"><span class="toc-number">4.1.</span> <span class="toc-text">（一） 二进制与十进制转换</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%BA%8C-%E4%BA%8C%E8%BF%9B%E5%88%B6%E4%B8%8E%E5%85%AB%E8%BF%9B%E5%88%B6%E8%BD%AC%E6%8D%A2"><span class="toc-number">4.2.</span> <span class="toc-text">(二) 二进制与八进制转换</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%EF%BC%88%E4%B8%89%EF%BC%89-%E4%BA%8C%E8%BF%9B%E5%88%B6%E4%B8%8E%E5%8D%81%E5%85%AD%E8%BF%9B%E5%88%B6%E8%BD%AC%E6%8D%A2"><span class="toc-number">4.3.</span> <span class="toc-text">（三） 二进制与十六进制转换</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%9B%9B-%E5%8D%81%E8%BF%9B%E5%88%B6%E4%B8%8E%E5%85%AB%E8%BF%9B%E5%88%B6%E8%BD%AC%E6%8D%A2"><span class="toc-number">4.4.</span> <span class="toc-text">(四) 十进制与八进制转换</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%BA%94-%E5%8D%81%E8%BF%9B%E5%88%B6%E4%B8%8E%E5%8D%81%E5%85%AD%E8%BF%9B%E5%88%B6%E8%BD%AC%E6%8D%A2"><span class="toc-number">4.5.</span> <span class="toc-text">(五) 十进制与十六进制转换</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%85%AD-%E5%85%AB%E8%BF%9B%E5%88%B6%E4%B8%8E%E5%8D%81%E5%85%AD%E8%BF%9B%E5%88%B6%E8%BD%AC%E6%8D%A2"><span class="toc-number">4.6.</span> <span class="toc-text">(六) 八进制与十六进制转换</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E6%80%BB%E7%BB%93"><span class="toc-number">5.</span> <span class="toc-text">三、总结</span></a></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/course/cie/002/" title="知识点大纲"><img src="/images/site/default-cover-1.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="知识点大纲"></a><div class="content"><a class="title" href="/course/cie/002/" title="知识点大纲">知识点大纲</a><time datetime="2026-12-16T07:59:00.000Z" title="发表于 2026-12-16 15:59:00">2026-12-16</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/course/cie/001/" title="真题训练"><img src="/images/site/default-cover-1.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="真题训练"></a><div class="content"><a class="title" href="/course/cie/001/" title="真题训练">真题训练</a><time datetime="2026-12-16T07:58:00.000Z" title="发表于 2026-12-16 15:58:00">2026-12-16</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/course/lanqiao-preliminary/010/" title="（10）参考答案与简析"><img src="/images/site/default-cover-2.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="（10）参考答案与简析"></a><div class="content"><a class="title" href="/course/lanqiao-preliminary/010/" title="（10）参考答案与简析">（10）参考答案与简析</a><time datetime="2026-12-16T07:57:00.000Z" title="发表于 2026-12-16 15:57:00">2026-12-16</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/course/lanqiao-preliminary/009/" title="（9）信息安全"><img src="/images/site/default-cover-2.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="（9）信息安全"></a><div class="content"><a class="title" href="/course/lanqiao-preliminary/009/" title="（9）信息安全">（9）信息安全</a><time datetime="2026-12-16T07:56:00.000Z" title="发表于 2026-12-16 15:56:00">2026-12-16</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/course/lanqiao-preliminary/008/" title="（8）计算机网络"><img src="/images/site/default-cover-2.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="（8）计算机网络"></a><div class="content"><a class="title" href="/course/lanqiao-preliminary/008/" title="（8）计算机网络">（8）计算机网络</a><time datetime="2026-12-16T07:55:00.000Z" title="发表于 2026-12-16 15:55:00">2026-12-16</time></div></div></div></div></div></div></main><footer id="footer" style="background-image: url('/images/site/default-cover-2.jpg')"><div id="footer-wrap"><div class="copyright">&copy;2023 - 2026 By 1025</div><div class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly</a></div><div class="footer_custom_text">Hi, welcome to my <a target="_blank" rel="noopener" href="https://lwkblog.gitee.io/">blog</a>!</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="浅色和深色模式转换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside_config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="chat_btn" type="button" title="聊天"><i class="fas fa-sms"></i></button><a id="to_comment" href="#post-comment" title="直达评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><span id="loading-status"></span><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="is-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span> 数据库加载中</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="搜索文章" type="text"></div></div><hr><div id="local-search-results"></div></div></div><div id="search-mask"></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/vendor/fancybox.umd.min.js"></script><script src="/js/search/local-search.js"></script><div class="js-pjax"><script>if (!window.MathJax) {
+  window.MathJax = {
+    tex: {
+      inlineMath: [ ['$','$'], ["\\(","\\)"]],
+      tags: 'ams'
+    },
+    chtml: {
+      scale: 1.1
+    },
+    options: {
+      renderActions: {
+        findScript: [10, doc => {
+          for (const node of document.querySelectorAll('script[type^="math/tex"]')) {
+            const display = !!node.type.match(/; *mode=display/)
+            const math = new doc.options.MathItem(node.textContent, doc.inputJax[0], display)
+            const text = document.createTextNode('')
+            node.parentNode.replaceChild(text, node)
+            math.start = {node: text, delim: '', n: 0}
+            math.end = {node: text, delim: '', n: 0}
+            doc.math.push(math)
+          }
+        }, ''],
+        insertScript: [200, () => {
+          document.querySelectorAll('mjx-container').forEach(node => {
+            if (node.hasAttribute('display')) {
+              btf.wrap(node, 'div', { class: 'mathjax-overflow' })
+            } else {
+              btf.wrap(node, 'span', { class: 'mathjax-overflow' })
+            }
+          });
+        }, '', false]
+      }
+    }
+  }
+  
+  const script = document.createElement('script')
+  script.src = 'https://cdn.jsdelivr.net/npm/mathjax/es5/tex-mml-chtml.min.js'
+  script.id = 'MathJax-script'
+  script.async = true
+  document.head.appendChild(script)
+} else {
+  MathJax.startup.document.state(0)
+  MathJax.texReset()
+  MathJax.typeset()
+}</script><script>function loadValine () {
+  function initValine () {
+    const valine = new Valine(Object.assign({
+      el: '#vcomment',
+      appId: 'T4ZmL3yRi9k7xz6QEtS0H2jO-gzGzoHsz',
+      appKey: 'dxkZy1hOCexMwxvUS4TBskNa',
+      avatar: 'monsterid',
+      serverURLs: '',
+      emojiMaps: "",
+      path: window.location.pathname,
+      visitor: false
+    }, null))
+  }
+
+  if (typeof Valine === 'function') initValine() 
+  else getScript('https://cdn.jsdelivr.net/npm/valine/dist/Valine.min.js').then(initValine)
+}
+
+if ('Valine' === 'Valine' || !true) {
+  if (true) btf.loadComment(document.getElementById('vcomment'),loadValine)
+  else setTimeout(loadValine, 0)
+} else {
+  function loadOtherComment () {
+    loadValine()
+  }
+}</script><script>function loadDisqus () {
+  var disqus_config = function () {
+    this.page.url = 'https://lwkblog.github.io/course/gesp-1-8-objective/012/'
+    this.page.identifier = '/course/gesp-1-8-objective/012/'
+    this.page.title = '【GESP】C++三级考试大纲知识点梳理（2）数据的进制转换'
+  };
+
+  window.disqusReset = () => {
+    DISQUS.reset({
+      reload: true,
+      config: disqus_config
+    })
+  }
+
+  if (window.DISQUS) disqusReset()
+  else {
+    (function() { 
+      var d = document, s = d.createElement('script');
+      s.src = 'https://.disqus.com/embed.js';
+      s.setAttribute('data-timestamp', +new Date());
+      (d.head || d.body).appendChild(s);
+    })();
+  }
+
+  document.getElementById('darkmode').addEventListener('click', () => {
+    setTimeout(() => window.disqusReset(), 200)
+  })
+}
+
+if ('Valine' === 'Disqus' || !true) {
+  if (true) btf.loadComment(document.getElementById('disqus_thread'), loadDisqus)
+  else loadDisqus()
+} else {
+  function loadOtherComment () {
+    loadDisqus()
+  }
+}</script></div><script defer id="fluttering_ribbon" mobile="true" src="/js/vendor/canvas-fluttering-ribbon.min.js"></script><script id="canvas_nest" defer color="0,0,255" opacity="0.5" zindex="-1" count="99" mobile="false" src="/js/vendor/canvas-nest.min.js"></script><script src="/js/vendor/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
+POWERMODE.shake = false;
+POWERMODE.mobile = true;
+document.body.addEventListener('input', POWERMODE);</script><script id="click-show-text" src="/js/vendor/click-show-text.min.js" data-mobile="true" data-text="Dfs,Bfs,Dijkstra,Spfa,Floyd,Kruskal,Dp,BSGS,A*,RMQ,CDQ,FFT,NNT,Ploya" data-fontsize="20px" data-random="false" async></script><script src="/js/vendor/pjax.min.js"></script><script>let pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+var pjax = new Pjax({
+  elements: 'a:not([target="_blank"]):not([href="/music/"])',
+  selectors: pjaxSelectors,
+  cacheBust: false,
+  analytics: false,
+  scrollRestoration: false
+})
+
+document.addEventListener('pjax:send', function () {
+
+  // removeEventListener scroll 
+  window.tocScrollFn && window.removeEventListener('scroll', window.tocScrollFn)
+  window.scrollCollect && window.removeEventListener('scroll', scrollCollect)
+
+  document.getElementById('rightside').style.cssText = "opacity: ''; transform: ''"
+  
+  if (window.aplayers) {
+    for (let i = 0; i < window.aplayers.length; i++) {
+      if (!window.aplayers[i].options.fixed) {
+        window.aplayers[i].destroy()
+      }
+    }
+  }
+
+  typeof typed === 'object' && typed.destroy()
+
+  //reset readmode
+  const $bodyClassList = document.body.classList
+  $bodyClassList.contains('read-mode') && $bodyClassList.remove('read-mode')
+
+  typeof disqusjs === 'object' && disqusjs.destroy()
+})
+
+document.addEventListener('pjax:complete', function () {
+  window.refreshFn()
+
+  document.querySelectorAll('script[data-pjax]').forEach(item => {
+    const newScript = document.createElement('script')
+    const content = item.text || item.textContent || item.innerHTML || ""
+    Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+    newScript.appendChild(document.createTextNode(content))
+    item.parentNode.replaceChild(newScript, item)
+  })
+
+  GLOBAL_CONFIG.islazyload && window.lazyLoadInstance.update()
+
+  typeof chatBtnFn === 'function' && chatBtnFn()
+  typeof panguInit === 'function' && panguInit()
+
+  // google analytics
+  typeof gtag === 'function' && gtag('config', '', {'page_path': window.location.pathname});
+
+  // baidu analytics
+  typeof _hmt === 'object' && _hmt.push(['_trackPageview',window.location.pathname]);
+
+  typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
+
+  // prismjs
+  typeof Prism === 'object' && Prism.highlightAll()
+})
+
+document.addEventListener('pjax:error', (e) => {
+  if (e.request.status === 404) {
+    pjax.loadUrl('/404.html')
+  }
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>

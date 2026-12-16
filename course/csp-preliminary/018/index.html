@@ -1,0 +1,334 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><title>动态规划初步 | 1025's Blog</title><meta name="author" content="1025"><meta name="copyright" content="1025"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="动态规划是一种通过将复杂问题分解为更简单的重叠子问题来求解的方法。它与分治法的核心区别在于，分治的子问题是相互独立的，而…"><meta property="og:type" content="article"><meta property="og:title" content="动态规划初步"><meta property="og:url" content="https://lwkblog.github.io/course/csp-preliminary/018/index.html"><meta property="og:site_name" content="1025&#39;s Blog"><meta property="og:description" content="动态规划是一种通过将复杂问题分解为更简单的重叠子问题来求解的方法。它与分治法的核心区别在于，分治的子问题是相互独立的，而…"><meta property="og:locale" content="zh_CN"><meta property="og:image" content="https://lwkblog.github.io/img/posts/csp-j1.jpg"><meta property="article:published_time" content="2026-12-16T02:45:00.000Z"><meta property="article:modified_time" content="2026-12-16T15:13:47.234Z"><meta property="article:author" content="1025"><meta property="article:tag" content="CSP-J&#x2F;S"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://lwkblog.github.io/img/posts/csp-j1.jpg"><link rel="shortcut icon" href="https://www.logosc.cn/oss/icons/2022/05/27/nOPDe9rUUvMC63B.png"><link rel="canonical" href="https://lwkblog.github.io/course/csp-preliminary/018/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"><link rel="preconnect" href="//fonts.googleapis.com" crossorigin=""><link rel="preconnect" href="//busuanzi.ibruce.info"><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="/fontawesome/css/all.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="/css/vendor/fancybox.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Titillium+Web&amp;display=swap" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = { 
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.xml","preload":false,"languages":{"hits_empty":"找不到您查询的内容：${query}"}},
+  translate: undefined,
+  noticeOutdate: undefined,
+  highlight: {"plugin":"highlighjs","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false},
+  copy: {
+    success: '复制成功',
+    error: '复制错误',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '天',
+  date_suffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: {"limitCount":50,"languages":{"author":"作者: 1025","link":"链接: ","source":"来源: 1025's Blog","info":"著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。"}},
+  lightbox: 'fancybox',
+  Snackbar: undefined,
+  source: {
+    justifiedGallery: {
+      js: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.js',
+      css: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.css'
+    }
+  },
+  isPhotoFigcaption: true,
+  islazyload: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  }
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '动态规划初步',
+  isPost: true,
+  isHome: false,
+  isHighlightShrink: false,
+  isToc: true,
+  postUpdate: '2026-12-16 23:13:47'
+}</script><noscript><style type="text/css">#nav {
+    opacity: 1
+  }
+  .justified-gallery img {
+    opacity: 1
+  }
+
+  #recent-posts time,
+  #post-meta time {
+    display: inline !important
+  }</style></noscript><script>(win=>{
+    win.saveToLocal = {
+      set: function setWithExpiry(key, value, ttl) {
+        if (ttl === 0) return
+        const now = new Date()
+        const expiryDay = ttl * 86400000
+        const item = {
+          value: value,
+          expiry: now.getTime() + expiryDay,
+        }
+        localStorage.setItem(key, JSON.stringify(item))
+      },
+
+      get: function getWithExpiry(key) {
+        const itemStr = localStorage.getItem(key)
+
+        if (!itemStr) {
+          return undefined
+        }
+        const item = JSON.parse(itemStr)
+        const now = new Date()
+
+        if (now.getTime() > item.expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return item.value
+      }
+    }
+  
+    win.getScript = url => new Promise((resolve, reject) => {
+      const script = document.createElement('script')
+      script.src = url
+      script.async = true
+      script.onerror = reject
+      script.onload = script.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        script.onload = script.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(script)
+    })
+  
+    win.getCSS = url => new Promise((resolve, reject) => {
+      const link = document.createElement('link')
+      link.rel = 'stylesheet'
+      link.href = url
+      link.onload = () => resolve()
+      link.onerror = () => reject()
+      document.head.appendChild(link)
+    })
+  
+      win.activateDarkMode = function () {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      win.activateLightMode = function () {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+      const t = saveToLocal.get('theme')
+    
+          if (t === 'dark') activateDarkMode()
+          else if (t === 'light') activateLightMode()
+        
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        if (asideStatus === 'hide') {
+          document.documentElement.classList.add('hide-aside')
+        } else {
+          document.documentElement.classList.remove('hide-aside')
+        }
+      }
+    
+    const detectApple = () => {
+      if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+    })(window)</script><meta name="generator" content="Hexo 5.4.2"></head><body><div id="loading-box"><div class="loading-left-bg"></div><div class="loading-right-bg"></div><div class="spinner-box"><div class="configure-border-1"><div class="configure-core"></div></div><div class="configure-border-2"><div class="configure-core"></div></div><div class="loading-word">加载中...</div></div></div><script>const preloader = {
+  endLoading: () => {
+    document.body.style.overflow = 'auto';
+    document.getElementById('loading-box').classList.add("loaded")
+  },
+  initLoading: () => {
+    document.body.style.overflow = '';
+    document.getElementById('loading-box').classList.remove("loaded")
+
+  }
+}
+window.addEventListener('load',()=> { preloader.endLoading() })
+
+if (true) {
+  document.addEventListener('pjax:send', () => { preloader.initLoading() })
+  document.addEventListener('pjax:complete', () => { preloader.endLoading() })
+}</script><div id="web_bg"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img is-center"><img src="https://pic1.zhimg.com/50/v2-530bac941983a6aae866ab34b6290be2_720w.jpg?source=1940ef5c" onerror="onerror=null;src='/img/friend_404.gif'" alt="avatar"></div><div class="sidebar-site-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">492</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">10</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">98</div></a></div><hr><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page group hide" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> List</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/pictures/"><i class="fa-fw fas fa-images"></i><span> Gallery</span></a></li><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> Music</span></a></li><li><a class="site-page child" href="/movie/"><i class="fa-fw fas fa-video"></i><span> Movie</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url('/img/posts/csp-j1.jpg')"><nav id="nav"><span id="blog-info"><a href="/" title="1025's Blog"><img class="site-icon" src="/img/friend_404.gif"><span class="site-name">1025's Blog</span></a></span><div id="menus"><div id="search-button"><a class="site-page social-icon search" href="javascript:void(0);"><i class="fas fa-search fa-fw"></i><span> 搜索</span></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page group hide" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> List</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/pictures/"><i class="fa-fw fas fa-images"></i><span> Gallery</span></a></li><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> Music</span></a></li><li><a class="site-page child" href="/movie/"><i class="fa-fw fas fa-video"></i><span> Movie</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div><div id="toggle-menu"><a class="site-page" href="javascript:void(0);"><i class="fas fa-bars fa-fw"></i></a></div></div></nav><div id="post-info"><h1 class="post-title">动态规划初步</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-12-16T02:45:00.000Z" title="发表于 2026-12-16 10:45:00">2026-12-16</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-16T15:13:47.234Z" title="更新于 2026-12-16 23:13:47">2026-12-16</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/CSP-J-S%E5%88%9D%E8%B5%9B%E7%9F%A5%E8%AF%86%E7%82%B9%E5%A4%A7%E5%85%A8%EF%BC%88md%EF%BC%89/">CSP-J-S初赛知识点大全（md）</a><i class="fas fa-angle-right post-meta-separator"></i><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/CSP-J-S%E5%88%9D%E8%B5%9B%E7%9F%A5%E8%AF%86%E7%82%B9%E5%A4%A7%E5%85%A8%EF%BC%88md%EF%BC%89/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E4%B8%8E%E5%A4%8D%E6%9D%82%E5%BA%A6/">算法基础与复杂度</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">字数总计:</span><span class="word-count">3.8k</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">阅读时长:</span><span>12分钟</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" data-flag-title="动态规划初步"><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">阅读量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="post-content" id="article-container"><blockquote><p><strong>考试定位</strong>：动态规划（Dynamic Programming, DP）是CSP-J初赛与复赛中的<strong>核心难点与绝对重点</strong>，在试卷中占分极高。在初赛的选择题中，通常占1~2题（约2~4分），主要考查概念辨析与简单递推；而在阅读程序和完善程序题中，DP是<strong>压轴题的常客</strong>，通常占据阅读程序最后一题和完善程序至少一题（合计约27分）。2025年考纲中，DP难度系数高达<strong>5级</strong>，并在入门级新增了“多维动态规划”考点。掌握DP，是你在初赛中取得高分的关键。</p></blockquote><h3 id="一、动态规划的核心思想">一、动态规划的核心思想</h3><h4 id="1-1-从分治到DP：解决重复计算">1.1 从分治到DP：解决重复计算</h4><p>动态规划是一种通过将复杂问题分解为更简单的<strong>重叠子问题</strong>来求解的方法。它与分治法的核心区别在于，分治的子问题是相互独立的，而<strong>DP的子问题是重叠的</strong>（一个子问题的解会被多次用到）。</p><p>动态规划的关键在于“<strong>记忆化</strong>”（Memoization），即<strong>系统性地记录下所有子问题的解</strong>，下次需要时直接查表，从而将指数级的时间复杂度降至多项式级。一个经典的例子是斐波那契数列：递归求解<code>fib(5)</code>时，<code>fib(3)</code>会被重复计算多次，导致时间复杂度为$ O(2ⁿ) $；而DP通过存储子问题结果，可将时间复杂度优化到$ O(n) $。</p><h4 id="1-2-动态规划的核心要素">1.2 动态规划的核心要素</h4><p>一个问题能用DP求解，通常需要满足两个核心性质：</p><table><thead><tr><th style="text-align:left">核心性质</th><th style="text-align:left">定义</th><th style="text-align:left">通俗理解</th></tr></thead><tbody><tr><td style="text-align:left"><strong>最优子结构</strong></td><td style="text-align:left">问题的最优解包含其子问题的最优解。即全局最优可由局部最优推导而来。</td><td style="text-align:left">你能通过“上一步最优”推导“这一步最优”。</td></tr><tr><td style="text-align:left"><strong>重叠子问题</strong></td><td style="text-align:left">在求解过程中，许多子问题的计算会被重复执行。</td><td style="text-align:left">同一件事要反复做，所以必须“记小本本”避免重算。</td></tr></tbody></table><p><strong>⏳</strong>** 高频命题点**：</p><ul><li>动态规划与分治法的区别：<strong>子问题是否重叠</strong>。</li><li>动态规划与贪心算法的区别：贪心只做当前最优的单一选择，DP会考虑所有可能的子问题组合。</li></ul><hr><h3 id="二、动态规划的实现方式">二、动态规划的实现方式</h3><p>动态规划主要有两种代码实现方式，它们是初赛阅读程序题的高频考点。</p><h4 id="2-1-自顶向下（Top-Down）与记忆化搜索">2.1 自顶向下（Top-Down）与记忆化搜索</h4><p>这种方式从原问题出发，通过<strong>递归</strong>求解。在每次递归调用时，先检查子问题的结果是否已经计算过并存储：</p><ul><li>如果是，直接返回存储的结果（<strong>查表</strong>）。</li><li>如果否，进行计算，并将结果<strong>存入表格</strong>（记忆化）。</li></ul><p>这种方式代码逻辑与纯粹的递归思考一致，非常直观。</p><h4 id="2-2-自底向上（Bottom-Up）与递推">2.2 自底向上（Bottom-Up）与递推</h4><p>这种方式完全<strong>避免递归</strong>。它从<strong>最小的子问题</strong>开始，用循环迭代地计算并填充DP表格（通常是数组）。计算当前问题时，它所依赖的更小子问题的解都已经被计算并存储好了。由于避免了递归调用的开销，这种方式在竞赛中更为常见。</p><h4 id="2-3-两种方式对比">2.3 两种方式对比</h4><table><thead><tr><th style="text-align:left">实现方式</th><th style="text-align:left">核心机制</th><th style="text-align:left">代码特征</th><th style="text-align:left">常见场景</th></tr></thead><tbody><tr><td style="text-align:left"><strong>自顶向下</strong></td><td style="text-align:left">递归 + 记忆化查表</td><td style="text-align:left">递归函数内加<code>if (memo[n] != -1)</code>判断</td><td style="text-align:left">树形DP、状态转移逻辑复杂的情况</td></tr><tr><td style="text-align:left"><strong>自底向上</strong></td><td style="text-align:left">循环 + 数组递推</td><td style="text-align:left">用<code>for</code>循环填充<code>dp[]</code>数组，<code>dp[i] = ...</code></td><td style="text-align:left"><strong>初赛最常见</strong>，几乎所有的完善程序题</td></tr></tbody></table><hr><h3 id="三、动态规划的解题四要素">三、动态规划的解题四要素</h3><p>无论题目多么复杂，DP题都可以分解为以下四个核心步骤，这些是完善程序题的常考填空位置。</p><table><thead><tr><th style="text-align:left">要素</th><th style="text-align:left">说明</th><th style="text-align:left">初赛考试中的关键点</th></tr></thead><tbody><tr><td style="text-align:left"><strong>① 定义状态</strong></td><td style="text-align:left">定义<code>dp[i]</code>或<code>dp[i][j]</code>等数组元素的具体含义。<strong>好的状态定义要满足“无后效性”</strong>，即当前状态的决策仅依赖于之前的状态，不受后续状态影响。</td><td style="text-align:left">常作为完善程序题的空缺位置，需要理解数组维度的含义。</td></tr><tr><td style="text-align:left"><strong>② 写出状态转移方程</strong></td><td style="text-align:left">这是算法的<strong>灵魂</strong>。描述如何从已知的子问题解推导出当前问题的解，例如 <code>dp[i] = min(dp[i-1], dp[i-2]) + cost[i]</code>。</td><td style="text-align:left">完善程序的核心填空位置，需根据上下文逻辑推导出递推公式。</td></tr><tr><td style="text-align:left"><strong>③ 确定初始化条件</strong></td><td style="text-align:left">为DP表格的基础状态赋初始值，是递推的起点。例如爬楼梯问题中，<code>dp[0]=1</code>，<code>dp[1]=1</code>。</td><td style="text-align:left">数组初始化和边界条件的赋值是常考填空位置。</td></tr><tr><td style="text-align:left"><strong>④ 确定计算顺序与最终答案</strong></td><td style="text-align:left">确定是从前到后、从后到前、还是二维表格的特定遍历顺序。最终答案可能是<code>dp[n]</code>或所有状态中的最大值。</td><td style="text-align:left">循环的起止边界和最终输出值的位置是常见考点。</td></tr></tbody></table><hr><h3 id="四、经典动态规划模型（初赛必考）">四、经典动态规划模型（初赛必考）</h3><p>初赛中，DP主要通过阅读程序和完善程序题来考查，以下模型是重中之重。</p><h4 id="4-1-线性DP">4.1 线性DP</h4><ul><li><strong>最大子段和</strong>：<code>dp[i] = max(dp[i-1] + a[i], a[i])</code>，即要么包含前面的子段，要么单独成段。最终答案取所有<code>dp[i]</code>的最大值。</li><li><strong>最长上升子序列 (LIS)</strong> ：<code>dp[i]</code>定义为以第i个元素结尾的LIS长度。<code>dp[i] = max(dp[j] + 1)</code>，其中<code>j &lt; i</code>且<code>a[j] &lt; a[i]</code>。</li><li><strong>爬楼梯/最小成本路径</strong>：2024年初赛阅读程序题考查了“爬楼梯最小成本”问题。状态转移方程为 <code>dp[i] = min(dp[i-1], dp[i-2]) + cost[i]</code>，要求能读懂代码并手工模拟DP表格的填写过程。</li></ul><h4 id="4-2-坐标DP">4.2 坐标DP</h4><ul><li><strong>过河卒</strong>：<code>dp[i][j]</code>表示从起点走到<code>(i, j)</code>的路径数。状态转移方程：<code>dp[i][j] = dp[i-1][j] + dp[i][j-1]</code>，并需要特殊处理马的控制点。</li><li><strong>方格取数</strong>：2023年考查的多维DP模型，<code>dp[i][j][k]</code>表示两条路径的状态。</li></ul><h4 id="4-3-背包DP">4.3 背包DP</h4><ul><li><strong>01背包</strong>：<code>dp[j] = max(dp[j], dp[j - w[i]] + v[i])</code>。核心思想是每个物品只能选一次，空间优化需要<strong>倒序</strong>遍历容量。</li><li><strong>完全背包</strong>：<code>dp[j] = max(dp[j], dp[j - w[i]] + v[i])</code>。核心思想是每个物品可以选无限次，空间优化需要<strong>正序</strong>遍历容量。</li></ul><h4 id="4-4-区间DP与多维DP（提高篇）">4.4 区间DP与多维DP（提高篇）</h4><ul><li><strong>区间DP</strong>：代表模型为“乘积最大” (<code>dp[i][j] = max(dp[i][k] * dp[k+1][j])</code>），通常时间复杂度为O(n³)。</li><li><strong>多维动态规划</strong>：<strong>2025年考纲新增考点</strong>，你需要能理解多维DP状态的定义和转移方程的代码实现。</li></ul><hr><h3 id="五、真题练习">五、真题练习</h3><h4 id="5-1-主要练习平台">5.1 主要练习平台</h4><table><thead><tr><th style="text-align:left">资源</th><th style="text-align:left">链接/编号</th></tr></thead><tbody><tr><td style="text-align:left"><strong>洛谷 CSP-J 真题题单</strong></td><td style="text-align:left"><code>https://www.luogu.com.cn/training/527071</code></td></tr><tr><td style="text-align:left"><strong>CSP-J 历年真题</strong></td><td style="text-align:left"><code>https://www.luogu.com.cn/problem/list?tag=343</code></td></tr><tr><td style="text-align:left"><strong>2025年CSP初赛动态规划专题与配套练习</strong></td><td style="text-align:left"><code>https://www.luogu.com.cn/training/527071</code></td></tr><tr><td style="text-align:left"><strong>动态规划,dp - 题库</strong></td><td style="text-align:left"><code>https://hydro.ac</code></td></tr><tr><td style="text-align:left"><strong>洛谷 P14360 [CSP-J 2025] 多边形</strong></td><td style="text-align:left"><code>https://www.luogu.com.cn/problem/P14360</code></td></tr><tr><td style="text-align:left"><strong>洛谷 P1048 [NOIP2005] 采药</strong></td><td style="text-align:left"><code>https://www.luogu.com.cn/problem/P1048</code></td></tr><tr><td style="text-align:left"><strong>洛谷 P1002 [NOIP2002] 过河卒</strong></td><td style="text-align:left"><code>https://www.luogu.com.cn/problem/P1002</code></td></tr><tr><td style="text-align:left"><strong>洛谷 P1115 最大子段和</strong></td><td style="text-align:left"><code>https://www.luogu.com.cn/problem/P1115</code></td></tr><tr><td style="text-align:left"><strong>2023年CSP-J初赛真题详解</strong></td><td style="text-align:left"><code>https://wenku.csdn.net/doc/3eh9cv4ucudu</code></td></tr><tr><td style="text-align:left"><strong>2024年CSP-J初赛阅读程序题解析</strong></td><td style="text-align:left"><code>https://wenku.csdn.net/doc/6qwc0yrzgy</code></td></tr><tr><td style="text-align:left"><strong>2025年CSP初赛阅读程序考点预测</strong></td><td style="text-align:left"><code>https://mp.weixin.qq.com/s?__biz=MzUzNTk5NDUyMA==&amp;mid=2247487023&amp;idx=1&amp;sn=4d7b509dad3e29bbeb0ede3d6876a847</code></td></tr></tbody></table><h4 id="5-2-配套练习资源">5.2 配套练习资源</h4><table><thead><tr><th style="text-align:left">资源</th><th style="text-align:left">链接/说明</th></tr></thead><tbody><tr><td style="text-align:left"><strong>CSP-J/S 动态规划模版讲解</strong></td><td style="text-align:left"><code>https://blog.csdn.net/stillwatersss/article/details/151870387</code></td></tr><tr><td style="text-align:left"><strong>CSP-J（普及组）赛前攻略之动态规划（重点）</strong></td><td style="text-align:left"><code>https://mp.weixin.qq.com/s?__biz=MzkwNzQxMzc1Mw==&amp;mid=2247484762&amp;idx=1&amp;sn=fcbf0e679903b7e5a7bfb1ca44536866</code></td></tr><tr><td style="text-align:left"><strong>信息学奥赛初赛天天练-29-CSP-J2022阅读程序</strong></td><td style="text-align:left"><code>https://www.cnblogs.com/myeln/p/18257562</code></td></tr><tr><td style="text-align:left"><strong>动态规划在CSP-J/S GESP C++真题类型总结和学习要点</strong></td><td style="text-align:left"><code>https://mp.weixin.qq.com/s?__biz=...</code></td></tr><tr><td style="text-align:left"><strong>2000-2024CSP-J历年第二轮真题考点分析归纳</strong></td><td style="text-align:left"><code>https://blog.csdn.net/lan_in/article/details/149274965</code></td></tr><tr><td style="text-align:left"><strong>全国青少年CSP-J编程竞赛真题解析</strong></td><td style="text-align:left">图书，汇总2019年以来的真题并附带模拟试卷</td></tr></tbody></table><h4 id="5-3-典型真题示例">5.3 典型真题示例</h4><h5 id="📌-阅读程序题——爬楼梯最小成本（2024年）">📌 阅读程序题——爬楼梯最小成本（2024年）</h5><blockquote><p><strong>CSP-J 2024年阅读程序第2题</strong>：代码实现了一个DP算法，解决“爬楼梯最小成本”问题：<code>dp[i] = min(dp[i-1], dp[i-2]) + cost[i-1]</code>。题目要求判断特定输入下的输出结果、分析修改代码后可能产生的问题等。</p><p><strong>核心考点</strong>：阅读并理解DP代码，模拟DP表格的填写过程，进行边界条件分析。</p><p><strong>练习链接</strong>：<code>https://wenku.csdn.net/doc/6qwc0yrzgy</code>、<code>https://cloud.tencent.com.cn/developer/article/2313953</code></p></blockquote><h5 id="📌-阅读程序题——递归与DP结合（2022年）">📌 阅读程序题——递归与DP结合（2022年）</h5><blockquote><p><strong>CSP-J 2022年阅读程序第2题</strong>：程序包含两个函数<code>f</code>（递归实现）和<code>g</code>（动态规划实现），功能相同。要求分析递归的调用次数、DP的时间复杂度（正确答案为 <strong>O(n²m)</strong>）以及特定输入下的输出结果等。</p><p><strong>核心考点</strong>：递归与DP两种实现方式的对比，DP算法的时间复杂度分析。</p><p><strong>练习链接</strong>：<code>https://www.cnblogs.com/myeln/p/18257562</code>、<code>https://blog.csdn.net/lq1990717/article/details/126992019/#t1</code></p></blockquote><h5 id="📌-完善程序题——编辑距离（2023年）">📌 完善程序题——编辑距离（2023年）</h5><blockquote><p><strong>CSP-J 2023年完善程序题</strong>：给出仅含插入、删除、替换三种操作的编辑距离DP框架，留空初始化边界条件、状态转移方程及结果提取三处关键代码。</p><p><strong>核心考点</strong>：理解编辑距离的DP状态定义（<code>dp[i][j]</code>表示源串前i个字符与目标串前j个字符的最短编辑距离），掌握状态转移方程的填写。</p><p><strong>练习链接</strong>：<code>https://wenku.csdn.net/doc/3eh9cv4ucudu</code></p></blockquote><h5 id="📌-完善程序题——数字金字塔（2019年）">📌 完善程序题——数字金字塔（2019年）</h5><blockquote><p><strong>CSP-J 2019年完善程序题</strong>：给定一个数字金字塔，求从顶部到底部的最大路径和。典型的坐标DP模型，要求填写状态转移方程的核心代码。</p><p><strong>练习链接</strong>：<code>https://www.cnblogs.com/myeln/</code>（信息学奥赛初赛天天练系列）</p></blockquote><h5 id="📌-选择题——DP基本概念辨析">📌 选择题——DP基本概念辨析</h5><blockquote><p><strong>CSP-J 初赛模拟题</strong>：下列有关动态规划的说法中，错误的是（ ）。<br>A. 动态规划通常用于求解最优化问题 B. 动态规划可以避免重复计算子问题 C. 动态规划需要使用额外的空间存储子问题的解 D. 动态规划的时间复杂度一定低于贪心算法</p><p><strong>答案</strong>：D。动态规划与贪心算法没有绝对的时间复杂度高低之分。通常DP的复杂度更高，但能解决更复杂的问题。</p><p><strong>练习链接</strong>：<code>https://www.cnblogs.com/myeln/</code>（信息学奥赛初赛天天练系列）</p></blockquote><h4 id="5-4-知识点分类真题索引">5.4 知识点分类真题索引</h4><table><thead><tr><th style="text-align:left">知识点</th><th style="text-align:left">典型考查年份</th><th style="text-align:left">考查方式与说明</th></tr></thead><tbody><tr><td style="text-align:left">动态规划的基本概念与性质</td><td style="text-align:left">常考</td><td style="text-align:left">选择题：最优子结构、重叠子问题、与分治/贪心的区别</td></tr><tr><td style="text-align:left">记忆化搜索与递推</td><td style="text-align:left">2022年</td><td style="text-align:left">阅读程序：同一问题用递归+记忆化与DP递推两种方式实现</td></tr><tr><td style="text-align:left">线性DP（最大子段和/爬楼梯）</td><td style="text-align:left">2024年</td><td style="text-align:left">阅读程序：爬楼梯最小成本，模拟DP表格</td></tr><tr><td style="text-align:left">字符串DP（编辑距离）</td><td style="text-align:left">2023年</td><td style="text-align:left">完善程序：填写状态转移方程与边界条件</td></tr><tr><td style="text-align:left">坐标DP（数字金字塔/过河卒）</td><td style="text-align:left">2019年</td><td style="text-align:left">完善程序/复赛：<code>dp[i][j]</code>的递推实现</td></tr><tr><td style="text-align:left">背包DP（01背包/完全背包）</td><td style="text-align:left">常考</td><td style="text-align:left">阅读/完善程序：空间优化（倒序/正序）与状态转移</td></tr><tr><td style="text-align:left">多维动态规划</td><td style="text-align:left">2025年新增</td><td style="text-align:left">阅读程序：多维数组的状态定义与转移方程</td></tr><tr><td style="text-align:left">区间DP（乘积最大）</td><td style="text-align:left">常考</td><td style="text-align:left">复赛：<code>dp[i][j]</code>表示区间最优解</td></tr><tr><td style="text-align:left">DP的时间复杂度分析</td><td style="text-align:left">2022年</td><td style="text-align:left">阅读程序选择题：如判断算法$ g(n,m) $复杂度为$ O(n²m) $</td></tr></tbody></table><h4 id="5-5-更多备考资源">5.5 更多备考资源</h4><ul><li><strong>OI-Wiki</strong>（<code>oi-wiki.org</code>）：信息学竞赛综合知识库，涵盖动态规划理论基础、经典模型和代码模板。</li><li><strong>《全国青少年 CSP-J 编程竞赛真题解析》</strong> （人民邮电出版社）：汇总2019年以来的真题，含动态规划专题讲解和模拟题。</li><li><strong>《信息学奥赛一本通·初赛真题解析》</strong> （清华大学出版社）：收录历年阅读程序和完善程序真题，含DP部分逐题解析。</li><li><strong>《CCF CSP第一轮认证一本通》</strong>（清华大学出版社）：第5章和第6章专门讲解阅读程序和完善程序题，包含动态规划的解题思路和方法。</li><li><strong>2025年CSP初赛阅读程序考点预测</strong>（微信公众号）：重点解读新增的“多维动态规划”考点与备考策略。</li><li><strong>CSP-J（普及组）赛前攻略之动态规划（重点）</strong>（微信公众号）：系统讲解DP的基本思路、核心要素与解题步骤，含大量经典例题分析。</li></ul><blockquote><p><strong>备考建议</strong>：动态规划是CSP-J初赛<strong>分值最高、难度最大</strong>的板块之一。备考中务必掌握<strong>五大核心能力</strong>：</p><ol><li><strong>概念辨析</strong>：能准确区分DP、分治与贪心。DP的核心特征是“重叠子问题”与“最优子结构”。</li><li><strong>要素拆解</strong>：面对一段程序，能快速识别出<strong>状态定义</strong>（数组的含义）、<strong>状态转移方程</strong>（递推的核心公式）和<strong>初始化条件</strong>。这是解完善程序题的关键。</li><li><strong>模拟演算</strong>：考场上遇到复杂的DP代码时，要沉下心来通过<strong>手工模拟DP表格</strong>的填写过程来理解算法。这是攻克阅读程序题最稳健的方法。</li><li><strong>模型积累</strong>：熟练掌握<strong>线性DP、坐标DP、背包DP</strong>等经典模型的状态定义与转移方程。完善程序题往往是这些经典模型的变体。</li><li><strong>新增考点</strong>：<strong>2025年考纲新增了“多维动态规划”</strong>，需要关注多维数组的状态设计。</li></ol><p>备考时，建议在洛谷等平台上重点完成<strong>2022~2024年阅读程序题</strong>和<strong>2023、2019年完善程序题</strong>中的DP题目。这几年的真题是理解初赛DP考查方式的绝佳范本。考前将01背包、编辑距离、最大子段和等经典模型的代码模板默写一遍，考场上可直接套用，能节省大量时间。</p><p><strong>⚠️</strong>** 2025 年真题提示**：2025 年 CSP-J 初赛已于 2025 年 9 月 20 日举行，目前真题已在多个平台公布。DP在阅读程序和完善程序中仍是区分度最高的核心内容，预计2026年的考试中，<strong>多维动态规划</strong>作为新增考点，其考查概率和分值占比可能会进一步提升。本文中引用的历年真题示例均来源于公开渠道，建议以 CCF 官方最终公布的真题为准。</p></blockquote><hr></article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta">文章作者: </span><span class="post-copyright-info"><a href="https://lwkblog.github.io">1025</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta">文章链接: </span><span class="post-copyright-info"><a href="https://lwkblog.github.io/course/csp-preliminary/018/">https://lwkblog.github.io/course/csp-preliminary/018/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta">版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来自 <a href="https://lwkblog.github.io" target="_blank">1025's Blog</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/CSP-J-S/">CSP-J/S</a></div><div class="post_share"><div class="social-share" data-image="/img/posts/csp-j1.jpg" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="/css/vendor/share.min.css" media="print" onload="this.media='all'"><script src="/js/vendor/social-share.min.js" defer></script></div></div><div class="post-reward"><div class="reward-button"><i class="fas fa-qrcode"></i> 打赏</div><div class="reward-main"><ul class="reward-all"><li class="reward-item"><a href="/img/wechat.jpg" target="_blank"><img class="post-qr-code-img" src="/img/wechat.jpg" alt="wechat"></a><div class="post-qr-code-desc">wechat</div></li></ul></div></div><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><div><a href="/course/csp-j-prelim-training/001/" title="提高模拟卷2"><img class="cover" src="/img/posts/csp-j1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">提高模拟卷2</div></div></a></div><div><a href="/course/csp-j-prelim-training/003/" title="提高组答案2(1)"><img class="cover" src="/img/posts/csp-j1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">提高组答案2(1)</div></div></a></div><div><a href="/course/csp-j-prelim-training/002/" title="提高模拟卷3"><img class="cover" src="/img/posts/csp-j1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">提高模拟卷3</div></div></a></div><div><a href="/course/csp-j-prelim-training/005/" title="普及模拟卷5"><img class="cover" src="/img/posts/csp-j1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">普及模拟卷5</div></div></a></div><div><a href="/course/csp-j-prelim-training/004/" title="提高组答案3(1)"><img class="cover" src="/img/posts/csp-j1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">提高组答案3(1)</div></div></a></div><div><a href="/course/csp-j-prelim-training/006/" title="普及组模拟卷7"><img class="cover" src="/img/posts/csp-j1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">普及组模拟卷7</div></div></a></div></div></div><hr><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div><div id="comment-switch"><span class="first-comment">Valine</span><span class="switch-btn"></span><span class="second-comment">Disqus</span></div></div><div class="comment-wrap"><div><div class="vcomment" id="vcomment"></div></div><div><div id="disqus_thread"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info"><div class="is-center"><div class="avatar-img"><img src="https://pic1.zhimg.com/50/v2-530bac941983a6aae866ab34b6290be2_720w.jpg?source=1940ef5c" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"></div><div class="author-info__name">1025</div><div class="author-info__description"></div></div><div class="card-info-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">492</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">10</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">98</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://codeforces.com/profile/2607563994"><i class="fa-solid fa-code-compare"></i><span>MyCodeforces</span></a><div class="card-info-social-icons is-center"><a class="social-icon" href="https://github.com/1025lwk/1025lwk.github.io" target="_blank" title="My GitHub"><i class="fa-brands fa-git-alt"></i></a><a class="social-icon" href="https://atcoder.jp/users/1025hl" target="_blank" title="MyAtcoder"><i class="fa-solid fa-font"></i></a><a class="social-icon" href="https://www.luogu.com.cn/training/169412" target="_blank" title="Practice"><i class="fa-solid fa-poo"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">欢迎来到我的博客，这里是我的世界~Hi~ o(*￣▽￣*)ブ</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92%E7%9A%84%E6%A0%B8%E5%BF%83%E6%80%9D%E6%83%B3"><span class="toc-number">1.</span> <span class="toc-text">一、动态规划的核心思想</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#1-1-%E4%BB%8E%E5%88%86%E6%B2%BB%E5%88%B0DP%EF%BC%9A%E8%A7%A3%E5%86%B3%E9%87%8D%E5%A4%8D%E8%AE%A1%E7%AE%97"><span class="toc-number">1.1.</span> <span class="toc-text">1.1 从分治到DP：解决重复计算</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#1-2-%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92%E7%9A%84%E6%A0%B8%E5%BF%83%E8%A6%81%E7%B4%A0"><span class="toc-number">1.2.</span> <span class="toc-text">1.2 动态规划的核心要素</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92%E7%9A%84%E5%AE%9E%E7%8E%B0%E6%96%B9%E5%BC%8F"><span class="toc-number">2.</span> <span class="toc-text">二、动态规划的实现方式</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#2-1-%E8%87%AA%E9%A1%B6%E5%90%91%E4%B8%8B%EF%BC%88Top-Down%EF%BC%89%E4%B8%8E%E8%AE%B0%E5%BF%86%E5%8C%96%E6%90%9C%E7%B4%A2"><span class="toc-number">2.1.</span> <span class="toc-text">2.1 自顶向下（Top-Down）与记忆化搜索</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#2-2-%E8%87%AA%E5%BA%95%E5%90%91%E4%B8%8A%EF%BC%88Bottom-Up%EF%BC%89%E4%B8%8E%E9%80%92%E6%8E%A8"><span class="toc-number">2.2.</span> <span class="toc-text">2.2 自底向上（Bottom-Up）与递推</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#2-3-%E4%B8%A4%E7%A7%8D%E6%96%B9%E5%BC%8F%E5%AF%B9%E6%AF%94"><span class="toc-number">2.3.</span> <span class="toc-text">2.3 两种方式对比</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92%E7%9A%84%E8%A7%A3%E9%A2%98%E5%9B%9B%E8%A6%81%E7%B4%A0"><span class="toc-number">3.</span> <span class="toc-text">三、动态规划的解题四要素</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%9B%9B%E3%80%81%E7%BB%8F%E5%85%B8%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92%E6%A8%A1%E5%9E%8B%EF%BC%88%E5%88%9D%E8%B5%9B%E5%BF%85%E8%80%83%EF%BC%89"><span class="toc-number">4.</span> <span class="toc-text">四、经典动态规划模型（初赛必考）</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#4-1-%E7%BA%BF%E6%80%A7DP"><span class="toc-number">4.1.</span> <span class="toc-text">4.1 线性DP</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#4-2-%E5%9D%90%E6%A0%87DP"><span class="toc-number">4.2.</span> <span class="toc-text">4.2 坐标DP</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#4-3-%E8%83%8C%E5%8C%85DP"><span class="toc-number">4.3.</span> <span class="toc-text">4.3 背包DP</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#4-4-%E5%8C%BA%E9%97%B4DP%E4%B8%8E%E5%A4%9A%E7%BB%B4DP%EF%BC%88%E6%8F%90%E9%AB%98%E7%AF%87%EF%BC%89"><span class="toc-number">4.4.</span> <span class="toc-text">4.4 区间DP与多维DP（提高篇）</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BA%94%E3%80%81%E7%9C%9F%E9%A2%98%E7%BB%83%E4%B9%A0"><span class="toc-number">5.</span> <span class="toc-text">五、真题练习</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#5-1-%E4%B8%BB%E8%A6%81%E7%BB%83%E4%B9%A0%E5%B9%B3%E5%8F%B0"><span class="toc-number">5.1.</span> <span class="toc-text">5.1 主要练习平台</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#5-2-%E9%85%8D%E5%A5%97%E7%BB%83%E4%B9%A0%E8%B5%84%E6%BA%90"><span class="toc-number">5.2.</span> <span class="toc-text">5.2 配套练习资源</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#5-3-%E5%85%B8%E5%9E%8B%E7%9C%9F%E9%A2%98%E7%A4%BA%E4%BE%8B"><span class="toc-number">5.3.</span> <span class="toc-text">5.3 典型真题示例</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%F0%9F%93%8C-%E9%98%85%E8%AF%BB%E7%A8%8B%E5%BA%8F%E9%A2%98%E2%80%94%E2%80%94%E7%88%AC%E6%A5%BC%E6%A2%AF%E6%9C%80%E5%B0%8F%E6%88%90%E6%9C%AC%EF%BC%882024%E5%B9%B4%EF%BC%89"><span class="toc-number">5.3.1.</span> <span class="toc-text">📌 阅读程序题——爬楼梯最小成本（2024年）</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%F0%9F%93%8C-%E9%98%85%E8%AF%BB%E7%A8%8B%E5%BA%8F%E9%A2%98%E2%80%94%E2%80%94%E9%80%92%E5%BD%92%E4%B8%8EDP%E7%BB%93%E5%90%88%EF%BC%882022%E5%B9%B4%EF%BC%89"><span class="toc-number">5.3.2.</span> <span class="toc-text">📌 阅读程序题——递归与DP结合（2022年）</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%F0%9F%93%8C-%E5%AE%8C%E5%96%84%E7%A8%8B%E5%BA%8F%E9%A2%98%E2%80%94%E2%80%94%E7%BC%96%E8%BE%91%E8%B7%9D%E7%A6%BB%EF%BC%882023%E5%B9%B4%EF%BC%89"><span class="toc-number">5.3.3.</span> <span class="toc-text">📌 完善程序题——编辑距离（2023年）</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%F0%9F%93%8C-%E5%AE%8C%E5%96%84%E7%A8%8B%E5%BA%8F%E9%A2%98%E2%80%94%E2%80%94%E6%95%B0%E5%AD%97%E9%87%91%E5%AD%97%E5%A1%94%EF%BC%882019%E5%B9%B4%EF%BC%89"><span class="toc-number">5.3.4.</span> <span class="toc-text">📌 完善程序题——数字金字塔（2019年）</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%F0%9F%93%8C-%E9%80%89%E6%8B%A9%E9%A2%98%E2%80%94%E2%80%94DP%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5%E8%BE%A8%E6%9E%90"><span class="toc-number">5.3.5.</span> <span class="toc-text">📌 选择题——DP基本概念辨析</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#5-4-%E7%9F%A5%E8%AF%86%E7%82%B9%E5%88%86%E7%B1%BB%E7%9C%9F%E9%A2%98%E7%B4%A2%E5%BC%95"><span class="toc-number">5.4.</span> <span class="toc-text">5.4 知识点分类真题索引</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#5-5-%E6%9B%B4%E5%A4%9A%E5%A4%87%E8%80%83%E8%B5%84%E6%BA%90"><span class="toc-number">5.5.</span> <span class="toc-text">5.5 更多备考资源</span></a></li></ol></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/course/cie/002/" title="知识点大纲"><img src="/images/site/default-cover-1.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="知识点大纲"></a><div class="content"><a class="title" href="/course/cie/002/" title="知识点大纲">知识点大纲</a><time datetime="2026-12-16T07:59:00.000Z" title="发表于 2026-12-16 15:59:00">2026-12-16</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/course/cie/001/" title="真题训练"><img src="/images/site/default-cover-1.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="真题训练"></a><div class="content"><a class="title" href="/course/cie/001/" title="真题训练">真题训练</a><time datetime="2026-12-16T07:58:00.000Z" title="发表于 2026-12-16 15:58:00">2026-12-16</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/course/lanqiao-preliminary/010/" title="（10）参考答案与简析"><img src="/images/site/default-cover-2.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="（10）参考答案与简析"></a><div class="content"><a class="title" href="/course/lanqiao-preliminary/010/" title="（10）参考答案与简析">（10）参考答案与简析</a><time datetime="2026-12-16T07:57:00.000Z" title="发表于 2026-12-16 15:57:00">2026-12-16</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/course/lanqiao-preliminary/009/" title="（9）信息安全"><img src="/images/site/default-cover-2.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="（9）信息安全"></a><div class="content"><a class="title" href="/course/lanqiao-preliminary/009/" title="（9）信息安全">（9）信息安全</a><time datetime="2026-12-16T07:56:00.000Z" title="发表于 2026-12-16 15:56:00">2026-12-16</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/course/lanqiao-preliminary/008/" title="（8）计算机网络"><img src="/images/site/default-cover-2.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="（8）计算机网络"></a><div class="content"><a class="title" href="/course/lanqiao-preliminary/008/" title="（8）计算机网络">（8）计算机网络</a><time datetime="2026-12-16T07:55:00.000Z" title="发表于 2026-12-16 15:55:00">2026-12-16</time></div></div></div></div></div></div></main><footer id="footer" style="background-image: url('/img/posts/csp-j1.jpg')"><div id="footer-wrap"><div class="copyright">&copy;2023 - 2026 By 1025</div><div class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly</a></div><div class="footer_custom_text">Hi, welcome to my <a target="_blank" rel="noopener" href="https://lwkblog.gitee.io/">blog</a>!</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="浅色和深色模式转换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside_config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="chat_btn" type="button" title="聊天"><i class="fas fa-sms"></i></button><a id="to_comment" href="#post-comment" title="直达评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><span id="loading-status"></span><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="is-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span> 数据库加载中</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="搜索文章" type="text"></div></div><hr><div id="local-search-results"></div></div></div><div id="search-mask"></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/vendor/fancybox.umd.min.js"></script><script src="/js/search/local-search.js"></script><div class="js-pjax"><script>if (!window.MathJax) {
+  window.MathJax = {
+    tex: {
+      inlineMath: [ ['$','$'], ["\\(","\\)"]],
+      tags: 'ams'
+    },
+    chtml: {
+      scale: 1.1
+    },
+    options: {
+      renderActions: {
+        findScript: [10, doc => {
+          for (const node of document.querySelectorAll('script[type^="math/tex"]')) {
+            const display = !!node.type.match(/; *mode=display/)
+            const math = new doc.options.MathItem(node.textContent, doc.inputJax[0], display)
+            const text = document.createTextNode('')
+            node.parentNode.replaceChild(text, node)
+            math.start = {node: text, delim: '', n: 0}
+            math.end = {node: text, delim: '', n: 0}
+            doc.math.push(math)
+          }
+        }, ''],
+        insertScript: [200, () => {
+          document.querySelectorAll('mjx-container').forEach(node => {
+            if (node.hasAttribute('display')) {
+              btf.wrap(node, 'div', { class: 'mathjax-overflow' })
+            } else {
+              btf.wrap(node, 'span', { class: 'mathjax-overflow' })
+            }
+          });
+        }, '', false]
+      }
+    }
+  }
+  
+  const script = document.createElement('script')
+  script.src = 'https://cdn.jsdelivr.net/npm/mathjax/es5/tex-mml-chtml.min.js'
+  script.id = 'MathJax-script'
+  script.async = true
+  document.head.appendChild(script)
+} else {
+  MathJax.startup.document.state(0)
+  MathJax.texReset()
+  MathJax.typeset()
+}</script><script>function loadValine () {
+  function initValine () {
+    const valine = new Valine(Object.assign({
+      el: '#vcomment',
+      appId: 'T4ZmL3yRi9k7xz6QEtS0H2jO-gzGzoHsz',
+      appKey: 'dxkZy1hOCexMwxvUS4TBskNa',
+      avatar: 'monsterid',
+      serverURLs: '',
+      emojiMaps: "",
+      path: window.location.pathname,
+      visitor: false
+    }, null))
+  }
+
+  if (typeof Valine === 'function') initValine() 
+  else getScript('https://cdn.jsdelivr.net/npm/valine/dist/Valine.min.js').then(initValine)
+}
+
+if ('Valine' === 'Valine' || !true) {
+  if (true) btf.loadComment(document.getElementById('vcomment'),loadValine)
+  else setTimeout(loadValine, 0)
+} else {
+  function loadOtherComment () {
+    loadValine()
+  }
+}</script><script>function loadDisqus () {
+  var disqus_config = function () {
+    this.page.url = 'https://lwkblog.github.io/course/csp-preliminary/018/'
+    this.page.identifier = '/course/csp-preliminary/018/'
+    this.page.title = '动态规划初步'
+  };
+
+  window.disqusReset = () => {
+    DISQUS.reset({
+      reload: true,
+      config: disqus_config
+    })
+  }
+
+  if (window.DISQUS) disqusReset()
+  else {
+    (function() { 
+      var d = document, s = d.createElement('script');
+      s.src = 'https://.disqus.com/embed.js';
+      s.setAttribute('data-timestamp', +new Date());
+      (d.head || d.body).appendChild(s);
+    })();
+  }
+
+  document.getElementById('darkmode').addEventListener('click', () => {
+    setTimeout(() => window.disqusReset(), 200)
+  })
+}
+
+if ('Valine' === 'Disqus' || !true) {
+  if (true) btf.loadComment(document.getElementById('disqus_thread'), loadDisqus)
+  else loadDisqus()
+} else {
+  function loadOtherComment () {
+    loadDisqus()
+  }
+}</script></div><script defer id="fluttering_ribbon" mobile="true" src="/js/vendor/canvas-fluttering-ribbon.min.js"></script><script id="canvas_nest" defer color="0,0,255" opacity="0.5" zindex="-1" count="99" mobile="false" src="/js/vendor/canvas-nest.min.js"></script><script src="/js/vendor/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
+POWERMODE.shake = false;
+POWERMODE.mobile = true;
+document.body.addEventListener('input', POWERMODE);</script><script id="click-show-text" src="/js/vendor/click-show-text.min.js" data-mobile="true" data-text="Dfs,Bfs,Dijkstra,Spfa,Floyd,Kruskal,Dp,BSGS,A*,RMQ,CDQ,FFT,NNT,Ploya" data-fontsize="20px" data-random="false" async></script><script src="/js/vendor/pjax.min.js"></script><script>let pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+var pjax = new Pjax({
+  elements: 'a:not([target="_blank"]):not([href="/music/"])',
+  selectors: pjaxSelectors,
+  cacheBust: false,
+  analytics: false,
+  scrollRestoration: false
+})
+
+document.addEventListener('pjax:send', function () {
+
+  // removeEventListener scroll 
+  window.tocScrollFn && window.removeEventListener('scroll', window.tocScrollFn)
+  window.scrollCollect && window.removeEventListener('scroll', scrollCollect)
+
+  document.getElementById('rightside').style.cssText = "opacity: ''; transform: ''"
+  
+  if (window.aplayers) {
+    for (let i = 0; i < window.aplayers.length; i++) {
+      if (!window.aplayers[i].options.fixed) {
+        window.aplayers[i].destroy()
+      }
+    }
+  }
+
+  typeof typed === 'object' && typed.destroy()
+
+  //reset readmode
+  const $bodyClassList = document.body.classList
+  $bodyClassList.contains('read-mode') && $bodyClassList.remove('read-mode')
+
+  typeof disqusjs === 'object' && disqusjs.destroy()
+})
+
+document.addEventListener('pjax:complete', function () {
+  window.refreshFn()
+
+  document.querySelectorAll('script[data-pjax]').forEach(item => {
+    const newScript = document.createElement('script')
+    const content = item.text || item.textContent || item.innerHTML || ""
+    Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+    newScript.appendChild(document.createTextNode(content))
+    item.parentNode.replaceChild(newScript, item)
+  })
+
+  GLOBAL_CONFIG.islazyload && window.lazyLoadInstance.update()
+
+  typeof chatBtnFn === 'function' && chatBtnFn()
+  typeof panguInit === 'function' && panguInit()
+
+  // google analytics
+  typeof gtag === 'function' && gtag('config', '', {'page_path': window.location.pathname});
+
+  // baidu analytics
+  typeof _hmt === 'object' && _hmt.push(['_trackPageview',window.location.pathname]);
+
+  typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
+
+  // prismjs
+  typeof Prism === 'object' && Prism.highlightAll()
+})
+
+document.addEventListener('pjax:error', (e) => {
+  if (e.request.status === 404) {
+    pjax.loadUrl('/404.html')
+  }
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>

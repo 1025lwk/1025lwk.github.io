@@ -1,0 +1,334 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><title>基础数论算法 | 1025's Blog</title><meta name="author" content="1025"><meta name="copyright" content="1025"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="+ 1既不是质数也不是合数，这是选择题中最常出现的陷阱。"><meta property="og:type" content="article"><meta property="og:title" content="基础数论算法"><meta property="og:url" content="https://lwkblog.github.io/course/csp-preliminary/019/index.html"><meta property="og:site_name" content="1025&#39;s Blog"><meta property="og:description" content="+ 1既不是质数也不是合数，这是选择题中最常出现的陷阱。"><meta property="og:locale" content="zh_CN"><meta property="og:image" content="https://lwkblog.github.io/img/posts/csp-j1.jpg"><meta property="article:published_time" content="2026-12-16T02:46:00.000Z"><meta property="article:modified_time" content="2026-12-16T15:13:47.235Z"><meta property="article:author" content="1025"><meta property="article:tag" content="CSP-J&#x2F;S"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://lwkblog.github.io/img/posts/csp-j1.jpg"><link rel="shortcut icon" href="https://www.logosc.cn/oss/icons/2022/05/27/nOPDe9rUUvMC63B.png"><link rel="canonical" href="https://lwkblog.github.io/course/csp-preliminary/019/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"><link rel="preconnect" href="//fonts.googleapis.com" crossorigin=""><link rel="preconnect" href="//busuanzi.ibruce.info"><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="/fontawesome/css/all.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="/css/vendor/fancybox.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Titillium+Web&amp;display=swap" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = { 
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.xml","preload":false,"languages":{"hits_empty":"找不到您查询的内容：${query}"}},
+  translate: undefined,
+  noticeOutdate: undefined,
+  highlight: {"plugin":"highlighjs","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false},
+  copy: {
+    success: '复制成功',
+    error: '复制错误',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '天',
+  date_suffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: {"limitCount":50,"languages":{"author":"作者: 1025","link":"链接: ","source":"来源: 1025's Blog","info":"著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。"}},
+  lightbox: 'fancybox',
+  Snackbar: undefined,
+  source: {
+    justifiedGallery: {
+      js: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.js',
+      css: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.css'
+    }
+  },
+  isPhotoFigcaption: true,
+  islazyload: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  }
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '基础数论算法',
+  isPost: true,
+  isHome: false,
+  isHighlightShrink: false,
+  isToc: true,
+  postUpdate: '2026-12-16 23:13:47'
+}</script><noscript><style type="text/css">#nav {
+    opacity: 1
+  }
+  .justified-gallery img {
+    opacity: 1
+  }
+
+  #recent-posts time,
+  #post-meta time {
+    display: inline !important
+  }</style></noscript><script>(win=>{
+    win.saveToLocal = {
+      set: function setWithExpiry(key, value, ttl) {
+        if (ttl === 0) return
+        const now = new Date()
+        const expiryDay = ttl * 86400000
+        const item = {
+          value: value,
+          expiry: now.getTime() + expiryDay,
+        }
+        localStorage.setItem(key, JSON.stringify(item))
+      },
+
+      get: function getWithExpiry(key) {
+        const itemStr = localStorage.getItem(key)
+
+        if (!itemStr) {
+          return undefined
+        }
+        const item = JSON.parse(itemStr)
+        const now = new Date()
+
+        if (now.getTime() > item.expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return item.value
+      }
+    }
+  
+    win.getScript = url => new Promise((resolve, reject) => {
+      const script = document.createElement('script')
+      script.src = url
+      script.async = true
+      script.onerror = reject
+      script.onload = script.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        script.onload = script.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(script)
+    })
+  
+    win.getCSS = url => new Promise((resolve, reject) => {
+      const link = document.createElement('link')
+      link.rel = 'stylesheet'
+      link.href = url
+      link.onload = () => resolve()
+      link.onerror = () => reject()
+      document.head.appendChild(link)
+    })
+  
+      win.activateDarkMode = function () {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      win.activateLightMode = function () {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+      const t = saveToLocal.get('theme')
+    
+          if (t === 'dark') activateDarkMode()
+          else if (t === 'light') activateLightMode()
+        
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        if (asideStatus === 'hide') {
+          document.documentElement.classList.add('hide-aside')
+        } else {
+          document.documentElement.classList.remove('hide-aside')
+        }
+      }
+    
+    const detectApple = () => {
+      if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+    })(window)</script><meta name="generator" content="Hexo 5.4.2"></head><body><div id="loading-box"><div class="loading-left-bg"></div><div class="loading-right-bg"></div><div class="spinner-box"><div class="configure-border-1"><div class="configure-core"></div></div><div class="configure-border-2"><div class="configure-core"></div></div><div class="loading-word">加载中...</div></div></div><script>const preloader = {
+  endLoading: () => {
+    document.body.style.overflow = 'auto';
+    document.getElementById('loading-box').classList.add("loaded")
+  },
+  initLoading: () => {
+    document.body.style.overflow = '';
+    document.getElementById('loading-box').classList.remove("loaded")
+
+  }
+}
+window.addEventListener('load',()=> { preloader.endLoading() })
+
+if (true) {
+  document.addEventListener('pjax:send', () => { preloader.initLoading() })
+  document.addEventListener('pjax:complete', () => { preloader.endLoading() })
+}</script><div id="web_bg"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img is-center"><img src="https://pic1.zhimg.com/50/v2-530bac941983a6aae866ab34b6290be2_720w.jpg?source=1940ef5c" onerror="onerror=null;src='/img/friend_404.gif'" alt="avatar"></div><div class="sidebar-site-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">492</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">10</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">98</div></a></div><hr><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page group hide" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> List</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/pictures/"><i class="fa-fw fas fa-images"></i><span> Gallery</span></a></li><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> Music</span></a></li><li><a class="site-page child" href="/movie/"><i class="fa-fw fas fa-video"></i><span> Movie</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url('/img/posts/csp-j1.jpg')"><nav id="nav"><span id="blog-info"><a href="/" title="1025's Blog"><img class="site-icon" src="/img/friend_404.gif"><span class="site-name">1025's Blog</span></a></span><div id="menus"><div id="search-button"><a class="site-page social-icon search" href="javascript:void(0);"><i class="fas fa-search fa-fw"></i><span> 搜索</span></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page group hide" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> List</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/pictures/"><i class="fa-fw fas fa-images"></i><span> Gallery</span></a></li><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> Music</span></a></li><li><a class="site-page child" href="/movie/"><i class="fa-fw fas fa-video"></i><span> Movie</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div><div id="toggle-menu"><a class="site-page" href="javascript:void(0);"><i class="fas fa-bars fa-fw"></i></a></div></div></nav><div id="post-info"><h1 class="post-title">基础数论算法</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-12-16T02:46:00.000Z" title="发表于 2026-12-16 10:46:00">2026-12-16</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-16T15:13:47.235Z" title="更新于 2026-12-16 23:13:47">2026-12-16</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/CSP-J-S%E5%88%9D%E8%B5%9B%E7%9F%A5%E8%AF%86%E7%82%B9%E5%A4%A7%E5%85%A8%EF%BC%88md%EF%BC%89/">CSP-J-S初赛知识点大全（md）</a><i class="fas fa-angle-right post-meta-separator"></i><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/CSP-J-S%E5%88%9D%E8%B5%9B%E7%9F%A5%E8%AF%86%E7%82%B9%E5%A4%A7%E5%85%A8%EF%BC%88md%EF%BC%89/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E4%B8%8E%E5%A4%8D%E6%9D%82%E5%BA%A6/">算法基础与复杂度</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">字数总计:</span><span class="word-count">4.7k</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">阅读时长:</span><span>16分钟</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" data-flag-title="基础数论算法"><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">阅读量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="post-content" id="article-container"><blockquote><p><strong>考试定位</strong>：基础数论是CSP-J初赛的<strong>高频必考板块</strong>，在选择题中通常占2~3题（4~6分）。题目以概念辨析、性质计算和算法应用为主。考点集中在整除与模运算、最大公约数与最小公倍数、质数与合数的判定、埃氏筛法、质因数分解等核心内容。</p></blockquote><blockquote><p><strong>2025年考纲解读</strong>：根据CSP-J大纲，初等数论主要考察<strong>整除、因数、倍数、指数、质(素)数、合数、取整、模运算与取余、整数唯一分解定理、辗转相除法（欧几里得算法）、埃氏筛法与线性筛法</strong>。其中<strong>模运算与同余</strong>在NOI 2025大纲中表述调整为&quot;模运算与取余&quot;，要求相对放低。</p></blockquote><h3 id="一、整除与模运算">一、整除与模运算</h3><h4 id="1-1-整除的定义与性质">1.1 整除的定义与性质</h4><p><strong>整除</strong>：若整数$ a $除以非零整数$ b $，商为整数且余数为$ 0 $，则称$ a $能被$ b $整除，记为$ b \mid a $。</p><table><thead><tr><th>术语</th><th>定义</th><th>示例</th></tr></thead><tbody><tr><td><strong>整除</strong></td><td>$ b \mid a $表示 a 能被 b 整除</td><td>$ 5 \mid 10 $</td></tr><tr><td><strong>因数（约数）</strong></td><td>若$ b \mid a $，则 b 是 a 的因数</td><td>6的因数：1, 2, 3, 6</td></tr><tr><td><strong>倍数</strong></td><td>若$ b \mid a $，则 a 是 b 的倍数</td><td>6的倍数：6, 12, 18, …</td></tr><tr><td><strong>质数（素数）</strong></td><td>大于1的正整数，只有1和自身两个因数</td><td>2, 3, 5, 7, 11, …</td></tr><tr><td><strong>合数</strong></td><td>大于1的正整数，除了1和自身还有其他因数</td><td>4, 6, 8, 9, 10, …</td></tr></tbody></table><p><strong>⏳</strong>** 高频命题点**：</p><ul><li><strong>1既不是质数也不是合数</strong>，这是选择题中最常出现的陷阱。</li><li>2是唯一的偶质数，质数中只有2是偶数。</li><li>判断整除关系时，注意0能被任何非零整数整除，但0不能作为除数。</li></ul><h4 id="1-2-模运算基本规则">1.2 模运算基本规则</h4><p>模运算（取余）是求一个整数除以另一个整数后的余数，记作$ a \bmod m = r $（$ 0 \le r &lt; m $）。模运算在竞赛中极为常用，是处理大数、周期性问题的基础工具。</p><p><strong>核心运算法则</strong>：</p><table><thead><tr><th>运算法则</th><th>公式</th></tr></thead><tbody><tr><td><strong>加法</strong></td><td>$ (a + b) \bmod m = ((a \bmod m) + (b \bmod m)) \bmod m $</td></tr><tr><td><strong>减法</strong></td><td>$ (a - b) \bmod m = ((a \bmod m) - (b \bmod m) + m) \bmod m $</td></tr><tr><td><strong>乘法</strong></td><td>$ (a \times b) \bmod m = ((a \bmod m) \times (b \bmod m)) \bmod m $</td></tr><tr><td><strong>除法</strong></td><td>不能直接取模！需要借助乘法逆元转换为乘法</td></tr></tbody></table><p><strong>⚠️</strong>** 易错点**：</p><ul><li>模运算中，除法不能直接套用上述公式。例如$ (6 \div 3) \bmod 5 = 2 $，但$ (6 \bmod 5) \div (3 \bmod 5) $无法计算。</li><li>减法取模时，结果为负数需要加上模数$ m $再取模，确保结果非负。</li><li>C++ 中负数取模的结果符号由编译器实现决定，初赛一律按 C++ 标准处理。</li></ul><hr><h3 id="二、最大公约数（GCD）与最小公倍数（LCM）">二、最大公约数（GCD）与最小公倍数（LCM）</h3><h4 id="2-1-基本概念">2.1 基本概念</h4><table><thead><tr><th>概念</th><th>定义</th><th>记号</th></tr></thead><tbody><tr><td><strong>最大公约数（GCD）</strong></td><td>两个或多个整数共有的约数中最大的一个</td><td>$ \gcd(a, b) $或$ (a, b) $</td></tr><tr><td><strong>最小公倍数（LCM）</strong></td><td>两个或多个整数共有的倍数中最小的一个</td><td>$ \operatorname{lcm}(a, b) $或$ [a, b] $</td></tr><tr><td><strong>互质</strong></td><td>两个整数的最大公约数为1</td><td>$ \gcd(a, b) = 1 $</td></tr></tbody></table><p><strong>核心公式</strong>：$ \gcd(a, b) \times \operatorname{lcm}(a, b) = a \times b $</p><p><strong>⏳</strong>** 高频命题点**：</p><ul><li><strong>互质</strong>的判断以及最大公约数的计算是初赛选择题的基础考查内容，2019年真题考查了质数与约数的基础概念。</li><li>已知$ \gcd $和$ \operatorname{lcm} $，可以通过公式求原数，前提是$ \gcd \mid \operatorname{lcm} $。</li><li>初赛常考查手动计算两个数的最大公约数，如2023年模拟题考了182和208的最大公约数为26。</li></ul><h4 id="2-2-辗转相除法（欧几里得算法）——-核心考点">2.2 辗转相除法（欧几里得算法）—— 核心考点</h4><p>辗转相除法是计算最大公约数最经典的方法，基于以下核心定理：</p><blockquote><p><strong>定理</strong>：$ \gcd(a, b) = \gcd(b, a \bmod b) $，其中$ b \neq 0 $。</p></blockquote><p><strong>算法原理</strong>：</p><ol><li>用较大数除以较小数，得到余数</li><li>若余数为0，则较小数即为最大公约数</li><li>否则将较大数替换为余数，重复上述过程</li></ol><p><strong>递归代码实现</strong>：</p><figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"><span class="function"><span class="type">int</span> <span class="title">gcd</span><span class="params">(<span class="type">int</span> a, <span class="type">int</span> b)</span> </span>&#123;</span><br><span class="line">    <span class="keyword">if</span> (b == <span class="number">0</span>) <span class="keyword">return</span> a;</span><br><span class="line">    <span class="keyword">return</span> <span class="built_in">gcd</span>(b, a % b);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure><p><strong>⏳</strong>** 2025年高频命题点**：辗转相除法的时间复杂度为$ O(log max(a, b)) $，是选择题中算法效率辨析的常考内容。2025年初赛阅读程序第1题涉及辗转相除法求 gcd，用于判断两两互质的三元组。</p><p><strong>辗转相减法的补充</strong>：在算法发展的早期阶段，还存在一种基于减法操作计算最大公约数的方法，即用较大数反复减去较小数直至两者相等。辗转相除法可视为对其的优化——通过取模运算一次性完成多次连续减法，从而大幅提升效率。</p><hr><h3 id="三、质数与筛法">三、质数与筛法</h3><h4 id="3-1-质数的定义与基本性质">3.1 质数的定义与基本性质</h4><p><strong>质数（素数）</strong> ：大于1的自然数中，除了1和它本身以外不再有其他因数。与之相对的是<strong>合数</strong>。</p><table><thead><tr><th>性质</th><th>说明</th></tr></thead><tbody><tr><td>最小的质数</td><td><strong>2</strong>（也是唯一的偶质数）</td></tr><tr><td>质数的分布</td><td>随着数值增大，质数越来越稀疏</td></tr><tr><td>质数判定范围</td><td>判断n是否为质数，只需试除到$ \sqrt{n} $</td></tr><tr><td><strong>100以内的最大质数</strong></td><td><strong>97</strong></td></tr></tbody></table><p><strong>⏳</strong>** 高频命题点**：</p><ul><li>2 是唯一的偶质数，所有大于 2 的质数都是奇数。</li><li>判断一个数 n 是否为质数，只需枚举 2 到$ \sqrt{n} $的所有整数看是否能整除n，时间复杂度为$ O(\sqrt n) $。</li><li>2019年真题考查了质数、约数、最大公约数、链表、枚举算法、二叉树数组存储等基础概念的辨析，以单项选择题形式出现（共15题，每题2分）。</li></ul><h4 id="3-2-埃拉托斯特尼筛法（埃氏筛）">3.2 埃拉托斯特尼筛法（埃氏筛）</h4><p><strong>核心思想</strong>：从2开始，将所有质数的倍数标记为合数，未被标记的即为质数。</p><p><strong>算法步骤</strong>：</p><ol><li>初始化：将2到n的所有整数标记为&quot;未筛选&quot;</li><li>从2开始，每次找到一个未被标记的数p（即为质数）</li><li>将p的所有倍数标记为&quot;合数&quot;</li><li>重复步骤2~3，直到$ p \times p &gt; n $</li></ol><p><strong>时间复杂度</strong>：****$ O(n log log n) $，接近线性。</p><p><strong>代码实现</strong>：</p><figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line"><span class="type">bool</span> is_prime[MAXN];  <span class="comment">// true 表示是质数</span></span><br><span class="line"><span class="built_in">memset</span>(is_prime, <span class="literal">true</span>, <span class="built_in">sizeof</span>(is_prime));</span><br><span class="line">is_prime[<span class="number">0</span>] = is_prime[<span class="number">1</span>] = <span class="literal">false</span>;</span><br><span class="line"><span class="keyword">for</span> (<span class="type">int</span> i = <span class="number">2</span>; i * i &lt;= n; i++) &#123;</span><br><span class="line">    <span class="keyword">if</span> (is_prime[i]) &#123;</span><br><span class="line">        <span class="keyword">for</span> (<span class="type">int</span> j = i * i; j &lt;= n; j += i)</span><br><span class="line">            is_prime[j] = <span class="literal">false</span>;</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure><p><strong>⏳</strong>** 2021年真题**：阅读程序第3题考查了埃氏筛法和欧拉筛法的应用，涉及约数个数、约数和的计算。</p><h4 id="3-3-欧拉线性筛法">3.3 欧拉线性筛法</h4><p><strong>核心思想</strong>：确保每个合数<strong>仅被它的最小质因子筛掉一次</strong>，从而实现线性时间复杂度。</p><p><strong>时间复杂度</strong>：****$ O(n) $，是已知效率最高的质数筛法。</p><p><strong>2025年考纲说明</strong>：埃氏筛法和线性筛法是CSP-J考纲明确要求掌握的筛法。线性筛还可用于求欧拉函数、约数个数等积性函数。</p><hr><h3 id="四、质因数分解">四、质因数分解</h3><h4 id="4-1-整数唯一分解定理（算术基本定理）">4.1 整数唯一分解定理（算术基本定理）</h4><p><strong>定理内容</strong>：每个大于1的自然数，都可以唯一地分解成有限个质数的乘积（不考虑顺序）。</p><p>即$ n = p_1^{a_1} \times p_2^{a_2} \times \dots \times p_k^{a_k} $，其中$ p_i $为质数，$ a_i \ge 1 $。</p><p><strong>示例</strong>：</p><ul><li>$ 120 = 2^3 \times 3 \times 5 $</li><li>$ 100 = 2^2 \times 5^2 $</li></ul><h4 id="4-2-质因数分解算法">4.2 质因数分解算法</h4><p><strong>基本思路</strong>：从最小的质数 2 开始，反复除尽 n 中该质数的因子，直到 n 变为 1。</p><figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line"><span class="function"><span class="type">void</span> <span class="title">factorize</span><span class="params">(<span class="type">int</span> n)</span> </span>&#123;</span><br><span class="line">    <span class="keyword">for</span> (<span class="type">int</span> i = <span class="number">2</span>; i * i &lt;= n; i++) &#123;</span><br><span class="line">        <span class="keyword">while</span> (n % i == <span class="number">0</span>) &#123;</span><br><span class="line">            cout &lt;&lt; i &lt;&lt; <span class="string">&quot; &quot;</span>;</span><br><span class="line">            n /= i;</span><br><span class="line">        &#125;</span><br><span class="line">    &#125;</span><br><span class="line">    <span class="keyword">if</span> (n &gt; <span class="number">1</span>) cout &lt;&lt; n;  <span class="comment">// n本身是质数</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure><p><strong>时间复杂度</strong>：$ O(\sqrt n) $，无需使用质数表，直接枚举即可。</p><h4 id="4-3-质因数分解的优化">4.3 质因数分解的优化</h4><p>当需要多次质因数分解时，可以先用筛法预处理出每个数的<strong>最小质因子</strong>，然后将每次分解的复杂度降至$ O(log n) $。<strong>2020年完善程序第1题</strong>考查了质因数分解算法及其优化。优化核心在于：<strong>质数只需试除到</strong>$ \sqrt n $，且只需试除质数而非所有整数。</p><hr><h3 id="五、约数个数与约数和">五、约数个数与约数和</h3><h4 id="5-1-约数个数的公式">5.1 约数个数的公式</h4><p>若$ n = p_1^{a_1} \times p_2^{a_2} \times \dots \times p_k^{a_k} $，则：</p><blockquote><p><strong>约数个数</strong>$ d(n) = (a_1 + 1)(a_2 + 1) \dots (a_k + 1) $</p></blockquote><p><strong>示例</strong>：$ 12 = 2^2 \times 3^1 $，约数个数$ = (2+1)(1+1) = 6 $（即1, 2, 3, 4, 6, 12）。</p><h4 id="5-2-约数和的公式">5.2 约数和的公式</h4><blockquote><p><strong>约数和</strong>$ \sigma(n) = (1 + p_1 + p_1<em>2 + \dots + p_1{a_1}) \times \dots \times (1 + p_k + p_k</em>2 + \dots + p_k{a_k}) $</p></blockquote><p><strong>2021年真题</strong>：阅读程序第3题考查了约数个数和约数和的递推计算，结合埃氏筛法和欧拉筛法进行素数筛选并计算约数相关信息。</p><hr><h3 id="六、真题练习">六、真题练习</h3><h4 id="6-1-主要练习平台">6.1 主要练习平台</h4><table><thead><tr><th>资源</th><th>链接/编号</th></tr></thead><tbody><tr><td><strong>洛谷 CSP-J 真题题单</strong></td><td><code>https://www.luogu.com.cn/training/527071</code></td></tr><tr><td><strong>CSP-J 历年真题（洛谷）</strong></td><td><code>https://www.luogu.com.cn/problem/list?tag=343</code></td></tr><tr><td><strong>CSP-J 入门组初赛在线模考（noi.vip）</strong></td><td><code>https://noi.vip/archive/course/73/lesson/1452</code>（含2020-2023年真题在线模考）</td></tr><tr><td><strong>牛客OJ-线性筛素数练习</strong></td><td><code>https://ac.nowcoder.com/acm/skill/detail/noip-pj/1279</code></td></tr><tr><td><strong>比特世界OJ-质数筛法专题</strong></td><td><code>https://bitworld.xin</code>（CSP-J初赛筛法求质数专题）</td></tr></tbody></table><h4 id="6-2-配套练习资源">6.2 配套练习资源</h4><table><thead><tr><th>资源</th><th>链接/说明</th></tr></thead><tbody><tr><td><strong>第02章 数论基础（CSP-J）</strong></td><td><code>http://mp.weixin.qq.com/s?__biz=MzUzNTk5NDUyMA==&amp;mid=2247486820&amp;idx=1&amp;sn=30</code>（完整知识点讲解+典型例题+配套习题）</td></tr><tr><td><strong>信息学奥赛初赛天天练-51</strong>（2019年基础题-质数/约数/GCD）</td><td><code>https://www.cnblogs.com/myeln/p/18335240</code></td></tr><tr><td><strong>信息学奥赛初赛天天练-38</strong>（2021阅读程序-筛法/约数个数/约数和）</td><td><code>https://www.cnblogs.com/myeln/p/18274412</code></td></tr><tr><td><strong>信息学奥赛初赛天天练-19</strong>（2023阅读程序-因数与质数）</td><td><code>https://www.cnblogs.com/myeln/p/18226447</code></td></tr><tr><td><strong>信息学奥赛初赛天天练-47</strong>（2020完善程序-质因数分解）</td><td><code>https://www.cnblogs.com/myeln/p/18328265</code></td></tr><tr><td><strong>CSP-J入门级初赛理论题-样题及真题</strong></td><td><code>https://ti.luogu.com.cn/problemset/</code>（洛谷有题，收录2007年至今历年真题）</td></tr><tr><td><strong>CSP-J/S初赛真题分类解析（含数论）</strong></td><td><code>https://blog.csdn.net/stillwatersss/article/details/151870387</code>（按知识点分类整理）</td></tr><tr><td><strong>2025年CSP-J初赛真题</strong></td><td>微信公众号&quot;好学好教少儿编程&quot;后台发送：CSP-J，可获得pdf文档</td></tr></tbody></table><h4 id="6-3-典型真题示例">6.3 典型真题示例</h4><h5 id="📌-质数与合数基础">📌 质数与合数基础</h5><blockquote><p><strong>CSP-J 2019 基础题2 单项选择题</strong>（PID 1029）：共15道单选题，考查质数、约数、最大公约数、链表、枚举算法、二叉树数组存储等基础概念的辨析。题目要求判断质数与合数的定义、100以内最大质数（97）等基础知识。</p><p><strong>练习链接</strong>：<code>https://www.cnblogs.com/myeln/p/18335240</code></p></blockquote><h5 id="📌-最大公约数与最小公倍数">📌 最大公约数与最小公倍数</h5><blockquote><p><strong>CSP-J 2023年入门组初赛模拟题（8）第1题</strong>：182和208的最大公约数是（　）。<br>A. 2　B. 26　C. 28　D. 29</p><p><strong>答案</strong>：B。使用辗转相除法：208 ÷ 182 = 1…26，182 ÷ 26 = 7…0，最大公约数为26。</p></blockquote><blockquote><p><strong>CSP-J 2025 阅读程序第1题</strong>：三重循环判断两两互质的三元组，使用辗转相除法求gcd。该程序的第16行判断 <code>gcd(i,j)==1 &amp;&amp; gcd(j,k)==1 &amp;&amp; gcd(i,k)==1</code> 是否成立。</p><p><strong>核心考点</strong>：gcd函数的时间复杂度为 O(log max(a,b))，题目考查对辗转相除法执行效率和正确性的理解。</p></blockquote><h5 id="📌-筛法与约数">📌 筛法与约数</h5><blockquote><p><strong>CSP-J 2021 阅读程序第3题</strong>（PID 1031）：程序使用埃氏筛法和欧拉筛法进行素数筛选，并计算约数个数和约数和。约数个数公式为 <code>d(n) = (a₁+1)(a₂+1)...(aₖ+1)</code>，约数和公式需要递推计算各质数幂的和。</p><p><strong>练习链接</strong>：<code>https://www.cnblogs.com/myeln/p/18274412</code></p></blockquote><blockquote><p><strong>CSP-J 2023 阅读程序第3题</strong>（PID 1042）：探索因数、所有因数和、质数的奥秘。程序涉及遍历因数的循环结构（<code>for (int i = 1; i * i &lt;= n; i++)</code>）以及约数成对出现的性质（若 <code>i != n/i</code>，则两者均为约数）。</p><p><strong>练习链接</strong>：<code>https://www.cnblogs.com/myeln/p/18226447</code></p></blockquote><h5 id="📌-质因数分解">📌 质因数分解</h5><blockquote><p><strong>CSP-J 2020 完善程序第1题</strong>（PID 1030）：给出正整数 n，请输出将 n 质因数分解的结果，结果从小到大输出。例如：输入 n=120，程序应该输出 2 2 2 3 5。</p><p><strong>核心考点</strong>：质因数分解的算法实现（从2开始枚举质数，反复除尽）以及优化策略——质数只需试除到 sqrt(n)，若剩下大于1则为最后一个质因子。</p><p><strong>练习链接</strong>：<code>https://www.cnblogs.com/myeln/p/18328265</code></p></blockquote><h5 id="📌-质数判定">📌 质数判定</h5><blockquote><p><strong>CSP-J 第一轮模拟题（程序填空）</strong> ：给定正整数 n，判断是否为质数（只能被1和自身整除的数，且 n &gt; 1），补全代码。要求：质数从2开始试除（1肯定能整除），试除范围到 sqrt(n)，注意 sqrt 函数需转换为 int 类型。</p><p><strong>练习链接</strong>：<code>https://mp.weixin.qq.com/s?__biz=MzkwNzQxMzc1Mw==&amp;mid=2247485006&amp;idx=1</code></p></blockquote><h5 id="📌-最小公倍数">📌 最小公倍数</h5><blockquote><p><strong>NOIP 2017 普及组初赛 阅读程序写结果第4题</strong>：涉及最小公倍数的计算，需要理解 lcm 与 gcd 的关系公式。</p><p><strong>练习链接</strong>：<code>https://www.bilibili.com/video/BV1Kj4y1U7nQ</code></p></blockquote><h5 id="📌-最大公约数之和">📌 最大公约数之和</h5><blockquote><p><strong>NOIP 2018 普及组初赛 完善程序</strong>：考查最大公约数之和的计算，需要设计算法高效地求多个数两两之间的最大公约数之和。</p><p><strong>练习链接</strong>：<code>https://www.bilibili.com/video/BV1Kj4y1U7nQ</code></p></blockquote><h4 id="6-4-知识点分类真题索引">6.4 知识点分类真题索引</h4><table><thead><tr><th>知识点</th><th>典型考查年份</th><th>考查方式与说明</th></tr></thead><tbody><tr><td>质数与合数基本概念</td><td>2019 年</td><td>选择题：辨析质数、合数、因数等基础概念</td></tr><tr><td>100以内最大质数（97）</td><td>2019、模拟题</td><td>选择题/填空题：基础常识识记</td></tr><tr><td>最大公约数计算（辗转相除法）</td><td>2019、2023 模拟</td><td>选择题：手工计算给定两数的 GCD</td></tr><tr><td>辗转相除法时间复杂度</td><td>2025 年</td><td>阅读程序：gcd函数为 O(log max(a,b))</td></tr><tr><td>辗转相减法与辗转相除法的关系</td><td>常考</td><td>选择题/判断题：辗转相除法是辗转相减法的优化</td></tr><tr><td>最小公倍数与最大公约数关系</td><td>2017、常考</td><td>阅读程序/选择题：( \gcd \times \operatorname{lcm} = a \times b )</td></tr><tr><td>互质的判断</td><td>2025 年</td><td>阅读程序：gcd值为1即互质</td></tr><tr><td>埃氏筛法原理</td><td>2021 年</td><td>阅读程序：质数的倍数标记为合数</td></tr><tr><td>欧拉线性筛法</td><td>2021 年</td><td>阅读程序：每个合数被最小质因子筛掉</td></tr><tr><td>约数个数公式</td><td>2021、2023 年</td><td>阅读程序：( d(n) = (a_1+1)(a_2+1)… )</td></tr><tr><td>约数和公式</td><td>2021、2023 年</td><td>阅读程序：递推计算质数幂的和</td></tr><tr><td>质因数分解算法</td><td>2020 年</td><td>完善程序：枚举质数反复除尽</td></tr><tr><td>质因数分解优化（试除到√n）</td><td>2020 年</td><td>完善程序：仅需试除到 sqrt(n)</td></tr><tr><td>质数判定优化（试除到√n）</td><td>模拟题</td><td>程序填空：判断质数只需枚举到 √n</td></tr><tr><td>模运算基本性质</td><td>常考</td><td>选择题：加法/减法/乘法取模规则</td></tr></tbody></table><h4 id="6-5-更多备考资源">6.5 更多备考资源</h4><ul><li><strong>OI-Wiki</strong>（<code>oi-wiki.org</code>）：信息学竞赛综合知识库，涵盖数论基础、质数筛法、最大公约数、同余等全部考点。</li><li><strong>《全国青少年 CSP-J 编程竞赛真题解析》</strong>（人民邮电出版社）：汇总2019年以来的真题，含数论专题讲解。</li><li><strong>《信息学奥赛一本通·初赛真题解析》</strong>（清华大学出版社）：收录历年真题，配有逐题解析和知识点索引。</li><li><strong>第02章 数论基础（CSP-J）</strong>（微信公众号）：<code>http://mp.weixin.qq.com/s?__biz=MzUzNTk5NDUyMA==&amp;mid=2247486820&amp;idx=1&amp;sn=30</code> 系统讲解整除、模运算、GCD/LCM、素数筛法、质因数分解，含典型例题精讲与配套习题。</li><li><strong>信息学奥赛初赛天天练</strong>（博客园）：<code>https://www.cnblogs.com/myeln/</code> 系统整理了2019-2025年CSP-J初赛选择题、阅读程序题和完善程序题的详细解析，数论相关题目集中在第19、38、47、51篇。</li><li><strong>CSP-J初赛数学题讲解</strong>（AcGo）：<code>https://www.acgo.cn/study/1897</code> 涵盖欧几里得算法、质因数分解、100以内最大质数等高频考点。</li><li><strong>CSP-J（普及组）赛前攻略之初等数论</strong>（微信公众号）：<code>http://mp.weixin.qq.com/s?__biz=MzUzNTk5NDUyMA==&amp;mid=2247486820&amp;idx=1&amp;sn=30</code> 重点讲解整除、因数、倍数、质数、合数的定义与性质。</li></ul><blockquote><p><strong>备考建议</strong>：基础数论在初赛选择题、阅读程序题和完善程序题中均有考查，题型覆盖广且性价比高。重点掌握六大核心能力——<strong>①整除与模运算的基本规则</strong>（注意减法取模负数处理、除法不能直接取模）、<strong>②辗转相除法求最大公约数</strong>（递归实现，时间复杂度O(log max(a,b))，注意与辗转相减法关系的辨析）、<strong>③质数的定义与判定</strong>（2是唯一偶质数，1不是质数也不是合数，试除到√n）、<strong>④埃氏筛法与线性筛法的原理与时间复杂度</strong>（埃氏筛 O(n log log n)，线性筛 O(n)）、<strong>⑤质因数分解的实现</strong>（从2枚举反复除尽，优化：仅试除到√n，剩余&gt;1的数为最后一个质因子）、<strong>⑥约数个数与约数和的公式推导</strong>（基于整数唯一分解定理，约数个数公式为各指数+1的乘积）。</p><p>建议在洛谷平台上完成近三年（2023-2025）选择题和阅读程序题中涉及数论部分的题目，重点关注<strong>2020年完善程序-质因数分解</strong>和<strong>2021年阅读程序-筛法与约数</strong>这两道典型真题。考前将辗转相除法的代码模板和质因数分解的优化策略默写一遍，考场上可直接套用节省时间。</p><p><strong>⚠️</strong>** 2025 年真题提示**：2025 年 CSP-J 初赛已于 2025 年 9 月 20 日举行，目前真题已在微信公众号&quot;好学好教少儿编程&quot;（后台回复CSP-J获取）和B站（<code>https://www.bilibili.com/video/BV1Kj4y1U7nQ</code>）等平台公布。2025年阅读程序第1题考查了辗转相除法（gcd）在两两互质判断中的应用，选择题和阅读程序题中数论占比预计与往年相当（约4-8分）。本文中引用的历年真题示例均来源于公开渠道，建议以CCF官方最终公布的真题为准。</p></blockquote><hr></article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta">文章作者: </span><span class="post-copyright-info"><a href="https://lwkblog.github.io">1025</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta">文章链接: </span><span class="post-copyright-info"><a href="https://lwkblog.github.io/course/csp-preliminary/019/">https://lwkblog.github.io/course/csp-preliminary/019/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta">版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来自 <a href="https://lwkblog.github.io" target="_blank">1025's Blog</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/CSP-J-S/">CSP-J/S</a></div><div class="post_share"><div class="social-share" data-image="/img/posts/csp-j1.jpg" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="/css/vendor/share.min.css" media="print" onload="this.media='all'"><script src="/js/vendor/social-share.min.js" defer></script></div></div><div class="post-reward"><div class="reward-button"><i class="fas fa-qrcode"></i> 打赏</div><div class="reward-main"><ul class="reward-all"><li class="reward-item"><a href="/img/wechat.jpg" target="_blank"><img class="post-qr-code-img" src="/img/wechat.jpg" alt="wechat"></a><div class="post-qr-code-desc">wechat</div></li></ul></div></div><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><div><a href="/course/csp-j-prelim-training/001/" title="提高模拟卷2"><img class="cover" src="/img/posts/csp-j1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">提高模拟卷2</div></div></a></div><div><a href="/course/csp-j-prelim-training/003/" title="提高组答案2(1)"><img class="cover" src="/img/posts/csp-j1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">提高组答案2(1)</div></div></a></div><div><a href="/course/csp-j-prelim-training/002/" title="提高模拟卷3"><img class="cover" src="/img/posts/csp-j1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">提高模拟卷3</div></div></a></div><div><a href="/course/csp-j-prelim-training/005/" title="普及模拟卷5"><img class="cover" src="/img/posts/csp-j1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">普及模拟卷5</div></div></a></div><div><a href="/course/csp-j-prelim-training/004/" title="提高组答案3(1)"><img class="cover" src="/img/posts/csp-j1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">提高组答案3(1)</div></div></a></div><div><a href="/course/csp-j-prelim-training/006/" title="普及组模拟卷7"><img class="cover" src="/img/posts/csp-j1.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-16</div><div class="title">普及组模拟卷7</div></div></a></div></div></div><hr><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div><div id="comment-switch"><span class="first-comment">Valine</span><span class="switch-btn"></span><span class="second-comment">Disqus</span></div></div><div class="comment-wrap"><div><div class="vcomment" id="vcomment"></div></div><div><div id="disqus_thread"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info"><div class="is-center"><div class="avatar-img"><img src="https://pic1.zhimg.com/50/v2-530bac941983a6aae866ab34b6290be2_720w.jpg?source=1940ef5c" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"></div><div class="author-info__name">1025</div><div class="author-info__description"></div></div><div class="card-info-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">492</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">10</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">98</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://codeforces.com/profile/2607563994"><i class="fa-solid fa-code-compare"></i><span>MyCodeforces</span></a><div class="card-info-social-icons is-center"><a class="social-icon" href="https://github.com/1025lwk/1025lwk.github.io" target="_blank" title="My GitHub"><i class="fa-brands fa-git-alt"></i></a><a class="social-icon" href="https://atcoder.jp/users/1025hl" target="_blank" title="MyAtcoder"><i class="fa-solid fa-font"></i></a><a class="social-icon" href="https://www.luogu.com.cn/training/169412" target="_blank" title="Practice"><i class="fa-solid fa-poo"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">欢迎来到我的博客，这里是我的世界~Hi~ o(*￣▽￣*)ブ</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E6%95%B4%E9%99%A4%E4%B8%8E%E6%A8%A1%E8%BF%90%E7%AE%97"><span class="toc-number">1.</span> <span class="toc-text">一、整除与模运算</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#1-1-%E6%95%B4%E9%99%A4%E7%9A%84%E5%AE%9A%E4%B9%89%E4%B8%8E%E6%80%A7%E8%B4%A8"><span class="toc-number">1.1.</span> <span class="toc-text">1.1 整除的定义与性质</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#1-2-%E6%A8%A1%E8%BF%90%E7%AE%97%E5%9F%BA%E6%9C%AC%E8%A7%84%E5%88%99"><span class="toc-number">1.2.</span> <span class="toc-text">1.2 模运算基本规则</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E6%9C%80%E5%A4%A7%E5%85%AC%E7%BA%A6%E6%95%B0%EF%BC%88GCD%EF%BC%89%E4%B8%8E%E6%9C%80%E5%B0%8F%E5%85%AC%E5%80%8D%E6%95%B0%EF%BC%88LCM%EF%BC%89"><span class="toc-number">2.</span> <span class="toc-text">二、最大公约数（GCD）与最小公倍数（LCM）</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#2-1-%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5"><span class="toc-number">2.1.</span> <span class="toc-text">2.1 基本概念</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#2-2-%E8%BE%97%E8%BD%AC%E7%9B%B8%E9%99%A4%E6%B3%95%EF%BC%88%E6%AC%A7%E5%87%A0%E9%87%8C%E5%BE%97%E7%AE%97%E6%B3%95%EF%BC%89%E2%80%94%E2%80%94-%E6%A0%B8%E5%BF%83%E8%80%83%E7%82%B9"><span class="toc-number">2.2.</span> <span class="toc-text">2.2 辗转相除法（欧几里得算法）—— 核心考点</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E8%B4%A8%E6%95%B0%E4%B8%8E%E7%AD%9B%E6%B3%95"><span class="toc-number">3.</span> <span class="toc-text">三、质数与筛法</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#3-1-%E8%B4%A8%E6%95%B0%E7%9A%84%E5%AE%9A%E4%B9%89%E4%B8%8E%E5%9F%BA%E6%9C%AC%E6%80%A7%E8%B4%A8"><span class="toc-number">3.1.</span> <span class="toc-text">3.1 质数的定义与基本性质</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#3-2-%E5%9F%83%E6%8B%89%E6%89%98%E6%96%AF%E7%89%B9%E5%B0%BC%E7%AD%9B%E6%B3%95%EF%BC%88%E5%9F%83%E6%B0%8F%E7%AD%9B%EF%BC%89"><span class="toc-number">3.2.</span> <span class="toc-text">3.2 埃拉托斯特尼筛法（埃氏筛）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#3-3-%E6%AC%A7%E6%8B%89%E7%BA%BF%E6%80%A7%E7%AD%9B%E6%B3%95"><span class="toc-number">3.3.</span> <span class="toc-text">3.3 欧拉线性筛法</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%9B%9B%E3%80%81%E8%B4%A8%E5%9B%A0%E6%95%B0%E5%88%86%E8%A7%A3"><span class="toc-number">4.</span> <span class="toc-text">四、质因数分解</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#4-1-%E6%95%B4%E6%95%B0%E5%94%AF%E4%B8%80%E5%88%86%E8%A7%A3%E5%AE%9A%E7%90%86%EF%BC%88%E7%AE%97%E6%9C%AF%E5%9F%BA%E6%9C%AC%E5%AE%9A%E7%90%86%EF%BC%89"><span class="toc-number">4.1.</span> <span class="toc-text">4.1 整数唯一分解定理（算术基本定理）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#4-2-%E8%B4%A8%E5%9B%A0%E6%95%B0%E5%88%86%E8%A7%A3%E7%AE%97%E6%B3%95"><span class="toc-number">4.2.</span> <span class="toc-text">4.2 质因数分解算法</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#4-3-%E8%B4%A8%E5%9B%A0%E6%95%B0%E5%88%86%E8%A7%A3%E7%9A%84%E4%BC%98%E5%8C%96"><span class="toc-number">4.3.</span> <span class="toc-text">4.3 质因数分解的优化</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BA%94%E3%80%81%E7%BA%A6%E6%95%B0%E4%B8%AA%E6%95%B0%E4%B8%8E%E7%BA%A6%E6%95%B0%E5%92%8C"><span class="toc-number">5.</span> <span class="toc-text">五、约数个数与约数和</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#5-1-%E7%BA%A6%E6%95%B0%E4%B8%AA%E6%95%B0%E7%9A%84%E5%85%AC%E5%BC%8F"><span class="toc-number">5.1.</span> <span class="toc-text">5.1 约数个数的公式</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#5-2-%E7%BA%A6%E6%95%B0%E5%92%8C%E7%9A%84%E5%85%AC%E5%BC%8F"><span class="toc-number">5.2.</span> <span class="toc-text">5.2 约数和的公式</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%85%AD%E3%80%81%E7%9C%9F%E9%A2%98%E7%BB%83%E4%B9%A0"><span class="toc-number">6.</span> <span class="toc-text">六、真题练习</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#6-1-%E4%B8%BB%E8%A6%81%E7%BB%83%E4%B9%A0%E5%B9%B3%E5%8F%B0"><span class="toc-number">6.1.</span> <span class="toc-text">6.1 主要练习平台</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#6-2-%E9%85%8D%E5%A5%97%E7%BB%83%E4%B9%A0%E8%B5%84%E6%BA%90"><span class="toc-number">6.2.</span> <span class="toc-text">6.2 配套练习资源</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#6-3-%E5%85%B8%E5%9E%8B%E7%9C%9F%E9%A2%98%E7%A4%BA%E4%BE%8B"><span class="toc-number">6.3.</span> <span class="toc-text">6.3 典型真题示例</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#%F0%9F%93%8C-%E8%B4%A8%E6%95%B0%E4%B8%8E%E5%90%88%E6%95%B0%E5%9F%BA%E7%A1%80"><span class="toc-number">6.3.1.</span> <span class="toc-text">📌 质数与合数基础</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%F0%9F%93%8C-%E6%9C%80%E5%A4%A7%E5%85%AC%E7%BA%A6%E6%95%B0%E4%B8%8E%E6%9C%80%E5%B0%8F%E5%85%AC%E5%80%8D%E6%95%B0"><span class="toc-number">6.3.2.</span> <span class="toc-text">📌 最大公约数与最小公倍数</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%F0%9F%93%8C-%E7%AD%9B%E6%B3%95%E4%B8%8E%E7%BA%A6%E6%95%B0"><span class="toc-number">6.3.3.</span> <span class="toc-text">📌 筛法与约数</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%F0%9F%93%8C-%E8%B4%A8%E5%9B%A0%E6%95%B0%E5%88%86%E8%A7%A3"><span class="toc-number">6.3.4.</span> <span class="toc-text">📌 质因数分解</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%F0%9F%93%8C-%E8%B4%A8%E6%95%B0%E5%88%A4%E5%AE%9A"><span class="toc-number">6.3.5.</span> <span class="toc-text">📌 质数判定</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%F0%9F%93%8C-%E6%9C%80%E5%B0%8F%E5%85%AC%E5%80%8D%E6%95%B0"><span class="toc-number">6.3.6.</span> <span class="toc-text">📌 最小公倍数</span></a></li><li class="toc-item toc-level-5"><a class="toc-link" href="#%F0%9F%93%8C-%E6%9C%80%E5%A4%A7%E5%85%AC%E7%BA%A6%E6%95%B0%E4%B9%8B%E5%92%8C"><span class="toc-number">6.3.7.</span> <span class="toc-text">📌 最大公约数之和</span></a></li></ol></li><li class="toc-item toc-level-4"><a class="toc-link" href="#6-4-%E7%9F%A5%E8%AF%86%E7%82%B9%E5%88%86%E7%B1%BB%E7%9C%9F%E9%A2%98%E7%B4%A2%E5%BC%95"><span class="toc-number">6.4.</span> <span class="toc-text">6.4 知识点分类真题索引</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#6-5-%E6%9B%B4%E5%A4%9A%E5%A4%87%E8%80%83%E8%B5%84%E6%BA%90"><span class="toc-number">6.5.</span> <span class="toc-text">6.5 更多备考资源</span></a></li></ol></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/course/cie/002/" title="知识点大纲"><img src="/images/site/default-cover-1.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="知识点大纲"></a><div class="content"><a class="title" href="/course/cie/002/" title="知识点大纲">知识点大纲</a><time datetime="2026-12-16T07:59:00.000Z" title="发表于 2026-12-16 15:59:00">2026-12-16</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/course/cie/001/" title="真题训练"><img src="/images/site/default-cover-1.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="真题训练"></a><div class="content"><a class="title" href="/course/cie/001/" title="真题训练">真题训练</a><time datetime="2026-12-16T07:58:00.000Z" title="发表于 2026-12-16 15:58:00">2026-12-16</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/course/lanqiao-preliminary/010/" title="（10）参考答案与简析"><img src="/images/site/default-cover-2.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="（10）参考答案与简析"></a><div class="content"><a class="title" href="/course/lanqiao-preliminary/010/" title="（10）参考答案与简析">（10）参考答案与简析</a><time datetime="2026-12-16T07:57:00.000Z" title="发表于 2026-12-16 15:57:00">2026-12-16</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/course/lanqiao-preliminary/009/" title="（9）信息安全"><img src="/images/site/default-cover-2.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="（9）信息安全"></a><div class="content"><a class="title" href="/course/lanqiao-preliminary/009/" title="（9）信息安全">（9）信息安全</a><time datetime="2026-12-16T07:56:00.000Z" title="发表于 2026-12-16 15:56:00">2026-12-16</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/course/lanqiao-preliminary/008/" title="（8）计算机网络"><img src="/images/site/default-cover-2.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="（8）计算机网络"></a><div class="content"><a class="title" href="/course/lanqiao-preliminary/008/" title="（8）计算机网络">（8）计算机网络</a><time datetime="2026-12-16T07:55:00.000Z" title="发表于 2026-12-16 15:55:00">2026-12-16</time></div></div></div></div></div></div></main><footer id="footer" style="background-image: url('/img/posts/csp-j1.jpg')"><div id="footer-wrap"><div class="copyright">&copy;2023 - 2026 By 1025</div><div class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly</a></div><div class="footer_custom_text">Hi, welcome to my <a target="_blank" rel="noopener" href="https://lwkblog.gitee.io/">blog</a>!</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="浅色和深色模式转换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside_config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="chat_btn" type="button" title="聊天"><i class="fas fa-sms"></i></button><a id="to_comment" href="#post-comment" title="直达评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><span id="loading-status"></span><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="is-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span> 数据库加载中</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="搜索文章" type="text"></div></div><hr><div id="local-search-results"></div></div></div><div id="search-mask"></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/vendor/fancybox.umd.min.js"></script><script src="/js/search/local-search.js"></script><div class="js-pjax"><script>if (!window.MathJax) {
+  window.MathJax = {
+    tex: {
+      inlineMath: [ ['$','$'], ["\\(","\\)"]],
+      tags: 'ams'
+    },
+    chtml: {
+      scale: 1.1
+    },
+    options: {
+      renderActions: {
+        findScript: [10, doc => {
+          for (const node of document.querySelectorAll('script[type^="math/tex"]')) {
+            const display = !!node.type.match(/; *mode=display/)
+            const math = new doc.options.MathItem(node.textContent, doc.inputJax[0], display)
+            const text = document.createTextNode('')
+            node.parentNode.replaceChild(text, node)
+            math.start = {node: text, delim: '', n: 0}
+            math.end = {node: text, delim: '', n: 0}
+            doc.math.push(math)
+          }
+        }, ''],
+        insertScript: [200, () => {
+          document.querySelectorAll('mjx-container').forEach(node => {
+            if (node.hasAttribute('display')) {
+              btf.wrap(node, 'div', { class: 'mathjax-overflow' })
+            } else {
+              btf.wrap(node, 'span', { class: 'mathjax-overflow' })
+            }
+          });
+        }, '', false]
+      }
+    }
+  }
+  
+  const script = document.createElement('script')
+  script.src = 'https://cdn.jsdelivr.net/npm/mathjax/es5/tex-mml-chtml.min.js'
+  script.id = 'MathJax-script'
+  script.async = true
+  document.head.appendChild(script)
+} else {
+  MathJax.startup.document.state(0)
+  MathJax.texReset()
+  MathJax.typeset()
+}</script><script>function loadValine () {
+  function initValine () {
+    const valine = new Valine(Object.assign({
+      el: '#vcomment',
+      appId: 'T4ZmL3yRi9k7xz6QEtS0H2jO-gzGzoHsz',
+      appKey: 'dxkZy1hOCexMwxvUS4TBskNa',
+      avatar: 'monsterid',
+      serverURLs: '',
+      emojiMaps: "",
+      path: window.location.pathname,
+      visitor: false
+    }, null))
+  }
+
+  if (typeof Valine === 'function') initValine() 
+  else getScript('https://cdn.jsdelivr.net/npm/valine/dist/Valine.min.js').then(initValine)
+}
+
+if ('Valine' === 'Valine' || !true) {
+  if (true) btf.loadComment(document.getElementById('vcomment'),loadValine)
+  else setTimeout(loadValine, 0)
+} else {
+  function loadOtherComment () {
+    loadValine()
+  }
+}</script><script>function loadDisqus () {
+  var disqus_config = function () {
+    this.page.url = 'https://lwkblog.github.io/course/csp-preliminary/019/'
+    this.page.identifier = '/course/csp-preliminary/019/'
+    this.page.title = '基础数论算法'
+  };
+
+  window.disqusReset = () => {
+    DISQUS.reset({
+      reload: true,
+      config: disqus_config
+    })
+  }
+
+  if (window.DISQUS) disqusReset()
+  else {
+    (function() { 
+      var d = document, s = d.createElement('script');
+      s.src = 'https://.disqus.com/embed.js';
+      s.setAttribute('data-timestamp', +new Date());
+      (d.head || d.body).appendChild(s);
+    })();
+  }
+
+  document.getElementById('darkmode').addEventListener('click', () => {
+    setTimeout(() => window.disqusReset(), 200)
+  })
+}
+
+if ('Valine' === 'Disqus' || !true) {
+  if (true) btf.loadComment(document.getElementById('disqus_thread'), loadDisqus)
+  else loadDisqus()
+} else {
+  function loadOtherComment () {
+    loadDisqus()
+  }
+}</script></div><script defer id="fluttering_ribbon" mobile="true" src="/js/vendor/canvas-fluttering-ribbon.min.js"></script><script id="canvas_nest" defer color="0,0,255" opacity="0.5" zindex="-1" count="99" mobile="false" src="/js/vendor/canvas-nest.min.js"></script><script src="/js/vendor/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
+POWERMODE.shake = false;
+POWERMODE.mobile = true;
+document.body.addEventListener('input', POWERMODE);</script><script id="click-show-text" src="/js/vendor/click-show-text.min.js" data-mobile="true" data-text="Dfs,Bfs,Dijkstra,Spfa,Floyd,Kruskal,Dp,BSGS,A*,RMQ,CDQ,FFT,NNT,Ploya" data-fontsize="20px" data-random="false" async></script><script src="/js/vendor/pjax.min.js"></script><script>let pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+var pjax = new Pjax({
+  elements: 'a:not([target="_blank"]):not([href="/music/"])',
+  selectors: pjaxSelectors,
+  cacheBust: false,
+  analytics: false,
+  scrollRestoration: false
+})
+
+document.addEventListener('pjax:send', function () {
+
+  // removeEventListener scroll 
+  window.tocScrollFn && window.removeEventListener('scroll', window.tocScrollFn)
+  window.scrollCollect && window.removeEventListener('scroll', scrollCollect)
+
+  document.getElementById('rightside').style.cssText = "opacity: ''; transform: ''"
+  
+  if (window.aplayers) {
+    for (let i = 0; i < window.aplayers.length; i++) {
+      if (!window.aplayers[i].options.fixed) {
+        window.aplayers[i].destroy()
+      }
+    }
+  }
+
+  typeof typed === 'object' && typed.destroy()
+
+  //reset readmode
+  const $bodyClassList = document.body.classList
+  $bodyClassList.contains('read-mode') && $bodyClassList.remove('read-mode')
+
+  typeof disqusjs === 'object' && disqusjs.destroy()
+})
+
+document.addEventListener('pjax:complete', function () {
+  window.refreshFn()
+
+  document.querySelectorAll('script[data-pjax]').forEach(item => {
+    const newScript = document.createElement('script')
+    const content = item.text || item.textContent || item.innerHTML || ""
+    Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+    newScript.appendChild(document.createTextNode(content))
+    item.parentNode.replaceChild(newScript, item)
+  })
+
+  GLOBAL_CONFIG.islazyload && window.lazyLoadInstance.update()
+
+  typeof chatBtnFn === 'function' && chatBtnFn()
+  typeof panguInit === 'function' && panguInit()
+
+  // google analytics
+  typeof gtag === 'function' && gtag('config', '', {'page_path': window.location.pathname});
+
+  // baidu analytics
+  typeof _hmt === 'object' && _hmt.push(['_trackPageview',window.location.pathname]);
+
+  typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
+
+  // prismjs
+  typeof Prism === 'object' && Prism.highlightAll()
+})
+
+document.addEventListener('pjax:error', (e) => {
+  if (e.request.status === 404) {
+    pjax.loadUrl('/404.html')
+  }
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>
