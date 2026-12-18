@@ -1,0 +1,334 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><title>条件分支语句 | 1025's Blog</title><meta name="author" content="1025"><meta name="copyright" content="1025"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="C++ 语法基础 · 条件分支语句"><meta property="og:type" content="article"><meta property="og:title" content="条件分支语句"><meta property="og:url" content="https://lwkblog.github.io/lesson/cpp-syntax/03/index.html"><meta property="og:site_name" content="1025&#39;s Blog"><meta property="og:description" content="C++ 语法基础 · 条件分支语句"><meta property="og:locale" content="zh_CN"><meta property="og:image" content="https://lwkblog.github.io/images/covers/lesson-cpp-syntax-03.jpg"><meta property="article:published_time" content="2026-12-18T15:35:57.000Z"><meta property="article:modified_time" content="2026-12-18T16:02:12.664Z"><meta property="article:author" content="1025"><meta property="article:tag" content="C++"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://lwkblog.github.io/images/covers/lesson-cpp-syntax-03.jpg"><link rel="shortcut icon" href="https://www.logosc.cn/oss/icons/2022/05/27/nOPDe9rUUvMC63B.png"><link rel="canonical" href="https://lwkblog.github.io/lesson/cpp-syntax/03/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"><link rel="preconnect" href="//fonts.googleapis.com" crossorigin=""><link rel="preconnect" href="//busuanzi.ibruce.info"><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="/fontawesome/css/all.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="/css/vendor/fancybox.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Titillium+Web&amp;display=swap" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = { 
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.xml","preload":false,"languages":{"hits_empty":"找不到您查询的内容：${query}"}},
+  translate: undefined,
+  noticeOutdate: undefined,
+  highlight: {"plugin":"highlighjs","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false},
+  copy: {
+    success: '复制成功',
+    error: '复制错误',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '天',
+  date_suffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: {"limitCount":50,"languages":{"author":"作者: 1025","link":"链接: ","source":"来源: 1025's Blog","info":"著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。"}},
+  lightbox: 'fancybox',
+  Snackbar: undefined,
+  source: {
+    justifiedGallery: {
+      js: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.js',
+      css: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.css'
+    }
+  },
+  isPhotoFigcaption: true,
+  islazyload: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  }
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '条件分支语句',
+  isPost: true,
+  isHome: false,
+  isHighlightShrink: false,
+  isToc: true,
+  postUpdate: '2026-12-19 00:02:12'
+}</script><noscript><style type="text/css">#nav {
+    opacity: 1
+  }
+  .justified-gallery img {
+    opacity: 1
+  }
+
+  #recent-posts time,
+  #post-meta time {
+    display: inline !important
+  }</style></noscript><script>(win=>{
+    win.saveToLocal = {
+      set: function setWithExpiry(key, value, ttl) {
+        if (ttl === 0) return
+        const now = new Date()
+        const expiryDay = ttl * 86400000
+        const item = {
+          value: value,
+          expiry: now.getTime() + expiryDay,
+        }
+        localStorage.setItem(key, JSON.stringify(item))
+      },
+
+      get: function getWithExpiry(key) {
+        const itemStr = localStorage.getItem(key)
+
+        if (!itemStr) {
+          return undefined
+        }
+        const item = JSON.parse(itemStr)
+        const now = new Date()
+
+        if (now.getTime() > item.expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return item.value
+      }
+    }
+  
+    win.getScript = url => new Promise((resolve, reject) => {
+      const script = document.createElement('script')
+      script.src = url
+      script.async = true
+      script.onerror = reject
+      script.onload = script.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        script.onload = script.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(script)
+    })
+  
+    win.getCSS = url => new Promise((resolve, reject) => {
+      const link = document.createElement('link')
+      link.rel = 'stylesheet'
+      link.href = url
+      link.onload = () => resolve()
+      link.onerror = () => reject()
+      document.head.appendChild(link)
+    })
+  
+      win.activateDarkMode = function () {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      win.activateLightMode = function () {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+      const t = saveToLocal.get('theme')
+    
+          if (t === 'dark') activateDarkMode()
+          else if (t === 'light') activateLightMode()
+        
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        if (asideStatus === 'hide') {
+          document.documentElement.classList.add('hide-aside')
+        } else {
+          document.documentElement.classList.remove('hide-aside')
+        }
+      }
+    
+    const detectApple = () => {
+      if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+    })(window)</script><meta name="generator" content="Hexo 5.4.2"></head><body><div id="loading-box"><div class="loading-left-bg"></div><div class="loading-right-bg"></div><div class="spinner-box"><div class="configure-border-1"><div class="configure-core"></div></div><div class="configure-border-2"><div class="configure-core"></div></div><div class="loading-word">加载中...</div></div></div><script>const preloader = {
+  endLoading: () => {
+    document.body.style.overflow = 'auto';
+    document.getElementById('loading-box').classList.add("loaded")
+  },
+  initLoading: () => {
+    document.body.style.overflow = '';
+    document.getElementById('loading-box').classList.remove("loaded")
+
+  }
+}
+window.addEventListener('load',()=> { preloader.endLoading() })
+
+if (true) {
+  document.addEventListener('pjax:send', () => { preloader.initLoading() })
+  document.addEventListener('pjax:complete', () => { preloader.endLoading() })
+}</script><div id="web_bg"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img is-center"><img src="https://pic1.zhimg.com/50/v2-530bac941983a6aae866ab34b6290be2_720w.jpg?source=1940ef5c" onerror="onerror=null;src='/img/friend_404.gif'" alt="avatar"></div><div class="sidebar-site-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">644</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">12</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">56</div></a></div><hr><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page group hide" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> List</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/pictures/"><i class="fa-fw fas fa-images"></i><span> Gallery</span></a></li><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> Music</span></a></li><li><a class="site-page child" href="/movie/"><i class="fa-fw fas fa-video"></i><span> Movie</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url('/images/banners/lesson-cpp-syntax.jpg')"><nav id="nav"><span id="blog-info"><a href="/" title="1025's Blog"><img class="site-icon" src="/img/friend_404.gif"><span class="site-name">1025's Blog</span></a></span><div id="menus"><div id="search-button"><a class="site-page social-icon search" href="javascript:void(0);"><i class="fas fa-search fa-fw"></i><span> 搜索</span></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page group hide" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> List</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/pictures/"><i class="fa-fw fas fa-images"></i><span> Gallery</span></a></li><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> Music</span></a></li><li><a class="site-page child" href="/movie/"><i class="fa-fw fas fa-video"></i><span> Movie</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div><div id="toggle-menu"><a class="site-page" href="javascript:void(0);"><i class="fas fa-bars fa-fw"></i></a></div></div></nav><div id="post-info"><h1 class="post-title">条件分支语句</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-12-18T15:35:57.000Z" title="发表于 2026-12-18 23:35:57">2026-12-18</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-18T16:02:12.664Z" title="更新于 2026-12-19 00:02:12">2026-12-19</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/">课程讲义</a><i class="fas fa-angle-right post-meta-separator"></i><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/C-%E8%AF%AD%E6%B3%95%E5%9F%BA%E7%A1%80/">C++ 语法基础</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">字数总计:</span><span class="word-count">1.1k</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">阅读时长:</span><span>3分钟</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" data-flag-title="条件分支语句"><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">阅读量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="post-content" id="article-container"><blockquote><p>课程目标：让程序学会“判断”，根据不同的条件执行不同的代码</p></blockquote><hr><h2 id="补充知识（提前热个身）">* 补充知识（提前热个身）</h2><h3 id="1-运算符分类（复习-新朋友）">1. 运算符分类（复习+新朋友）</h3><p>我们已经学过：</p><ul><li><strong>算术运算符</strong>：<code>+ - * / %</code></li><li><strong>赋值运算符</strong>：<code>=</code>、<code>+=</code>、<code>-=</code> 等</li></ul><p>今天要重点认识的是：</p><ul><li><strong>关系运算符</strong>：<code>&lt;</code>（小于）、<code>&lt;=</code>（小于等于）、<code>&gt;</code>（大于）、<code>&gt;=</code>（大于等于）、<code>==</code>（等于）、<code>!=</code>（不等于）<ul><li>它们用来<strong>比较两个数</strong>，结果要么是“真”，要么是“假”。</li><li>比如：<code>5 &gt; 3</code> 是真的，<code>5 == 3</code> 是假的。</li></ul></li></ul><blockquote><p>🧸 比喻：<br>关系运算符就像“小裁判”，专门判断两个数之间的大小或相等关系。</p></blockquote><ul><li><strong>逻辑运算符</strong>：<code>!</code>（非）、<code>&amp;&amp;</code>（并且）、<code>||</code>（或者）<ul><li>用来把多个条件组合起来。</li><li>比如：<code>(score &gt;= 90 &amp;&amp; score &lt;= 100)</code> 表示“成绩在90到100之间”。</li></ul></li></ul><hr><h2 id="一、单分支（if-语句）">一、单分支（if 语句）</h2><h3 id="1-什么是“分支”？">1. 什么是“分支”？</h3><p>程序默认是一句一句按顺序执行的。但有时候，我们需要<strong>让它根据条件决定要不要做某件事</strong>。<br>这就是“分支” —— 就像一个岔路口，走不走某条路要看条件。</p><h3 id="2-if-语句的样子">2. if 语句的样子</h3><figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">if</span> (条件) &#123;</span><br><span class="line">    <span class="comment">// 条件为真时执行的代码</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure><h3 id="3-流程图">3. 流程图</h3><p>流程图告诉我们：</p><ul><li>先判断“条件”是否成立</li><li>成立 → 执行语句组</li><li>不成立 → 直接跳过，继续往后执行</li></ul><blockquote><p>🧸 比喻：<br>如果下雨（条件），就撑伞（执行语句）；不下雨，就不撑伞，直接出门。</p></blockquote><h3 id="4-布尔类型（bool）">4. 布尔类型（bool）</h3><p><code>bool</code> 是C++里专门用来存放“真”或“假”的变量类型：</p><ul><li><code>true</code> 表示真</li><li><code>false</code> 表示假</li></ul><figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"><span class="type">bool</span> isRain = <span class="literal">true</span>;</span><br><span class="line"><span class="keyword">if</span> (isRain) &#123;</span><br><span class="line">    cout &lt;&lt; <span class="string">&quot;撑伞&quot;</span> &lt;&lt; endl;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure><h3 id="5-课堂练习1（买电脑）">5. 课堂练习1（买电脑）</h3><blockquote><p>题目：成绩 ≥ 90 分，输出 Yes，否则什么都不输出。</p></blockquote><figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">#<span class="keyword">include</span> <span class="string">&lt;iostream&gt;</span></span></span><br><span class="line"><span class="keyword">using</span> <span class="keyword">namespace</span> std;</span><br><span class="line"><span class="function"><span class="type">int</span> <span class="title">main</span><span class="params">()</span> </span>&#123;</span><br><span class="line">    <span class="type">int</span> score;</span><br><span class="line">    cin &gt;&gt; score;</span><br><span class="line">    <span class="keyword">if</span> (score &gt;= <span class="number">90</span>) &#123;</span><br><span class="line">        cout &lt;&lt; <span class="string">&quot;Yes&quot;</span> &lt;&lt; endl;</span><br><span class="line">    &#125;</span><br><span class="line">    <span class="keyword">return</span> <span class="number">0</span>;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure><blockquote><p>🧸 注意：条件里用的是 <code>&gt;=</code>（大于等于），不要写成 <code>=&gt;</code> 哦！</p></blockquote><hr><h2 id="二、双分支（if-else-语句）">二、双分支（if-else 语句）</h2><h3 id="1-为什么需要双分支？">1. 为什么需要双分支？</h3><p>有时候，我们要<strong>根据条件决定做两件不同的事</strong>：<br>条件成立做一件事，否则做另一件事。</p><h3 id="2-if-else-的样子">2. if-else 的样子</h3><figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">if</span> (条件) &#123;</span><br><span class="line">    <span class="comment">// 条件为真时执行</span></span><br><span class="line">&#125; <span class="keyword">else</span> &#123;</span><br><span class="line">    <span class="comment">// 条件为假时执行</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure><h3 id="3-流程图理解">3. 流程图理解</h3><ul><li>判断条件</li><li>真 → 执行语句组1</li><li>假 → 执行语句组2</li><li>然后继续往后</li></ul><blockquote><p>🧸 比喻：<br>如果考试成绩 ≥ 90 分，就吃大餐；否则，就回家写作业。两条路必走一条。</p></blockquote><h3 id="4-课堂练习2（输出两个数中较大的）">4. 课堂练习2（输出两个数中较大的）</h3><figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line"><span class="type">int</span> a, b;</span><br><span class="line">cin &gt;&gt; a &gt;&gt; b;</span><br><span class="line"><span class="keyword">if</span> (a &gt; b) &#123;</span><br><span class="line">    cout &lt;&lt; a;</span><br><span class="line">&#125; <span class="keyword">else</span> &#123;</span><br><span class="line">    cout &lt;&lt; b;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure><h3 id="5-课堂练习3（判断奇偶）">5. 课堂练习3（判断奇偶）</h3><blockquote><p>题目：输入一个正整数 n，如果是奇数输出 <code>odd</code>，偶数输出 <code>even</code>。</p></blockquote><p><strong>奇偶判断小技巧</strong>：<br>如果一个数除以 2 余数是 1，就是奇数；余数是 0，就是偶数。</p><figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line"><span class="type">int</span> n;</span><br><span class="line">cin &gt;&gt; n;</span><br><span class="line"><span class="keyword">if</span> (n % <span class="number">2</span> == <span class="number">1</span>) &#123;</span><br><span class="line">    cout &lt;&lt; <span class="string">&quot;odd&quot;</span> &lt;&lt; endl;</span><br><span class="line">&#125; <span class="keyword">else</span> &#123;</span><br><span class="line">    cout &lt;&lt; <span class="string">&quot;even&quot;</span> &lt;&lt; endl;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure><blockquote><p>🧸 注意：<code>n % 2 == 1</code> 不能写成 <code>n % 2 = 1</code>，<code>==</code> 才是判断相等，<code>=</code> 是赋值。</p></blockquote><hr><h2 id="三、常见错误（小小思考题）">三、常见错误（小小思考题）</h2><p><strong>错误的交换例子</strong>：</p><figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">if</span> (a &lt; b) &#123;</span><br><span class="line">    a = b;</span><br><span class="line">    b = a;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure><p>这个代码想交换 a 和 b，但写错了。<br>❌ 错误原因：<code>a = b</code> 之后 a 和 b 的值变得一样了，再 <code>b = a</code> 没有意义。</p><p>✅ 正确的交换需要<strong>第三个变量</strong>：</p><figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">if</span> (a &lt; b) &#123;</span><br><span class="line">    <span class="type">int</span> temp = a;</span><br><span class="line">    a = b;</span><br><span class="line">    b = temp;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure><blockquote><p>🧸 比喻：<br>要交换两杯饮料，需要第三个空杯子。</p></blockquote><p>这个例子提醒我们：<strong>写条件分支时，里面的语句一定要正确</strong>。</p><hr><h2 id="四、总结与作业">四、总结与作业</h2><h3 id="今天你学会了：">今天你学会了：</h3><table><thead><tr><th>知识点</th><th>说明</th></tr></thead><tbody><tr><td>关系运算符</td><td>用来比较大小或是否相等</td></tr><tr><td>逻辑运算符</td><td>用来组合多个条件（并且、或者）</td></tr><tr><td>if 语句</td><td>单分支：条件成立才执行</td></tr><tr><td>if-else 语句</td><td>双分支：条件成立做一件事，否则做另一件事</td></tr><tr><td>布尔类型</td><td>存放 true（真）或 false（假）</td></tr><tr><td>常见错误</td><td>注意 <code>=</code> 和 <code>==</code> 的区别，交换变量要借助临时变量</td></tr></tbody></table><h3 id="作业：-这是一个链接，标题为：https-www-luogu-com-cn-problem-B2040">作业：</h3><p><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/problem/B2040">https://www.luogu.com.cn/problem/B2040</a></p><blockquote><p><strong>附加小练习</strong>：<br>输入一个整数，如果是正数，输出 <code>positive</code>；如果是负数，输出 <code>negative</code>；如果是零，输出 <code>zero</code>。<br>（提示：这需要多个分支，为下节课“多分支”做铺垫）</p></blockquote><hr></article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta">文章作者: </span><span class="post-copyright-info"><a href="https://lwkblog.github.io">1025</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta">文章链接: </span><span class="post-copyright-info"><a href="https://lwkblog.github.io/lesson/cpp-syntax/03/">https://lwkblog.github.io/lesson/cpp-syntax/03/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta">版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来自 <a href="https://lwkblog.github.io" target="_blank">1025's Blog</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/C/">C++</a></div><div class="post_share"><div class="social-share" data-image="/images/covers/lesson-cpp-syntax-03.jpg" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="/css/vendor/share.min.css" media="print" onload="this.media='all'"><script src="/js/vendor/social-share.min.js" defer></script></div></div><div class="post-reward"><div class="reward-button"><i class="fas fa-qrcode"></i> 打赏</div><div class="reward-main"><ul class="reward-all"><li class="reward-item"><a href="/img/wechat.jpg" target="_blank"><img class="post-qr-code-img" src="/img/wechat.jpg" alt="wechat"></a><div class="post-qr-code-desc">wechat</div></li></ul></div></div><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><div><a href="/lesson/math-foundation/11/" title="比例与百分数"><img class="cover" src="/images/covers/lesson-math-foundation-11.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-18</div><div class="title">比例与百分数</div></div></a></div><div><a href="/lesson/math-foundation/10/" title="一元二次方程"><img class="cover" src="/images/covers/lesson-math-foundation-10.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-18</div><div class="title">一元二次方程</div></div></a></div><div><a href="/lesson/math-foundation/12/" title="函数概念"><img class="cover" src="/images/covers/lesson-math-foundation-12.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-18</div><div class="title">函数概念</div></div></a></div><div><a href="/lesson/math-foundation/13/" title="坐标系"><img class="cover" src="/images/covers/lesson-math-foundation-13.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-18</div><div class="title">坐标系</div></div></a></div><div><a href="/lesson/math-foundation/16/" title="四边形与多边形"><img class="cover" src="/images/covers/lesson-math-foundation-16.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-18</div><div class="title">四边形与多边形</div></div></a></div><div><a href="/lesson/math-foundation/14/" title="点、线、角"><img class="cover" src="/images/covers/lesson-math-foundation-14.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-18</div><div class="title">点、线、角</div></div></a></div></div></div><hr><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div><div id="comment-switch"><span class="first-comment">Valine</span><span class="switch-btn"></span><span class="second-comment">Disqus</span></div></div><div class="comment-wrap"><div><div class="vcomment" id="vcomment"></div></div><div><div id="disqus_thread"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info"><div class="is-center"><div class="avatar-img"><img src="https://pic1.zhimg.com/50/v2-530bac941983a6aae866ab34b6290be2_720w.jpg?source=1940ef5c" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"></div><div class="author-info__name">1025</div><div class="author-info__description"></div></div><div class="card-info-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">644</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">12</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">56</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://codeforces.com/profile/2607563994"><i class="fa-solid fa-code-compare"></i><span>MyCodeforces</span></a><div class="card-info-social-icons is-center"><a class="social-icon" href="https://github.com/1025lwk/1025lwk.github.io" target="_blank" title="My GitHub"><i class="fa-brands fa-git-alt"></i></a><a class="social-icon" href="https://atcoder.jp/users/1025hl" target="_blank" title="MyAtcoder"><i class="fa-solid fa-font"></i></a><a class="social-icon" href="https://www.luogu.com.cn/training/169412" target="_blank" title="Practice"><i class="fa-solid fa-poo"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">欢迎来到我的博客，这里是我的世界~Hi~ o(*￣▽￣*)ブ</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%A1%A5%E5%85%85%E7%9F%A5%E8%AF%86%EF%BC%88%E6%8F%90%E5%89%8D%E7%83%AD%E4%B8%AA%E8%BA%AB%EF%BC%89"><span class="toc-number">1.</span> <span class="toc-text">* 补充知识（提前热个身）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-%E8%BF%90%E7%AE%97%E7%AC%A6%E5%88%86%E7%B1%BB%EF%BC%88%E5%A4%8D%E4%B9%A0-%E6%96%B0%E6%9C%8B%E5%8F%8B%EF%BC%89"><span class="toc-number">1.1.</span> <span class="toc-text">1. 运算符分类（复习+新朋友）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E5%8D%95%E5%88%86%E6%94%AF%EF%BC%88if-%E8%AF%AD%E5%8F%A5%EF%BC%89"><span class="toc-number">2.</span> <span class="toc-text">一、单分支（if 语句）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-%E4%BB%80%E4%B9%88%E6%98%AF%E2%80%9C%E5%88%86%E6%94%AF%E2%80%9D%EF%BC%9F"><span class="toc-number">2.1.</span> <span class="toc-text">1. 什么是“分支”？</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-if-%E8%AF%AD%E5%8F%A5%E7%9A%84%E6%A0%B7%E5%AD%90"><span class="toc-number">2.2.</span> <span class="toc-text">2. if 语句的样子</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-%E6%B5%81%E7%A8%8B%E5%9B%BE"><span class="toc-number">2.3.</span> <span class="toc-text">3. 流程图</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-%E5%B8%83%E5%B0%94%E7%B1%BB%E5%9E%8B%EF%BC%88bool%EF%BC%89"><span class="toc-number">2.4.</span> <span class="toc-text">4. 布尔类型（bool）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-%E8%AF%BE%E5%A0%82%E7%BB%83%E4%B9%A01%EF%BC%88%E4%B9%B0%E7%94%B5%E8%84%91%EF%BC%89"><span class="toc-number">2.5.</span> <span class="toc-text">5. 课堂练习1（买电脑）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E5%8F%8C%E5%88%86%E6%94%AF%EF%BC%88if-else-%E8%AF%AD%E5%8F%A5%EF%BC%89"><span class="toc-number">3.</span> <span class="toc-text">二、双分支（if-else 语句）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9C%80%E8%A6%81%E5%8F%8C%E5%88%86%E6%94%AF%EF%BC%9F"><span class="toc-number">3.1.</span> <span class="toc-text">1. 为什么需要双分支？</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-if-else-%E7%9A%84%E6%A0%B7%E5%AD%90"><span class="toc-number">3.2.</span> <span class="toc-text">2. if-else 的样子</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-%E6%B5%81%E7%A8%8B%E5%9B%BE%E7%90%86%E8%A7%A3"><span class="toc-number">3.3.</span> <span class="toc-text">3. 流程图理解</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-%E8%AF%BE%E5%A0%82%E7%BB%83%E4%B9%A02%EF%BC%88%E8%BE%93%E5%87%BA%E4%B8%A4%E4%B8%AA%E6%95%B0%E4%B8%AD%E8%BE%83%E5%A4%A7%E7%9A%84%EF%BC%89"><span class="toc-number">3.4.</span> <span class="toc-text">4. 课堂练习2（输出两个数中较大的）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-%E8%AF%BE%E5%A0%82%E7%BB%83%E4%B9%A03%EF%BC%88%E5%88%A4%E6%96%AD%E5%A5%87%E5%81%B6%EF%BC%89"><span class="toc-number">3.5.</span> <span class="toc-text">5. 课堂练习3（判断奇偶）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E5%B8%B8%E8%A7%81%E9%94%99%E8%AF%AF%EF%BC%88%E5%B0%8F%E5%B0%8F%E6%80%9D%E8%80%83%E9%A2%98%EF%BC%89"><span class="toc-number">4.</span> <span class="toc-text">三、常见错误（小小思考题）</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9B%9B%E3%80%81%E6%80%BB%E7%BB%93%E4%B8%8E%E4%BD%9C%E4%B8%9A"><span class="toc-number">5.</span> <span class="toc-text">四、总结与作业</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%8A%E5%A4%A9%E4%BD%A0%E5%AD%A6%E4%BC%9A%E4%BA%86%EF%BC%9A"><span class="toc-number">5.1.</span> <span class="toc-text">今天你学会了：</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BD%9C%E4%B8%9A%EF%BC%9A-%E8%BF%99%E6%98%AF%E4%B8%80%E4%B8%AA%E9%93%BE%E6%8E%A5%EF%BC%8C%E6%A0%87%E9%A2%98%E4%B8%BA%EF%BC%9Ahttps-www-luogu-com-cn-problem-B2040"><span class="toc-number">5.2.</span> <span class="toc-text">作业：</span></a></li></ol></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/lesson/math-foundation/01/" title="整数四则运算"><img src="/images/covers/lesson-math-foundation-01.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="整数四则运算"></a><div class="content"><a class="title" href="/lesson/math-foundation/01/" title="整数四则运算">整数四则运算</a><time datetime="2026-12-18T15:35:59.000Z" title="发表于 2026-12-18 23:35:59">2026-12-18</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/lesson/basic-algorithms/01/" title="STL库的简单应用"><img src="/images/covers/lesson-basic-algorithms-01.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="STL库的简单应用"></a><div class="content"><a class="title" href="/lesson/basic-algorithms/01/" title="STL库的简单应用">STL库的简单应用</a><time datetime="2026-12-18T15:35:59.000Z" title="发表于 2026-12-18 23:35:59">2026-12-18</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/lesson/enrollment-workflow/01/" title="C++零基础体验课"><img src="/images/covers/lesson-enrollment-workflow-01.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="C++零基础体验课"></a><div class="content"><a class="title" href="/lesson/enrollment-workflow/01/" title="C++零基础体验课">C++零基础体验课</a><time datetime="2026-12-18T15:35:59.000Z" title="发表于 2026-12-18 23:35:59">2026-12-18</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/lesson/cpp-syntax/01/" title="初识 C++ · 变量 · 四则运算"><img src="/images/covers/lesson-cpp-syntax-01.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="初识 C++ · 变量 · 四则运算"></a><div class="content"><a class="title" href="/lesson/cpp-syntax/01/" title="初识 C++ · 变量 · 四则运算">初识 C++ · 变量 · 四则运算</a><time datetime="2026-12-18T15:35:59.000Z" title="发表于 2026-12-18 23:35:59">2026-12-18</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/lesson/csp-preliminary-mock/g01/" title="2020 CSP初赛模拟 J 组（带答案）"><img src="/images/covers/lesson-csp-preliminary-mock-g01.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="2020 CSP初赛模拟 J 组（带答案）"></a><div class="content"><a class="title" href="/lesson/csp-preliminary-mock/g01/" title="2020 CSP初赛模拟 J 组（带答案）">2020 CSP初赛模拟 J 组（带答案）</a><time datetime="2026-12-18T15:35:59.000Z" title="发表于 2026-12-18 23:35:59">2026-12-18</time></div></div></div></div></div></div></main><footer id="footer" style="background-image: url('/images/banners/lesson-cpp-syntax.jpg')"><div id="footer-wrap"><div class="copyright">&copy;2023 - 2026 By 1025</div><div class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly</a></div><div class="footer_custom_text">Hi, welcome to my <a target="_blank" rel="noopener" href="https://lwkblog.gitee.io/">blog</a>!</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="浅色和深色模式转换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside_config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="chat_btn" type="button" title="聊天"><i class="fas fa-sms"></i></button><a id="to_comment" href="#post-comment" title="直达评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><span id="loading-status"></span><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="is-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span> 数据库加载中</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="搜索文章" type="text"></div></div><hr><div id="local-search-results"></div></div></div><div id="search-mask"></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/vendor/fancybox.umd.min.js"></script><script src="/js/vendor/instantpage.js" type="module"></script><script src="/js/search/local-search.js"></script><div class="js-pjax"><script>if (!window.MathJax) {
+  window.MathJax = {
+    tex: {
+      inlineMath: [ ['$','$'], ["\\(","\\)"]],
+      tags: 'ams'
+    },
+    chtml: {
+      scale: 1.1
+    },
+    options: {
+      renderActions: {
+        findScript: [10, doc => {
+          for (const node of document.querySelectorAll('script[type^="math/tex"]')) {
+            const display = !!node.type.match(/; *mode=display/)
+            const math = new doc.options.MathItem(node.textContent, doc.inputJax[0], display)
+            const text = document.createTextNode('')
+            node.parentNode.replaceChild(text, node)
+            math.start = {node: text, delim: '', n: 0}
+            math.end = {node: text, delim: '', n: 0}
+            doc.math.push(math)
+          }
+        }, ''],
+        insertScript: [200, () => {
+          document.querySelectorAll('mjx-container').forEach(node => {
+            if (node.hasAttribute('display')) {
+              btf.wrap(node, 'div', { class: 'mathjax-overflow' })
+            } else {
+              btf.wrap(node, 'span', { class: 'mathjax-overflow' })
+            }
+          });
+        }, '', false]
+      }
+    }
+  }
+  
+  const script = document.createElement('script')
+  script.src = '/mathjax/tex-mml-chtml.js'
+  script.id = 'MathJax-script'
+  script.async = true
+  document.head.appendChild(script)
+} else {
+  MathJax.startup.document.state(0)
+  MathJax.texReset()
+  MathJax.typeset()
+}</script><script>function loadValine () {
+  function initValine () {
+    const valine = new Valine(Object.assign({
+      el: '#vcomment',
+      appId: 'T4ZmL3yRi9k7xz6QEtS0H2jO-gzGzoHsz',
+      appKey: 'dxkZy1hOCexMwxvUS4TBskNa',
+      avatar: 'monsterid',
+      serverURLs: '',
+      emojiMaps: "",
+      path: window.location.pathname,
+      visitor: false
+    }, null))
+  }
+
+  if (typeof Valine === 'function') initValine() 
+  else getScript('https://cdn.jsdelivr.net/npm/valine/dist/Valine.min.js').then(initValine)
+}
+
+if ('Valine' === 'Valine' || !true) {
+  if (true) btf.loadComment(document.getElementById('vcomment'),loadValine)
+  else setTimeout(loadValine, 0)
+} else {
+  function loadOtherComment () {
+    loadValine()
+  }
+}</script><script>function loadDisqus () {
+  var disqus_config = function () {
+    this.page.url = 'https://lwkblog.github.io/lesson/cpp-syntax/03/'
+    this.page.identifier = '/lesson/cpp-syntax/03/'
+    this.page.title = '条件分支语句'
+  };
+
+  window.disqusReset = () => {
+    DISQUS.reset({
+      reload: true,
+      config: disqus_config
+    })
+  }
+
+  if (window.DISQUS) disqusReset()
+  else {
+    (function() { 
+      var d = document, s = d.createElement('script');
+      s.src = 'https://.disqus.com/embed.js';
+      s.setAttribute('data-timestamp', +new Date());
+      (d.head || d.body).appendChild(s);
+    })();
+  }
+
+  document.getElementById('darkmode').addEventListener('click', () => {
+    setTimeout(() => window.disqusReset(), 200)
+  })
+}
+
+if ('Valine' === 'Disqus' || !true) {
+  if (true) btf.loadComment(document.getElementById('disqus_thread'), loadDisqus)
+  else loadDisqus()
+} else {
+  function loadOtherComment () {
+    loadDisqus()
+  }
+}</script></div><canvas class="fireworks" mobile="true"></canvas><script src="/js/vendor/fireworks.min.js"></script><script defer id="fluttering_ribbon" mobile="true" src="/js/vendor/canvas-fluttering-ribbon.min.js"></script><script id="canvas_nest" defer color="0,0,255" opacity="0.5" zindex="-1" count="99" mobile="false" src="/js/vendor/canvas-nest.min.js"></script><script src="/js/vendor/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
+POWERMODE.shake = false;
+POWERMODE.mobile = true;
+document.body.addEventListener('input', POWERMODE);</script><script id="click-show-text" src="/js/vendor/click-show-text.min.js" data-mobile="true" data-text="Dfs,Bfs,Dijkstra,Spfa,Floyd,Kruskal,Dp,BSGS,A*,RMQ,CDQ,FFT,NNT,Ploya" data-fontsize="20px" data-random="false" async></script><script src="/js/vendor/pjax.min.js"></script><script>let pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+var pjax = new Pjax({
+  elements: 'a:not([target="_blank"]):not([href="/music/"])',
+  selectors: pjaxSelectors,
+  cacheBust: false,
+  analytics: false,
+  scrollRestoration: false
+})
+
+document.addEventListener('pjax:send', function () {
+
+  // removeEventListener scroll 
+  window.tocScrollFn && window.removeEventListener('scroll', window.tocScrollFn)
+  window.scrollCollect && window.removeEventListener('scroll', scrollCollect)
+
+  document.getElementById('rightside').style.cssText = "opacity: ''; transform: ''"
+  
+  if (window.aplayers) {
+    for (let i = 0; i < window.aplayers.length; i++) {
+      if (!window.aplayers[i].options.fixed) {
+        window.aplayers[i].destroy()
+      }
+    }
+  }
+
+  typeof typed === 'object' && typed.destroy()
+
+  //reset readmode
+  const $bodyClassList = document.body.classList
+  $bodyClassList.contains('read-mode') && $bodyClassList.remove('read-mode')
+
+  typeof disqusjs === 'object' && disqusjs.destroy()
+})
+
+document.addEventListener('pjax:complete', function () {
+  window.refreshFn()
+
+  document.querySelectorAll('script[data-pjax]').forEach(item => {
+    const newScript = document.createElement('script')
+    const content = item.text || item.textContent || item.innerHTML || ""
+    Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+    newScript.appendChild(document.createTextNode(content))
+    item.parentNode.replaceChild(newScript, item)
+  })
+
+  GLOBAL_CONFIG.islazyload && window.lazyLoadInstance.update()
+
+  typeof chatBtnFn === 'function' && chatBtnFn()
+  typeof panguInit === 'function' && panguInit()
+
+  // google analytics
+  typeof gtag === 'function' && gtag('config', '', {'page_path': window.location.pathname});
+
+  // baidu analytics
+  typeof _hmt === 'object' && _hmt.push(['_trackPageview',window.location.pathname]);
+
+  typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
+
+  // prismjs
+  typeof Prism === 'object' && Prism.highlightAll()
+})
+
+document.addEventListener('pjax:error', (e) => {
+  if (e.request.status === 404) {
+    pjax.loadUrl('/404.html')
+  }
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>

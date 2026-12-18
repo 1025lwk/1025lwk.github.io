@@ -1,0 +1,334 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><title>【GESP】C++五级考试大纲知识点梳理（3-1）链表-单链表 | 1025's Blog</title><meta name="author" content="1025"><meta name="copyright" content="1025"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="GESP 1~8级客观题知识点归纳 · 【GESP】C++五级考试大纲知识点梳理（3-1）链表-单链表"><meta property="og:type" content="article"><meta property="og:title" content="【GESP】C++五级考试大纲知识点梳理（3-1）链表-单链表"><meta property="og:url" content="https://lwkblog.github.io/lesson/gesp-objective/g20/index.html"><meta property="og:site_name" content="1025&#39;s Blog"><meta property="og:description" content="GESP 1~8级客观题知识点归纳 · 【GESP】C++五级考试大纲知识点梳理（3-1）链表-单链表"><meta property="og:locale" content="zh_CN"><meta property="og:image" content="https://lwkblog.github.io/images/covers/lesson-gesp-objective-g20.jpg"><meta property="article:published_time" content="2026-12-18T15:35:40.000Z"><meta property="article:modified_time" content="2026-12-18T16:02:12.836Z"><meta property="article:author" content="1025"><meta property="article:tag" content="C++"><meta property="article:tag" content="GESP"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://lwkblog.github.io/images/covers/lesson-gesp-objective-g20.jpg"><link rel="shortcut icon" href="https://www.logosc.cn/oss/icons/2022/05/27/nOPDe9rUUvMC63B.png"><link rel="canonical" href="https://lwkblog.github.io/lesson/gesp-objective/g20/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"><link rel="preconnect" href="//fonts.googleapis.com" crossorigin=""><link rel="preconnect" href="//busuanzi.ibruce.info"><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="/fontawesome/css/all.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="/css/vendor/fancybox.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Titillium+Web&amp;display=swap" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = { 
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.xml","preload":false,"languages":{"hits_empty":"找不到您查询的内容：${query}"}},
+  translate: undefined,
+  noticeOutdate: undefined,
+  highlight: {"plugin":"highlighjs","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false},
+  copy: {
+    success: '复制成功',
+    error: '复制错误',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '天',
+  date_suffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: {"limitCount":50,"languages":{"author":"作者: 1025","link":"链接: ","source":"来源: 1025's Blog","info":"著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。"}},
+  lightbox: 'fancybox',
+  Snackbar: undefined,
+  source: {
+    justifiedGallery: {
+      js: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.js',
+      css: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.css'
+    }
+  },
+  isPhotoFigcaption: true,
+  islazyload: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  }
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '【GESP】C++五级考试大纲知识点梳理（3-1）链表-单链表',
+  isPost: true,
+  isHome: false,
+  isHighlightShrink: false,
+  isToc: true,
+  postUpdate: '2026-12-19 00:02:12'
+}</script><noscript><style type="text/css">#nav {
+    opacity: 1
+  }
+  .justified-gallery img {
+    opacity: 1
+  }
+
+  #recent-posts time,
+  #post-meta time {
+    display: inline !important
+  }</style></noscript><script>(win=>{
+    win.saveToLocal = {
+      set: function setWithExpiry(key, value, ttl) {
+        if (ttl === 0) return
+        const now = new Date()
+        const expiryDay = ttl * 86400000
+        const item = {
+          value: value,
+          expiry: now.getTime() + expiryDay,
+        }
+        localStorage.setItem(key, JSON.stringify(item))
+      },
+
+      get: function getWithExpiry(key) {
+        const itemStr = localStorage.getItem(key)
+
+        if (!itemStr) {
+          return undefined
+        }
+        const item = JSON.parse(itemStr)
+        const now = new Date()
+
+        if (now.getTime() > item.expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return item.value
+      }
+    }
+  
+    win.getScript = url => new Promise((resolve, reject) => {
+      const script = document.createElement('script')
+      script.src = url
+      script.async = true
+      script.onerror = reject
+      script.onload = script.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        script.onload = script.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(script)
+    })
+  
+    win.getCSS = url => new Promise((resolve, reject) => {
+      const link = document.createElement('link')
+      link.rel = 'stylesheet'
+      link.href = url
+      link.onload = () => resolve()
+      link.onerror = () => reject()
+      document.head.appendChild(link)
+    })
+  
+      win.activateDarkMode = function () {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      win.activateLightMode = function () {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+      const t = saveToLocal.get('theme')
+    
+          if (t === 'dark') activateDarkMode()
+          else if (t === 'light') activateLightMode()
+        
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        if (asideStatus === 'hide') {
+          document.documentElement.classList.add('hide-aside')
+        } else {
+          document.documentElement.classList.remove('hide-aside')
+        }
+      }
+    
+    const detectApple = () => {
+      if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+    })(window)</script><meta name="generator" content="Hexo 5.4.2"></head><body><div id="loading-box"><div class="loading-left-bg"></div><div class="loading-right-bg"></div><div class="spinner-box"><div class="configure-border-1"><div class="configure-core"></div></div><div class="configure-border-2"><div class="configure-core"></div></div><div class="loading-word">加载中...</div></div></div><script>const preloader = {
+  endLoading: () => {
+    document.body.style.overflow = 'auto';
+    document.getElementById('loading-box').classList.add("loaded")
+  },
+  initLoading: () => {
+    document.body.style.overflow = '';
+    document.getElementById('loading-box').classList.remove("loaded")
+
+  }
+}
+window.addEventListener('load',()=> { preloader.endLoading() })
+
+if (true) {
+  document.addEventListener('pjax:send', () => { preloader.initLoading() })
+  document.addEventListener('pjax:complete', () => { preloader.endLoading() })
+}</script><div id="web_bg"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img is-center"><img src="https://pic1.zhimg.com/50/v2-530bac941983a6aae866ab34b6290be2_720w.jpg?source=1940ef5c" onerror="onerror=null;src='/img/friend_404.gif'" alt="avatar"></div><div class="sidebar-site-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">644</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">12</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">56</div></a></div><hr><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page group hide" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> List</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/pictures/"><i class="fa-fw fas fa-images"></i><span> Gallery</span></a></li><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> Music</span></a></li><li><a class="site-page child" href="/movie/"><i class="fa-fw fas fa-video"></i><span> Movie</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url('/images/banners/lesson-gesp-objective.jpg')"><nav id="nav"><span id="blog-info"><a href="/" title="1025's Blog"><img class="site-icon" src="/img/friend_404.gif"><span class="site-name">1025's Blog</span></a></span><div id="menus"><div id="search-button"><a class="site-page social-icon search" href="javascript:void(0);"><i class="fas fa-search fa-fw"></i><span> 搜索</span></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page group hide" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> List</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/pictures/"><i class="fa-fw fas fa-images"></i><span> Gallery</span></a></li><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> Music</span></a></li><li><a class="site-page child" href="/movie/"><i class="fa-fw fas fa-video"></i><span> Movie</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div><div id="toggle-menu"><a class="site-page" href="javascript:void(0);"><i class="fas fa-bars fa-fw"></i></a></div></div></nav><div id="post-info"><h1 class="post-title">【GESP】C++五级考试大纲知识点梳理（3-1）链表-单链表</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-12-18T15:35:40.000Z" title="发表于 2026-12-18 23:35:40">2026-12-18</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-18T16:02:12.836Z" title="更新于 2026-12-19 00:02:12">2026-12-19</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/">课程讲义</a><i class="fas fa-angle-right post-meta-separator"></i><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/GESP-1-8%E7%BA%A7%E5%AE%A2%E8%A7%82%E9%A2%98%E7%9F%A5%E8%AF%86%E7%82%B9%E5%BD%92%E7%BA%B3/">GESP 1~8级客观题知识点归纳</a><i class="fas fa-angle-right post-meta-separator"></i><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/GESP-1-8%E7%BA%A7%E5%AE%A2%E8%A7%82%E9%A2%98%E7%9F%A5%E8%AF%86%E7%82%B9%E5%BD%92%E7%BA%B3/%E4%BA%94%E7%BA%A7/">五级</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">字数总计:</span><span class="word-count">3.3k</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">阅读时长:</span><span>11分钟</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" data-flag-title="【GESP】C++五级考试大纲知识点梳理（3-1）链表-单链表"><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">阅读量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="post-content" id="article-container"><p>GESP C++五级官方考试大纲中，共有<code>9</code>条考点，本文针对第<code>3</code>条考点进行分析介绍。</p><p>（3）掌握链表的创建、插入、删除、遍历和反转操作，理解单链表、双链表、循环链表的区别。</p><p>由于内容比较多，且涉及到代码的编写和验证，本知识点将分单链表、双链表、循环链表3次进行介绍。</p><h2 id="一、链表的基本概念">一、链表的基本概念</h2><p>链表是一种动态数据结构，由一系列节点组成，每个节点包含数据和指向下一个节点（或上一个节点）的指针。与数组相比，链表的优点是插入和删除操作效率较高，但随机访问效率较低。</p><h3 id="1-1-链表的类型">1.1 链表的类型</h3><ol><li><strong>单链表</strong>：每个节点包含数据和指向下一个节点的指针，最后一个节点的指针指向空（null）。</li><li><strong>双链表</strong>：每个节点包含数据、指向下一个节点的指针和指向前一个节点的指针，首节点的上一指针和尾节点的下一指针为空。</li><li><strong>循环链表</strong>：单链表或双链表的变种，尾节点的下一指针指向头节点（单循环链表）或头节点的上一指针指向尾节点（双循环链表），形成闭环。</li></ol><p><em><strong>类型对比小结：</strong></em></p><table><thead><tr><th>链表类型</th><th>指针方向</th><th>特点与应用</th></tr></thead><tbody><tr><td><strong>单链表</strong></td><td>每个节点指向下一个节点</td><td>简单、空间小，但无法从后往前遍历</td></tr><tr><td><strong>双向链表</strong></td><td>每个节点指向前后两个节点</td><td>支持双向遍历，插入删除更灵活，但占空间更大</td></tr><tr><td><strong>循环链表</strong></td><td>尾节点连接头节点形成环</td><td>适合需要“循环访问”的场景，如约瑟夫问题</td></tr></tbody></table><hr><h2 id="二、单链表基本操作">二、单链表基本操作</h2><h3 id="2-1-节点定义">2.1 节点定义</h3><table><thead><tr><th><code>cpp // 定义链表节点结构体 struct Node &#123; int data; // 节点存储的数据 Node* next; // 指向下一个节点的指针 // 构造函数，初始化节点 // @param val: 节点的初始值 Node(int val) : data(val), next(nullptr) &#123;&#125; // 初始化列表，next指针初始化为空 &#125;;</code></th></tr></thead></table><hr><h3 id="2-2-创建单向链表">2.2 创建单向链表</h3><p>创建链表函数主要分为以下几个步骤：</p><ol><li><strong>初始化</strong>：创建头指针和尾指针，初始值为空</li><li><strong>遍历数据</strong>：遍历输入数组中的每个值</li><li><strong>创建节点</strong>：为每个值创建新的链表节点</li><li><strong>连接节点</strong>：<ul><li>如果是第一个节点，同时更新头尾指针</li><li>否则将新节点连接到尾部，并更新尾指针</li></ul></li><li><strong>返回结果</strong>：返回链表的头指针</li></ol><table><thead><tr><th><code>cpp // 创建链表函数，使用尾插法 // @param vals: 用于创建链表的数据数组 // @return: 返回创建的链表头指针 Node* createList(const vector&lt;int&gt;&amp; vals) &#123; // 初始化头尾指针为空 Node* head = nullptr; // 头指针，指向链表的第一个节点 Node* tail = nullptr; // 尾指针，指向链表的最后一个节点 // 遍历输入数组，依次创建节点 for (int val : vals) &#123; // 创建新节点 Node* newNode = new Node(val); // 如果是第一个节点，同时更新头尾指针 if (!head) &#123; head = newNode; tail = newNode; &#125; // 否则在尾部追加新节点 else &#123; tail-&gt;next = newNode; // 当前尾节点指向新节点 tail = newNode; // 更新尾节点指针 &#125; &#125; // 返回链表头指针 return head; &#125;</code></th></tr></thead></table><hr><h3 id="2-3-插入节点">2.3 插入节点</h3><h4 id="2-3-1-在给定位置插入">2.3.1 在给定位置插入</h4><p>在给定位置插入节点函数主要分为以下几个步骤：</p><ol><li><strong>遍历到指定位置</strong>：使用循环遍历链表，找到目标位置的前一个节点。</li><li><strong>创建新节点</strong>：为新值创建新的链表节点。</li><li><strong>插入节点</strong>：将新节点插入到目标位置后，更新指针。</li></ol><table><thead><tr><th><code>cpp // 在链表指定位置插入节点的函数，位置从0开始 // @param head: 链表头指针的引用，用于修改链表头指针 // @param pos: 插入位置（插入到pos位置，原pos位置的节点后移） // @param val: 要插入的节点值 void insertAtPosition(Node*&amp; head, int pos, int val) &#123; // 从头节点开始遍历 Node* cur = head; // 如果pos为0，插入头节点 if (pos == 0) &#123; Node* newNode = new Node(val); newNode-&gt;next = head; head = newNode; return; &#125; // 遍历到指定位置，同时确保不会访问空指针 for (int i = 0; i &lt; pos - 1 &amp;&amp; cur; ++i) &#123; cur = cur-&gt;next; &#125; // 如果找到了指定位置（cur不为空） if (cur) &#123; // 创建新节点 Node* newNode = new Node(val); // 新节点的next指向当前节点的下一个节点 newNode-&gt;next = cur-&gt;next; // 当前节点的next指向新节点 cur-&gt;next = newNode; &#125; &#125;</code></th></tr></thead></table><h4 id="2-3-2-在给定节点后插入">2.3.2 在给定节点后插入</h4><p>在给定节点后插入节点函数主要分为以下几个步骤：</p><ol><li><strong>判断给定节点是否为空</strong>：如果给定节点为空，直接返回空指针。</li><li><strong>创建新节点</strong>：为新值创建新的链表节点。</li><li><strong>插入节点</strong>：将新节点插入到目标位置后，更新指针。</li></ol><table><thead><tr><th><code>cpp // 在给定节点后插入节点的函数 // @param target: 给定节点指针 // @param val: 要插入的节点值 void insertAfter(Node* target, int val) &#123; // 如果给定节点为空，直接返回空指针 if (!target) &#123; return; &#125; // 创建新节点 Node* newNode = new Node(val); // 新节点的next指向给定节点的下一个节点 newNode-&gt;next = target-&gt;next; // 给定节点的next指向新节点 target-&gt;next = newNode; &#125;</code></th></tr></thead></table><hr><h3 id="2-4-删除节点">2.4 删除节点</h3><h4 id="2-4-1-删除指定位置的节点">2.4.1 删除指定位置的节点</h4><p>删除指定位置节点函数主要分为以下几个步骤：</p><ol><li><strong>判断头节点</strong>：如果头节点为空，直接返回空指针。</li><li><strong>判断删除头节点</strong>：如果要删除的位置为0，删除头节点，更新头指针。</li><li><strong>遍历查找</strong>：从头节点开始遍历，找到要删除位置的前一个节点。</li><li><strong>删除节点</strong>：如果找到该节点，将其从链表中移除，释放内存。<ul><li>保存要删除节点的指针。</li><li>更新前一个节点的 next 指针，跳过要删除的节点。</li><li>释放要删除节点的内存。</li></ul></li></ol><table><thead><tr><th><code>cpp // 删除链表中位置pos的节点的函数 // @param head: 链表头指针的引用，用于修改链表头指针 // @param pos: 删除节点的位置（从0开始） // @return: 返回删除节点后的链表头指针 void deleteAtPosition(Node*&amp; head, int pos) &#123; // 如果链表为空，直接返回空指针 if (!head) &#123; return; &#125; // 如果pos为0，删除头节点 if (pos == 0) &#123; Node* tmp = head; // 保存头节点指针 head = head-&gt;next; // 头指针指向下一个节点 delete tmp; // 释放原头节点内存 return; // 返回新的头指针 &#125; // 遍历链表寻找要删除的节点 Node* cur = head; // 遍历到要删除的节点的前一个节点 for (int i = 0; i &lt; pos - 1 &amp;&amp; cur-&gt;next; ++i) &#123; cur = cur-&gt;next; &#125; // 如果找到了要删除的节点（cur-&gt;next不为空） if (cur-&gt;next) &#123; Node* tmp = cur-&gt;next; // 保存要删除的节点指针 cur-&gt;next = tmp-&gt;next; // 跳过要删除的节点 delete tmp; // 释放要删除节点的内存 &#125; return; &#125;</code></th></tr></thead></table><h4 id="2-4-2-删除指定值的节点">2.4.2 删除指定值的节点</h4><p>删除指定值节点函数主要分为以下几个步骤：</p><ol><li><strong>判断头节点</strong>：如果头节点的值就是要删除的值，直接删除头节点。修改头指针指向头节点的下一个节点。</li><li><strong>遍历查找</strong>：从头节点开始遍历，找到值为 val 的节点的前一个节点。</li><li><strong>删除节点</strong>：如果找到该节点，将其从链表中移除，释放内存。<ul><li>保存要删除节点的指针。</li><li>更新前一个节点的 next 指针，跳过要删除的节点。</li><li>释放要删除节点的内存。。</li></ul></li></ol><table><thead><tr><th><code>cpp // 删除链表中值为val的节点的函数 // @param head: 链表头指针的引用，用于修改链表头指针 // @param val: 要删除的节点的值 void deleteNode(Node*&amp; head, int val) &#123; // 如果链表为空，直接返回空指针 if (!head) &#123; return; &#125; // 如果头节点就是要删除的节点 if (head-&gt;data == val) &#123; Node* tmp = head; // 保存头节点指针 head = head-&gt;next; // 头指针指向下一个节点 delete tmp; // 释放原头节点内存 return; &#125; // 遍历链表寻找值为val的节点 Node* cur = head; // 当后继节点存在且值不等于val时继续遍历 while (cur-&gt;next &amp;&amp; cur-&gt;next-&gt;data != val) &#123; cur = cur-&gt;next; &#125; // 如果找到了值为val的节点（cur-&gt;next不为空） if (cur-&gt;next) &#123; Node* tmp = cur-&gt;next; // 保存要删除的节点指针 cur-&gt;next = tmp-&gt;next; // 跳过要删除的节点 delete tmp; // 释放要删除节点的内存 &#125; return; &#125;</code></th></tr></thead></table><hr><h3 id="2-5-遍历链表">2.5 遍历链表</h3><p>遍历链表函数主要分为以下几个步骤：</p><ol><li><strong>初始化</strong>：使用一个指针从链表头开始遍历。</li><li><strong>遍历节点</strong>：循环遍历链表，直到指针指向空指针。</li><li><strong>访问数据</strong>：在每个节点上访问数据，并打印或处理。</li><li><strong>移动指针</strong>：将指针移动到下一个节点。</li></ol><table><thead><tr><th><code>cpp // 遍历链表并打印所有节点的值 // @param head: 链表头指针 void traverse(Node* head) &#123; // 从头节点开始遍历，直到遇到空指针 for (Node* cur = head; cur; cur = cur-&gt;next) // 打印当前节点的值，并用空格分隔 cout &lt;&lt; cur-&gt;data &lt;&lt; &quot; &quot;; // 遍历结束后换行 cout &lt;&lt; endl; &#125;</code></th></tr></thead></table><hr><h3 id="2-6-反转链表">2.6 反转链表</h3><p>反转链表的主要思想是重新调整节点之间的指向关系，将原本指向后继节点的指针改为指向前驱节点。具体来说：</p><ol><li><strong>原始链表结构</strong>：<code>A-&gt;B-&gt;C-&gt;D-&gt;null</code>，每个节点都指向下一个节点</li><li><strong>反转后结构</strong>：<code>null&lt;-A&lt;-B&lt;-C&lt;-D</code>，每个节点都指向前一个节点</li><li><strong>关键步骤</strong>：<ul><li>需要记录当前节点的下一个节点（否则改变指针后会丢失）</li><li>将当前节点的指针指向前一个节点</li><li>依次向后移动，直到处理完所有节点</li></ul></li></ol><p>反转链表函数主要分为以下几个步骤：</p><ol><li><strong>初始化</strong>：使用两个指针 <code>prev</code> 和 <code>cur</code>，分别指向 <code>nullptr</code> 和头节点。</li><li><strong>遍历链表</strong>：循环遍历链表，直到 <code>cur</code> 指向空指针。</li><li><strong>反转指针</strong>：在每个节点上，将 <code>next</code> 指针指向前一个节点 <code>prev</code>。</li><li><strong>更新指针</strong>：将 <code>prev</code> 移动到当前节点 <code>cur</code>，将 <code>cur</code> 移动到下一个节点 <code>next</code>。</li><li><strong>返回新头结点</strong>：循环结束后，<code>prev</code> 指向新的头结点。</li></ol><table><thead><tr><th><code>cpp // 反转链表函数，将链表反向连接 // @param head: 链表头指针 // @return: 返回反转后的链表头指针 Node* reverseList(Node* head) &#123; // prev指向前一个节点，初始为空 Node* prev = nullptr; // cur指向当前节点，初始为头节点 Node* cur = head; // 遍历链表直到当前节点为空 while (cur) &#123; // 保存下一个节点，因为马上要改变cur-&gt;next Node* next = cur-&gt;next; // 反转指针，让当前节点指向前一个节点 cur-&gt;next = prev; // prev移动到当前节点 prev = cur; // cur移动到下一个节点 cur = next; &#125; return prev; // 新头结点 &#125;</code></th></tr></thead></table><p>注：这里特意采用了返回值的方式来返回新的头结点，代替了之前插入和删除函数里使用的指针引用的方式，在函数内部直接修改外部头指针的指向。个人认为，更易于理解和实现，供参考。</p><hr><h2 id="三、总结">三、总结</h2><ul><li>单链表的插入和删除操作需要找到目标位置的前一个节点，时间复杂度为$ O(n) $。<ul><li>如果在给定的节点后插入新节点，时间复杂度为$ O(1) $。因为只需要改变指针的指向，不需要移动其他节点。</li></ul></li><li>单链表的遍历和反转操作只需要从头节点开始，时间复杂度为$ O(n) $。</li><li>单链表的空间复杂度为$ O(n) $，每个节点需要额外的指针空间。</li></ul><h2 id="四、附整体测试代码">四、附整体测试代码</h2><table><thead><tr><th><code>cpp int main() &#123; // 测试用例1: 创建链表 vector&lt;int&gt; vals1 = &#123;1, 2, 3, 4, 5&#125;; Node* head1 = createList(vals1); traverse(head1); // 测试用例2: 在位置0插入值为6的节点 insertAtPosition(head1, 0, 6); traverse(head1); // 测试用例3: 在位置2插入值为7的节点 insertAtPosition(head1, 2, 7); traverse(head1); // 测试用例4: 在位置2的节点后插入值为7的节点 Node* target = head1-&gt;next-&gt;next; insertAfter(target, 8); traverse(head1); // 测试用例5: 删除位置0的节点 deleteAtPosition(head1, 0); traverse(head1); // 测试用例6: 删除位置2的节点 deleteAtPosition(head1, 2); traverse(head1); // 测试用例7: 删除值为7的节点 deleteNode(head1, 7); traverse(head1); // 测试用例8: 反转链表 Node* head3 = reverseList(head1); traverse(head3); return 0; &#125;</code></th></tr></thead></table><p>执行结果如下：</p><table><thead><tr><th><code>cpp 1 2 3 4 5 6 1 2 3 4 5 6 1 7 2 3 4 5 6 1 7 8 2 3 4 5 1 7 8 2 3 4 5 1 7 2 3 4 5 1 2 3 4 5 5 4 3 2 1</code></th></tr></thead></table></article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta">文章作者: </span><span class="post-copyright-info"><a href="https://lwkblog.github.io">1025</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta">文章链接: </span><span class="post-copyright-info"><a href="https://lwkblog.github.io/lesson/gesp-objective/g20/">https://lwkblog.github.io/lesson/gesp-objective/g20/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta">版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来自 <a href="https://lwkblog.github.io" target="_blank">1025's Blog</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/C/">C++</a><a class="post-meta__tags" href="/tags/GESP/">GESP</a></div><div class="post_share"><div class="social-share" data-image="/images/covers/lesson-gesp-objective-g20.jpg" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="/css/vendor/share.min.css" media="print" onload="this.media='all'"><script src="/js/vendor/social-share.min.js" defer></script></div></div><div class="post-reward"><div class="reward-button"><i class="fas fa-qrcode"></i> 打赏</div><div class="reward-main"><ul class="reward-all"><li class="reward-item"><a href="/img/wechat.jpg" target="_blank"><img class="post-qr-code-img" src="/img/wechat.jpg" alt="wechat"></a><div class="post-qr-code-desc">wechat</div></li></ul></div></div><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><div><a href="/lesson/gesp-objective/g03/" title="【GESP】C++七级考试大纲知识点梳理（1）数学库常用函数"><img class="cover" src="/images/covers/lesson-gesp-objective-g03.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-18</div><div class="title">【GESP】C++七级考试大纲知识点梳理（1）数学库常用函数</div></div></a></div><div><a href="/lesson/gesp-objective/g04/" title="【GESP】C++七级考试大纲知识点梳理（2）复杂动态规划"><img class="cover" src="/images/covers/lesson-gesp-objective-g04.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-18</div><div class="title">【GESP】C++七级考试大纲知识点梳理（2）复杂动态规划</div></div></a></div><div><a href="/lesson/gesp-objective/g01/" title="GESP 认证大纲"><img class="cover" src="/images/covers/lesson-gesp-objective-g01.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-18</div><div class="title">GESP 认证大纲</div></div></a></div><div><a href="/lesson/gesp-objective/g02/" title="【GESP】C++一级考试大纲知识点梳理计算机基础和操作系统"><img class="cover" src="/images/covers/lesson-gesp-objective-g02.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-18</div><div class="title">【GESP】C++一级考试大纲知识点梳理计算机基础和操作系统</div></div></a></div><div><a href="/lesson/gesp-objective/g07/" title="【GESP】C++三级考试大纲知识点梳理 (7) (8) 枚举算法、模拟算法"><img class="cover" src="/images/covers/lesson-gesp-objective-g07.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-18</div><div class="title">【GESP】C++三级考试大纲知识点梳理 (7) (8) 枚举算法、模拟算法</div></div></a></div><div><a href="/lesson/gesp-objective/g05/" title="【GESP】C++七级考试大纲知识点梳理（3）图论基础与遍历算法"><img class="cover" src="/images/covers/lesson-gesp-objective-g05.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-18</div><div class="title">【GESP】C++七级考试大纲知识点梳理（3）图论基础与遍历算法</div></div></a></div></div></div><hr><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div><div id="comment-switch"><span class="first-comment">Valine</span><span class="switch-btn"></span><span class="second-comment">Disqus</span></div></div><div class="comment-wrap"><div><div class="vcomment" id="vcomment"></div></div><div><div id="disqus_thread"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info"><div class="is-center"><div class="avatar-img"><img src="https://pic1.zhimg.com/50/v2-530bac941983a6aae866ab34b6290be2_720w.jpg?source=1940ef5c" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"></div><div class="author-info__name">1025</div><div class="author-info__description"></div></div><div class="card-info-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">644</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">12</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">56</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://codeforces.com/profile/2607563994"><i class="fa-solid fa-code-compare"></i><span>MyCodeforces</span></a><div class="card-info-social-icons is-center"><a class="social-icon" href="https://github.com/1025lwk/1025lwk.github.io" target="_blank" title="My GitHub"><i class="fa-brands fa-git-alt"></i></a><a class="social-icon" href="https://atcoder.jp/users/1025hl" target="_blank" title="MyAtcoder"><i class="fa-solid fa-font"></i></a><a class="social-icon" href="https://www.luogu.com.cn/training/169412" target="_blank" title="Practice"><i class="fa-solid fa-poo"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">欢迎来到我的博客，这里是我的世界~Hi~ o(*￣▽￣*)ブ</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E9%93%BE%E8%A1%A8%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5"><span class="toc-number">1.</span> <span class="toc-text">一、链表的基本概念</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-1-%E9%93%BE%E8%A1%A8%E7%9A%84%E7%B1%BB%E5%9E%8B"><span class="toc-number">1.1.</span> <span class="toc-text">1.1 链表的类型</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E5%8D%95%E9%93%BE%E8%A1%A8%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C"><span class="toc-number">2.</span> <span class="toc-text">二、单链表基本操作</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#2-1-%E8%8A%82%E7%82%B9%E5%AE%9A%E4%B9%89"><span class="toc-number">2.1.</span> <span class="toc-text">2.1 节点定义</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-2-%E5%88%9B%E5%BB%BA%E5%8D%95%E5%90%91%E9%93%BE%E8%A1%A8"><span class="toc-number">2.2.</span> <span class="toc-text">2.2 创建单向链表</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-3-%E6%8F%92%E5%85%A5%E8%8A%82%E7%82%B9"><span class="toc-number">2.3.</span> <span class="toc-text">2.3 插入节点</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#2-3-1-%E5%9C%A8%E7%BB%99%E5%AE%9A%E4%BD%8D%E7%BD%AE%E6%8F%92%E5%85%A5"><span class="toc-number">2.3.1.</span> <span class="toc-text">2.3.1 在给定位置插入</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#2-3-2-%E5%9C%A8%E7%BB%99%E5%AE%9A%E8%8A%82%E7%82%B9%E5%90%8E%E6%8F%92%E5%85%A5"><span class="toc-number">2.3.2.</span> <span class="toc-text">2.3.2 在给定节点后插入</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-4-%E5%88%A0%E9%99%A4%E8%8A%82%E7%82%B9"><span class="toc-number">2.4.</span> <span class="toc-text">2.4 删除节点</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#2-4-1-%E5%88%A0%E9%99%A4%E6%8C%87%E5%AE%9A%E4%BD%8D%E7%BD%AE%E7%9A%84%E8%8A%82%E7%82%B9"><span class="toc-number">2.4.1.</span> <span class="toc-text">2.4.1 删除指定位置的节点</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#2-4-2-%E5%88%A0%E9%99%A4%E6%8C%87%E5%AE%9A%E5%80%BC%E7%9A%84%E8%8A%82%E7%82%B9"><span class="toc-number">2.4.2.</span> <span class="toc-text">2.4.2 删除指定值的节点</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-5-%E9%81%8D%E5%8E%86%E9%93%BE%E8%A1%A8"><span class="toc-number">2.5.</span> <span class="toc-text">2.5 遍历链表</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-6-%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8"><span class="toc-number">2.6.</span> <span class="toc-text">2.6 反转链表</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E6%80%BB%E7%BB%93"><span class="toc-number">3.</span> <span class="toc-text">三、总结</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9B%9B%E3%80%81%E9%99%84%E6%95%B4%E4%BD%93%E6%B5%8B%E8%AF%95%E4%BB%A3%E7%A0%81"><span class="toc-number">4.</span> <span class="toc-text">四、附整体测试代码</span></a></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/lesson/math-foundation/01/" title="整数四则运算"><img src="/images/covers/lesson-math-foundation-01.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="整数四则运算"></a><div class="content"><a class="title" href="/lesson/math-foundation/01/" title="整数四则运算">整数四则运算</a><time datetime="2026-12-18T15:35:59.000Z" title="发表于 2026-12-18 23:35:59">2026-12-18</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/lesson/basic-algorithms/01/" title="STL库的简单应用"><img src="/images/covers/lesson-basic-algorithms-01.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="STL库的简单应用"></a><div class="content"><a class="title" href="/lesson/basic-algorithms/01/" title="STL库的简单应用">STL库的简单应用</a><time datetime="2026-12-18T15:35:59.000Z" title="发表于 2026-12-18 23:35:59">2026-12-18</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/lesson/enrollment-workflow/01/" title="C++零基础体验课"><img src="/images/covers/lesson-enrollment-workflow-01.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="C++零基础体验课"></a><div class="content"><a class="title" href="/lesson/enrollment-workflow/01/" title="C++零基础体验课">C++零基础体验课</a><time datetime="2026-12-18T15:35:59.000Z" title="发表于 2026-12-18 23:35:59">2026-12-18</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/lesson/cpp-syntax/01/" title="初识 C++ · 变量 · 四则运算"><img src="/images/covers/lesson-cpp-syntax-01.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="初识 C++ · 变量 · 四则运算"></a><div class="content"><a class="title" href="/lesson/cpp-syntax/01/" title="初识 C++ · 变量 · 四则运算">初识 C++ · 变量 · 四则运算</a><time datetime="2026-12-18T15:35:59.000Z" title="发表于 2026-12-18 23:35:59">2026-12-18</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/lesson/csp-preliminary-mock/g01/" title="2020 CSP初赛模拟 J 组（带答案）"><img src="/images/covers/lesson-csp-preliminary-mock-g01.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="2020 CSP初赛模拟 J 组（带答案）"></a><div class="content"><a class="title" href="/lesson/csp-preliminary-mock/g01/" title="2020 CSP初赛模拟 J 组（带答案）">2020 CSP初赛模拟 J 组（带答案）</a><time datetime="2026-12-18T15:35:59.000Z" title="发表于 2026-12-18 23:35:59">2026-12-18</time></div></div></div></div></div></div></main><footer id="footer" style="background-image: url('/images/banners/lesson-gesp-objective.jpg')"><div id="footer-wrap"><div class="copyright">&copy;2023 - 2026 By 1025</div><div class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly</a></div><div class="footer_custom_text">Hi, welcome to my <a target="_blank" rel="noopener" href="https://lwkblog.gitee.io/">blog</a>!</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="浅色和深色模式转换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside_config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="chat_btn" type="button" title="聊天"><i class="fas fa-sms"></i></button><a id="to_comment" href="#post-comment" title="直达评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><span id="loading-status"></span><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="is-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span> 数据库加载中</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="搜索文章" type="text"></div></div><hr><div id="local-search-results"></div></div></div><div id="search-mask"></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/vendor/fancybox.umd.min.js"></script><script src="/js/vendor/instantpage.js" type="module"></script><script src="/js/search/local-search.js"></script><div class="js-pjax"><script>if (!window.MathJax) {
+  window.MathJax = {
+    tex: {
+      inlineMath: [ ['$','$'], ["\\(","\\)"]],
+      tags: 'ams'
+    },
+    chtml: {
+      scale: 1.1
+    },
+    options: {
+      renderActions: {
+        findScript: [10, doc => {
+          for (const node of document.querySelectorAll('script[type^="math/tex"]')) {
+            const display = !!node.type.match(/; *mode=display/)
+            const math = new doc.options.MathItem(node.textContent, doc.inputJax[0], display)
+            const text = document.createTextNode('')
+            node.parentNode.replaceChild(text, node)
+            math.start = {node: text, delim: '', n: 0}
+            math.end = {node: text, delim: '', n: 0}
+            doc.math.push(math)
+          }
+        }, ''],
+        insertScript: [200, () => {
+          document.querySelectorAll('mjx-container').forEach(node => {
+            if (node.hasAttribute('display')) {
+              btf.wrap(node, 'div', { class: 'mathjax-overflow' })
+            } else {
+              btf.wrap(node, 'span', { class: 'mathjax-overflow' })
+            }
+          });
+        }, '', false]
+      }
+    }
+  }
+  
+  const script = document.createElement('script')
+  script.src = '/mathjax/tex-mml-chtml.js'
+  script.id = 'MathJax-script'
+  script.async = true
+  document.head.appendChild(script)
+} else {
+  MathJax.startup.document.state(0)
+  MathJax.texReset()
+  MathJax.typeset()
+}</script><script>function loadValine () {
+  function initValine () {
+    const valine = new Valine(Object.assign({
+      el: '#vcomment',
+      appId: 'T4ZmL3yRi9k7xz6QEtS0H2jO-gzGzoHsz',
+      appKey: 'dxkZy1hOCexMwxvUS4TBskNa',
+      avatar: 'monsterid',
+      serverURLs: '',
+      emojiMaps: "",
+      path: window.location.pathname,
+      visitor: false
+    }, null))
+  }
+
+  if (typeof Valine === 'function') initValine() 
+  else getScript('https://cdn.jsdelivr.net/npm/valine/dist/Valine.min.js').then(initValine)
+}
+
+if ('Valine' === 'Valine' || !true) {
+  if (true) btf.loadComment(document.getElementById('vcomment'),loadValine)
+  else setTimeout(loadValine, 0)
+} else {
+  function loadOtherComment () {
+    loadValine()
+  }
+}</script><script>function loadDisqus () {
+  var disqus_config = function () {
+    this.page.url = 'https://lwkblog.github.io/lesson/gesp-objective/g20/'
+    this.page.identifier = '/lesson/gesp-objective/g20/'
+    this.page.title = '【GESP】C++五级考试大纲知识点梳理（3-1）链表-单链表'
+  };
+
+  window.disqusReset = () => {
+    DISQUS.reset({
+      reload: true,
+      config: disqus_config
+    })
+  }
+
+  if (window.DISQUS) disqusReset()
+  else {
+    (function() { 
+      var d = document, s = d.createElement('script');
+      s.src = 'https://.disqus.com/embed.js';
+      s.setAttribute('data-timestamp', +new Date());
+      (d.head || d.body).appendChild(s);
+    })();
+  }
+
+  document.getElementById('darkmode').addEventListener('click', () => {
+    setTimeout(() => window.disqusReset(), 200)
+  })
+}
+
+if ('Valine' === 'Disqus' || !true) {
+  if (true) btf.loadComment(document.getElementById('disqus_thread'), loadDisqus)
+  else loadDisqus()
+} else {
+  function loadOtherComment () {
+    loadDisqus()
+  }
+}</script></div><canvas class="fireworks" mobile="true"></canvas><script src="/js/vendor/fireworks.min.js"></script><script defer id="fluttering_ribbon" mobile="true" src="/js/vendor/canvas-fluttering-ribbon.min.js"></script><script id="canvas_nest" defer color="0,0,255" opacity="0.5" zindex="-1" count="99" mobile="false" src="/js/vendor/canvas-nest.min.js"></script><script src="/js/vendor/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
+POWERMODE.shake = false;
+POWERMODE.mobile = true;
+document.body.addEventListener('input', POWERMODE);</script><script id="click-show-text" src="/js/vendor/click-show-text.min.js" data-mobile="true" data-text="Dfs,Bfs,Dijkstra,Spfa,Floyd,Kruskal,Dp,BSGS,A*,RMQ,CDQ,FFT,NNT,Ploya" data-fontsize="20px" data-random="false" async></script><script src="/js/vendor/pjax.min.js"></script><script>let pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+var pjax = new Pjax({
+  elements: 'a:not([target="_blank"]):not([href="/music/"])',
+  selectors: pjaxSelectors,
+  cacheBust: false,
+  analytics: false,
+  scrollRestoration: false
+})
+
+document.addEventListener('pjax:send', function () {
+
+  // removeEventListener scroll 
+  window.tocScrollFn && window.removeEventListener('scroll', window.tocScrollFn)
+  window.scrollCollect && window.removeEventListener('scroll', scrollCollect)
+
+  document.getElementById('rightside').style.cssText = "opacity: ''; transform: ''"
+  
+  if (window.aplayers) {
+    for (let i = 0; i < window.aplayers.length; i++) {
+      if (!window.aplayers[i].options.fixed) {
+        window.aplayers[i].destroy()
+      }
+    }
+  }
+
+  typeof typed === 'object' && typed.destroy()
+
+  //reset readmode
+  const $bodyClassList = document.body.classList
+  $bodyClassList.contains('read-mode') && $bodyClassList.remove('read-mode')
+
+  typeof disqusjs === 'object' && disqusjs.destroy()
+})
+
+document.addEventListener('pjax:complete', function () {
+  window.refreshFn()
+
+  document.querySelectorAll('script[data-pjax]').forEach(item => {
+    const newScript = document.createElement('script')
+    const content = item.text || item.textContent || item.innerHTML || ""
+    Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+    newScript.appendChild(document.createTextNode(content))
+    item.parentNode.replaceChild(newScript, item)
+  })
+
+  GLOBAL_CONFIG.islazyload && window.lazyLoadInstance.update()
+
+  typeof chatBtnFn === 'function' && chatBtnFn()
+  typeof panguInit === 'function' && panguInit()
+
+  // google analytics
+  typeof gtag === 'function' && gtag('config', '', {'page_path': window.location.pathname});
+
+  // baidu analytics
+  typeof _hmt === 'object' && _hmt.push(['_trackPageview',window.location.pathname]);
+
+  typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
+
+  // prismjs
+  typeof Prism === 'object' && Prism.highlightAll()
+})
+
+document.addEventListener('pjax:error', (e) => {
+  if (e.request.status === 404) {
+    pjax.loadUrl('/404.html')
+  }
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>

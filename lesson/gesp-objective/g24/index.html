@@ -1,0 +1,334 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><title>【GESP】C++五级考试大纲知识点梳理（4）辗转相除法、素数表和唯一分解定理 | 1025's Blog</title><meta name="author" content="1025"><meta name="copyright" content="1025"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="GESP 1~8级客观题知识点归纳 · 【GESP】C++五级考试大纲知识点梳理（4）辗转相除法、素数表和唯一分解定理"><meta property="og:type" content="article"><meta property="og:title" content="【GESP】C++五级考试大纲知识点梳理（4）辗转相除法、素数表和唯一分解定理"><meta property="og:url" content="https://lwkblog.github.io/lesson/gesp-objective/g24/index.html"><meta property="og:site_name" content="1025&#39;s Blog"><meta property="og:description" content="GESP 1~8级客观题知识点归纳 · 【GESP】C++五级考试大纲知识点梳理（4）辗转相除法、素数表和唯一分解定理"><meta property="og:locale" content="zh_CN"><meta property="og:image" content="https://lwkblog.github.io/images/covers/lesson-gesp-objective-g24.jpg"><meta property="article:published_time" content="2026-12-18T15:35:36.000Z"><meta property="article:modified_time" content="2026-12-18T16:02:12.811Z"><meta property="article:author" content="1025"><meta property="article:tag" content="C++"><meta property="article:tag" content="GESP"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://lwkblog.github.io/images/covers/lesson-gesp-objective-g24.jpg"><link rel="shortcut icon" href="https://www.logosc.cn/oss/icons/2022/05/27/nOPDe9rUUvMC63B.png"><link rel="canonical" href="https://lwkblog.github.io/lesson/gesp-objective/g24/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"><link rel="preconnect" href="//fonts.googleapis.com" crossorigin=""><link rel="preconnect" href="//busuanzi.ibruce.info"><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="/fontawesome/css/all.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="/css/vendor/fancybox.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Titillium+Web&amp;display=swap" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = { 
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.xml","preload":false,"languages":{"hits_empty":"找不到您查询的内容：${query}"}},
+  translate: undefined,
+  noticeOutdate: undefined,
+  highlight: {"plugin":"highlighjs","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false},
+  copy: {
+    success: '复制成功',
+    error: '复制错误',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '天',
+  date_suffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: {"limitCount":50,"languages":{"author":"作者: 1025","link":"链接: ","source":"来源: 1025's Blog","info":"著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。"}},
+  lightbox: 'fancybox',
+  Snackbar: undefined,
+  source: {
+    justifiedGallery: {
+      js: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.js',
+      css: 'https://cdn.jsdelivr.net/npm/flickr-justified-gallery/dist/fjGallery.min.css'
+    }
+  },
+  isPhotoFigcaption: true,
+  islazyload: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  }
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '【GESP】C++五级考试大纲知识点梳理（4）辗转相除法、素数表和唯一分解定理',
+  isPost: true,
+  isHome: false,
+  isHighlightShrink: false,
+  isToc: true,
+  postUpdate: '2026-12-19 00:02:12'
+}</script><noscript><style type="text/css">#nav {
+    opacity: 1
+  }
+  .justified-gallery img {
+    opacity: 1
+  }
+
+  #recent-posts time,
+  #post-meta time {
+    display: inline !important
+  }</style></noscript><script>(win=>{
+    win.saveToLocal = {
+      set: function setWithExpiry(key, value, ttl) {
+        if (ttl === 0) return
+        const now = new Date()
+        const expiryDay = ttl * 86400000
+        const item = {
+          value: value,
+          expiry: now.getTime() + expiryDay,
+        }
+        localStorage.setItem(key, JSON.stringify(item))
+      },
+
+      get: function getWithExpiry(key) {
+        const itemStr = localStorage.getItem(key)
+
+        if (!itemStr) {
+          return undefined
+        }
+        const item = JSON.parse(itemStr)
+        const now = new Date()
+
+        if (now.getTime() > item.expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return item.value
+      }
+    }
+  
+    win.getScript = url => new Promise((resolve, reject) => {
+      const script = document.createElement('script')
+      script.src = url
+      script.async = true
+      script.onerror = reject
+      script.onload = script.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        script.onload = script.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(script)
+    })
+  
+    win.getCSS = url => new Promise((resolve, reject) => {
+      const link = document.createElement('link')
+      link.rel = 'stylesheet'
+      link.href = url
+      link.onload = () => resolve()
+      link.onerror = () => reject()
+      document.head.appendChild(link)
+    })
+  
+      win.activateDarkMode = function () {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      win.activateLightMode = function () {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+      const t = saveToLocal.get('theme')
+    
+          if (t === 'dark') activateDarkMode()
+          else if (t === 'light') activateLightMode()
+        
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        if (asideStatus === 'hide') {
+          document.documentElement.classList.add('hide-aside')
+        } else {
+          document.documentElement.classList.remove('hide-aside')
+        }
+      }
+    
+    const detectApple = () => {
+      if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+    })(window)</script><meta name="generator" content="Hexo 5.4.2"></head><body><div id="loading-box"><div class="loading-left-bg"></div><div class="loading-right-bg"></div><div class="spinner-box"><div class="configure-border-1"><div class="configure-core"></div></div><div class="configure-border-2"><div class="configure-core"></div></div><div class="loading-word">加载中...</div></div></div><script>const preloader = {
+  endLoading: () => {
+    document.body.style.overflow = 'auto';
+    document.getElementById('loading-box').classList.add("loaded")
+  },
+  initLoading: () => {
+    document.body.style.overflow = '';
+    document.getElementById('loading-box').classList.remove("loaded")
+
+  }
+}
+window.addEventListener('load',()=> { preloader.endLoading() })
+
+if (true) {
+  document.addEventListener('pjax:send', () => { preloader.initLoading() })
+  document.addEventListener('pjax:complete', () => { preloader.endLoading() })
+}</script><div id="web_bg"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img is-center"><img src="https://pic1.zhimg.com/50/v2-530bac941983a6aae866ab34b6290be2_720w.jpg?source=1940ef5c" onerror="onerror=null;src='/img/friend_404.gif'" alt="avatar"></div><div class="sidebar-site-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">644</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">12</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">56</div></a></div><hr><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page group hide" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> List</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/pictures/"><i class="fa-fw fas fa-images"></i><span> Gallery</span></a></li><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> Music</span></a></li><li><a class="site-page child" href="/movie/"><i class="fa-fw fas fa-video"></i><span> Movie</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url('/images/banners/lesson-gesp-objective.jpg')"><nav id="nav"><span id="blog-info"><a href="/" title="1025's Blog"><img class="site-icon" src="/img/friend_404.gif"><span class="site-name">1025's Blog</span></a></span><div id="menus"><div id="search-button"><a class="site-page social-icon search" href="javascript:void(0);"><i class="fas fa-search fa-fw"></i><span> 搜索</span></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> Home</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> Categories</span></a></div><div class="menus_item"><a class="site-page group hide" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> List</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/pictures/"><i class="fa-fw fas fa-images"></i><span> Gallery</span></a></li><li><a class="site-page child" href="/music/"><i class="fa-fw fas fa-music"></i><span> Music</span></a></li><li><a class="site-page child" href="/movie/"><i class="fa-fw fas fa-video"></i><span> Movie</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> About</span></a></div></div><div id="toggle-menu"><a class="site-page" href="javascript:void(0);"><i class="fas fa-bars fa-fw"></i></a></div></div></nav><div id="post-info"><h1 class="post-title">【GESP】C++五级考试大纲知识点梳理（4）辗转相除法、素数表和唯一分解定理</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-12-18T15:35:36.000Z" title="发表于 2026-12-18 23:35:36">2026-12-18</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-18T16:02:12.811Z" title="更新于 2026-12-19 00:02:12">2026-12-19</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/">课程讲义</a><i class="fas fa-angle-right post-meta-separator"></i><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/GESP-1-8%E7%BA%A7%E5%AE%A2%E8%A7%82%E9%A2%98%E7%9F%A5%E8%AF%86%E7%82%B9%E5%BD%92%E7%BA%B3/">GESP 1~8级客观题知识点归纳</a><i class="fas fa-angle-right post-meta-separator"></i><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/GESP-1-8%E7%BA%A7%E5%AE%A2%E8%A7%82%E9%A2%98%E7%9F%A5%E8%AF%86%E7%82%B9%E5%BD%92%E7%BA%B3/%E4%BA%94%E7%BA%A7/">五级</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">字数总计:</span><span class="word-count">3.3k</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">阅读时长:</span><span>11分钟</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" data-flag-title="【GESP】C++五级考试大纲知识点梳理（4）辗转相除法、素数表和唯一分解定理"><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">阅读量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="post-content" id="article-container"><p>GESP C++五级官方考试大纲中，共有<code>9</code>条考点，本文针对第<code>4</code>条考点进行分析介绍。</p><p>（4）掌握辗转相除法（也称欧几里得算法）、素数表的埃氏筛法和线性筛法、唯一分解定理的原理和应用。</p><h2 id="一、辗转相除法（欧几里得算法）">一、辗转相除法（欧几里得算法）</h2><h3 id="1-1-背景">1.1 背景</h3><p>该算法最早见于古希腊数学家<strong>欧几里得</strong>所著的《几何原本》（约公元前 300 年），是最早被记载的算法之一。中国古代也有类似的算法，称为 更相减损术（《九章算术》）。它与欧几里得算法本质一致，只是用减法代替除法。这是已知最古老的算法之一，至今仍广泛使用。</p><h3 id="1-2-主要用途">1.2 主要用途</h3><p>该算法最直接的用途是 <strong>求最大公约数</strong>（GCD），</p><hr><h3 id="1-3-算法原理">1.3 算法原理</h3><p><em><strong>数学原理：</strong></em></p><p>对于任意整数 𝑎、𝑏（假设 𝑎 &gt;𝑏），有：</p><p>$ gcd⁡(𝑎,𝑏)=gcd⁡(𝑏,𝑎⁢%⁡𝑏) $</p><p><em><strong>推理：</strong></em></p><ul><li>设 𝑑 是 𝑎 和 𝑏 的公约数，则 𝑑 也能整除 𝑎 −𝑘⁢𝑏（即余数）。</li><li>因此 𝑎 与 𝑏 的公约数集合，与 𝑏 和 $ (𝑎⁢%𝑏) $ 的公约数集合相同。</li><li>所以 $ gcd⁡(𝑎,𝑏) =gcd⁡(𝑏,𝑎%𝑏) $。</li><li>因此，可通过不断的递归用余数代替被除数将数缩小，直到<code>余数 = 0</code>为止，得到最大公约数 𝑏。</li></ul><hr><p><em><strong>算法步骤：</strong></em></p><ol><li>给定 𝑎, 𝑏 (𝑎 ≥𝑏 &gt;0)。</li><li>计算余数$ 𝑟 =𝑎%⁡𝑏 $。</li><li>若 𝑟 =0，则 $ gcd $ =𝑏；否则令 𝑎 ←𝑏, 𝑏 ←𝑟，重复步骤 2。</li></ol><p><em><strong>例如：</strong></em></p><p>求 $ gcd⁡(252,105) $：</p><ul><li>$ 252 ÷105 =2⋯42 →gcd⁡(252,105) =gcd⁡(105,42) $</li><li>$ 105 ÷42 =2⋯21 →gcd⁡(105,42) =gcd⁡(42,21) $</li><li>$ 42 ÷21 =2⋯0 →gcd⁡(42,21) =21 $</li></ul><p>所以结果：<strong>21</strong>。</p><hr><h3 id="1-4-算法代码示例">1.4 算法代码示例</h3><table><thead><tr><th><code>cpp /** * 求两个数的最大公约数(约定 a &gt; b) * @param a 第一个数 * @param b 第二个数 * @return 最大公约数 */ int gcd(int a, int b) &#123; // 当b不为0时，继续循环 while (b != 0) &#123; // 保存b的值，因为下一步b会被修改 int temp = b; // 将a除以b的余数赋给b b = a % b; // 将原来的b值赋给a a = temp; &#125; // 当b为0时，a即为最大公约数 return a; &#125;</code></th></tr></thead></table><p><em><strong>辗转相除法的时间复杂度分析：</strong></em></p><p>对于两个数 𝑎 和 𝑏，每次迭代 𝑏 都会减小到原来的一半以下。因此，迭代次数不会超过 $ log_2⁡(max⁡(𝑎,𝑏)) $。</p><p>所以辗转相除法的时间复杂度为 $ 𝑂⁡(log⁡𝑛) $，其中 𝑛 为输入数字的较大值。这也是为什么辗转相除法能够高效地求最大公约数。</p><p>实际上C++17在<code>&lt;numeric&gt;</code>头文件中内置了求最大公约数的函数<code>std::gcd()</code>，可以直接调用。例如：<code>std::gcd(252, 105)</code>将返回21。需要注意的是，该函数要求参数为非负整数。</p><hr><h2 id="二、素数表的埃氏筛法（Eratosthenes）">二、素数表的埃氏筛法（Eratosthenes）</h2><h3 id="2-1-背景">2.1 背景</h3><p>埃氏筛法由古希腊数学家 <strong>Eratosthenes of Cyrene</strong> 提出，他是一位著名的数学家、地理学家、天文学家和诗人，是亚历山大图书馆的馆长。该方法最早在 2 世纪的 <em>Nicomachus of Gerasa</em> 的著作 <strong>《Introduction to Arithmetic》</strong> 中首次提到，并归功于 <strong>Eratosthenes</strong> 。</p><h3 id="2-2-主要用途">2.2 主要用途</h3><p>埃氏筛法最直接且广泛的应用是<strong>生成指定范围内的所有素数（素数表）</strong>――只需给定上限 𝑛，即可高效找出所有小于或等于 𝑛 的素数。因其简单直观，常作为编程竞赛与算法课的入门示例。</p><hr><h3 id="2-3-算法原理">2.3 算法原理</h3><p>埃氏筛法背后的数学原理依赖两个关键定理（<em>感兴趣了解，不感情的可跳过</em>）：</p><p>定理 A：每个大于 1 的整数都有一个素数因子。</p><p><strong>证明</strong>：设整数 𝑛 &gt;1 且不含素因子。假设 𝑛 是最小的此类数。由于 𝑛 是合数，存在分解 𝑛 =𝑎⁢𝑏 其中 1 &lt;𝑎,𝑏 &lt;𝑛。根据 𝑛 的最小性，𝑎 必有素因子 𝑝。因此 𝑝 也是 𝑛 的素因子，这与假设矛盾。故每个大于 1 的整数必有素数因子。</p><p>定理 B：若 𝑛 是合数，则它有一个素数因子 ≤$ \sqrt𝑛 $</p><p><strong>证明</strong>：若 𝑛 =𝑎⁢𝑏，且假设 𝑎, 𝑏 都大于$ \sqrt𝑛 $，则 𝑎⁢𝑏 &gt;𝑛，矛盾。因此至少有一个因子不大于$ \sqrt𝑛 $，因其本身或其素因子是 𝑛 的素因子，所以该因子 ≤$ \sqrt𝑛 $ 。</p><hr><p>运用这两条定理，埃氏筛法可筛出所有素数：</p><ol><li><strong>构造</strong>：把从 2 到 𝑛 的所有整数列出。</li><li><strong>筛法</strong>：<ul><li>从最小的未标记数 2 开始，将它的所有倍数（大于 2 的）标记为合数。</li><li>找下一个未标记数 p，将它的倍数标记。</li><li>重复直到当前 p 超过$ \sqrt𝑛 $。</li></ul></li></ol><h3 id="2-4-算法代码示例">2.4 算法代码示例</h3><ol><li>创建 2 到 𝑛 的布尔数组，初始设为全为“素数”。</li><li>对 𝑝 从 2 到$ \sqrt𝑛 $：<ul><li>若 𝑝 未被标记，标记从 𝑝2、𝑝2 +𝑝、… ≤ 𝑛 的所有数为“非素数”。</li></ul></li><li>最终数组中未被标记的数就是素数。</li></ol><table><thead><tr><th><code>cpp vector&lt;int&gt; eratosthenes(int n) &#123; // 创建一个布尔数组标记素数，初始假设所有数都是素数 vector&lt;bool&gt; isPrime(n + 1, true); // 0和1不是素数，标记为false isPrime[0] = isPrime[1] = false; // 从2开始遍历到sqrt(n) for (int i = 2; i * i &lt;= n; i++) &#123; // 如果i是素数 if (isPrime[i]) &#123; // 将i的所有倍数标记为非素数(从i*i开始是因为更小的倍数已经被更小的素数标记过了。例如:对于i=5,5*2、5*3、5*4已经分别被2和3标记过) for (int j = i * i; j &lt;= n; j += i) &#123; isPrime[j] = false; &#125; &#125; &#125; // 创建存储素数的数组 vector&lt;int&gt; primes; // 遍历标记数组，收集所有素数 for (int i = 2; i &lt;= n; i++) &#123; if (isPrime[i]) &#123; primes.push_back(i); &#125; &#125; return primes; &#125;</code></th></tr></thead></table><p><strong>举例：n=30：</strong></p><ul><li>从 2 开始，划去 2 的倍数：4,6,8,…</li><li>找下一个未划去的数 3，划去其倍数：9,12,…</li><li>再找下一个未划去的数 5，划去其倍数：25,…</li><li>继续，直到 √𝑛。</li><li>最后留下的数：2,3,5,7,11,13,17,19,23,29。</li></ul><hr><p><em><strong>埃氏筛法的时间复杂度分析：</strong></em></p><p>对于每个素数 𝑝，需要标记其倍数 $ 2⁢𝑝,3⁢𝑝,…,⌊𝑛/𝑝⌋⁢𝑝 $。</p><ul><li>对于素数 2，需要标记 $ 𝑛/2 $ 次</li><li>对于素数 3，需要标记 $ 𝑛/3 $ 次</li><li>对于素数 5，需要标记 $ 𝑛/5 $ 次</li><li>…</li></ul><p>总标记次数为：$ 𝑛⁢(1/2 +1/3 +1/5 +…1/n) $</p><p>根据素数倒数和的性质，括号内的和约等于 $ log⁡log⁡𝑛 $。</p><p>因此埃氏筛法的时间复杂度为 $ 𝑂⁡(𝑛⁢log⁡log⁡𝑛) $。</p><p>空间复杂度为 𝑂⁡(𝑛)，需要一个长度为 n 的布尔数组来标记数的状态。</p><hr><h2 id="三、素数表的线性筛法（欧拉筛法）">三、素数表的线性筛法（欧拉筛法）</h2><h3 id="3-1-背景">3.1 背景</h3><p>线性筛（也称欧拉筛）是为了解决埃氏筛重复标记问题而提出的一种更加高效的方法。它最早在 1978 年由 <strong>David Gries</strong> 和 <strong>Jayadev Misra</strong> 在《Communications of the ACM》上提出，将素数筛选的时间复杂度优化至 𝑂⁡(𝑛)。</p><h3 id="3-2-主要用途">3.2 主要用途</h3><ul><li><strong>高效生成素数表</strong>：在线性时间内生成 2～n 内所有素数，比埃氏筛省去冗余标记，非常适合大规模运算场景。</li></ul><hr><h3 id="3-3-算法原理">3.3 算法原理</h3><p>线性筛的关键思想是：</p><p><strong>每个合数只被其最小质因子筛一次</strong>，避免重复标记，保证整体复杂度为 𝑂⁡(𝑛)。</p><p>可以这样理解：</p><ol><li>对于任意合数 𝑛，它一定可以表示为 𝑛 =𝑝 ×𝑖，其中 𝑝 是 𝑛 的最小质因子，𝑖 是某个整数。</li><li>线性筛通过控制标记时机，确保每个合数 𝑛 只在遍历到 𝑖 且使用其对应的最小质因子 𝑝 时被标记一次。</li><li>这种机制避免了埃氏筛中同一个数被多个不同质因子重复标记的情况。例如 12 在埃氏筛中会被 2、3 都标记一次，而在线性筛中只在 𝑖 =6, 𝑝 =2 时被标记。</li></ol><p>这样就能确保每个合数只被其<strong>最小</strong>质因子标记一次，从而使筛选过程线性。</p><hr><h3 id="3-4-算法代码示例">3.4 算法代码示例</h3><p><em><strong>代码实现核心步骤如下：</strong></em></p><ol><li><strong>维护素数表与标记表</strong>：使用数组 <code>is_prime[i]</code> 判断是否为素数，以及动态保存的素数列表 <code>primes</code>。</li><li><strong>从小到大遍历</strong>：遍历 𝑖 从 2 到 𝑛：<ul><li>若 <code>is_prime[i]</code> 为真，说明 𝑖 是素数，加入 <code>primes</code>。</li></ul></li><li><strong>筛合数并断点</strong>：对每个当前素数 𝑝：<ul><li>标记 𝑖 ×𝑝 为合数。</li><li>若 𝑝 整除 𝑖（意味着 𝑝 是 𝑖 的最小质因子），<strong>跳出当前素数循环</strong>，保证 𝑖 ×𝑝 不被其他更大的素数再次筛。</li></ul></li></ol><table><thead><tr><th><code>cpp void linear_sieve(int n) &#123; // 0和1不是素数，标记为false is_prime[0] = is_prime[1] = false; // 从2开始遍历到n for (int i = 2; i &lt;= n; i++) &#123; // 如果i是素数，加入素数数组 if (is_prime[i]) &#123; primes.push_back(i); &#125; // 用已知的素数去筛合数 for (int p : primes) &#123; // 计算i和素数p的乘积，用long long避免溢出 long long x = 1LL * i * p; // 如果超出范围则退出当前循环 if (x &gt; n) &#123; break; &#125; // 标记i*p为合数 is_prime[x] = false; // 如果i能被p整除，说明p是i的最小质因子，退出循环 // 这样保证每个合数只会被其最小质因子筛掉一次 if (i % p == 0) &#123; break; // 保证唯一筛标记 &#125; &#125; &#125; &#125;</code></th></tr></thead></table><p>以 𝑛 =30 为例，线性筛的执行过程如下：</p><ol><li>初始化：<ul><li><code>is_prime[0]</code> = <code>is_prime[1]</code> = <code>false</code></li><li><code>primes</code> = []（空数组）</li><li>其他位置 <code>is_prime</code> 全为 <code>true</code></li></ul></li><li>𝑖 =2<ul><li>2 是素数，加入 <code>primes</code>：<code>primes</code> = [2]</li><li>标记 2 ×2 =4 为合数</li></ul></li><li>𝑖 =3<ul><li>3 是素数，加入 <code>primes</code>：<code>primes</code> = [2,3]</li><li>标记 3 ×2 =6 为合数</li><li>标记 3 ×3 =9 为合数</li></ul></li><li>𝑖 =4<ul><li>4 不是素数（已被标记）</li><li>标记 4 ×2 =8 为合数</li><li>4 ÷2 =2 整除，<code>break</code></li></ul></li><li>𝑖 =5<ul><li>5 是素数，加入 <code>primes</code>：<code>primes</code> = [2,3,5]</li><li>标记 5 ×2 =10 为合数</li><li>标记 5 ×3 =15 为合数</li><li>标记 5 ×5 =25 为合数</li></ul></li></ol><p>以此类推…最终得到 30 以内的素数：2,3,5,7,11,13,17,19,23,29</p><p><strong>关键特点：</strong></p><ul><li>每个合数仅被其最小质因子 𝑝 筛掉一次</li><li>例如对于 12，只在 𝑖 = 6, 𝑝 = 2 时被标记为合数，而不会在 𝑖 = 4 , 𝑝 = 3 时重复标记</li><li>这种非重复标记机制保证了算法的线性时间复杂度 𝑂⁡(𝑛)</li></ul><hr><h3 id="3-5-小结：埃氏筛-vs-线性筛">3.5 小结：埃氏筛 vs. 线性筛</h3><table><thead><tr><th>特性</th><th>埃氏筛</th><th>线性筛</th></tr></thead><tbody><tr><td>标记次数</td><td>每个素数标记其所有倍数，可能重复标记</td><td>每个合数由最小质因子标记一次，无重复</td></tr><tr><td>时间复杂度</td><td>𝑂⁡(𝑛⁢log⁡log⁡𝑛)</td><td>𝑂⁡(𝑛)</td></tr><tr><td>代码实现</td><td>简单直观</td><td>略复杂但更高效</td></tr></tbody></table><hr><h2 id="四、唯一分解定理">四、唯一分解定理</h2><h3 id="4-1-背景">4.1 背景</h3><p><em><strong>唯一分解定理</strong></em>，最早由古希腊著名数学家欧几里得（Euclid）在《几何原本》中提出相关命题，多个命题合并为定理雏形。《几何原本》中涉及欧几里得引理（Euclid’s Lemma）、每个大于 1 的数都有素数因子以及分解的存在性等基本观点构成了唯一分解定理的基础。</p><p>波斯数学家 al-Fārisī 曾明确提出每个整数皆可素数分解，但并未证明唯一性。</p><p>现代数学中，卡尔·高斯（Carl Friedrich Gauss）在其 1801 年作品《算术研究》（<em>Disquisitiones Arithmeticae</em>）中首次系统地提出并证明了该定理，奠定其严格数学地位。</p><h3 id="4-2-定理内容概述">4.2 定理内容概述</h3><p><strong>存在性</strong>：每个大于 1 的整数，要么是素数，要么可以表示为若干素数的乘积。 <strong>唯一性</strong>：这样的表达方式（乘积中素数的个数与类型）除了排列顺序外，是<strong>唯一确定</strong>的。</p><p><em><strong>例如:</strong></em></p><p>$ 1200=2^4×3^1×5^2 $</p><p>无论如何分解，都会得到这 3 个素数，幂次也一定是 4、1 和 2，无其他组合。</p><hr><h3 id="4-3-证明思路概述（存在性-唯一性）">4.3 证明思路概述（存在性 + 唯一性）</h3><h4 id="4-3-1-存在性：归纳法">4.3.1 存在性：归纳法</h4><p>以数学归纳法为基础：</p><ul><li><strong>基础</strong>：当 𝑛 = 2 时显然成立，因为 2 是素数本身。</li><li><strong>归纳步骤</strong>：<ul><li>假设对所有小于 𝑘 的整数成立。</li><li>若 𝑘 是素数，直接成立；若不是，则存在 1 &lt; 𝑎 , 𝑏 &lt; 𝑘，使 𝑘 = 𝑎 × 𝑏。由归纳假设，𝑎、𝑏 都可以分解成素因子，从而 𝑘 也一样。</li></ul></li></ul><h4 id="4-3-2-唯一性：借助欧几里得引理（Euclid’s-Lemma）">4.3.2 唯一性：借助欧几里得引理（Euclid’s Lemma）</h4><p>欧几里得引理：若素数 𝑝 整除 𝑎 ×𝑏，则必定整除 𝑎 或 𝑏 。</p><p><strong>证明要点</strong>：</p><p>假设存在两种不同的素因子分解：</p><ul><li>$ 𝑛=𝑝^1⁢𝑝^2⋯𝑝^𝑘=𝑞^1⁢𝑞^2⋯𝑞^𝑙 $</li><li>使用欧几里得引理推导：𝑝1 必定整除右边某个 𝑞𝑗，但两者皆为素数，故 𝑝1 = 𝑞𝑗。可通过交换整理得到对应的顺序相同。</li><li>消去一项后继续对剩余部分应用同样逻辑，直至全部素数因子一一对应，说明两种分解必定是相同的（仅顺序可能不同）。</li></ul><hr><h3 id="4-4-应用示例">4.4 应用示例</h3><p><strong>示例</strong>：</p><p>$ 360=2^3⋅3^2⋅5^1 $</p><p>任何素数分解方式都必包含这三个素数，并且幂次与该表达一致。</p><hr><p><strong>应用</strong>：</p><ul><li><strong>计算最大公约数</strong>：</li></ul><p>$ gcd⁡(𝑎,𝑏)=∏𝑝^{min⁡(𝛼𝑖,𝛽𝑖)}_𝑖 $</p><ul><li><strong>计算最小公倍数</strong>：</li></ul><p>l$ cm⁡(𝑎,𝑏)=∏𝑝^{max⁡(𝛼_𝑖,𝛽_𝑖)}_𝑖 $</p><p>其中 $ 𝑎 =∏𝑝^{𝛼_𝑖}_i,𝑏 =∏𝑝^{𝛽_𝑖}_𝑖 $ 是分解后的表达。</p><hr><p><strong>例如：</strong> 计算 360 和 1200 的最大公约数和最小公倍数：</p><ol><li>首先分解质因数：</li></ol><p>$ 360=2^3×3^2×5^1<br>$</p><p>$ 1200=2^4×3^1×5^2 $</p><ol><li>根据公式：</li></ol><ul><li>最大公约数取每个质因数的<strong>最小</strong>幂次：</li></ul><p>$ gcd⁡(360,1200)=2^3×3^1×5^1=120 $</p><ul><li>最小公倍数取每个质因数的<strong>最大</strong>幂次：</li></ul><p>$ lcm⁡(360,1200)=2^4×3^2×5^2=3600 $</p><h4 id="可以验证：-360-×1200-gcd⁡-360-1200-×lcm⁡-360-1200">可以验证：$ 360 ×1200 =gcd⁡(360,1200) ×lcm⁡(360,1200) $</h4></article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta">文章作者: </span><span class="post-copyright-info"><a href="https://lwkblog.github.io">1025</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta">文章链接: </span><span class="post-copyright-info"><a href="https://lwkblog.github.io/lesson/gesp-objective/g24/">https://lwkblog.github.io/lesson/gesp-objective/g24/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta">版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来自 <a href="https://lwkblog.github.io" target="_blank">1025's Blog</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/C/">C++</a><a class="post-meta__tags" href="/tags/GESP/">GESP</a></div><div class="post_share"><div class="social-share" data-image="/images/covers/lesson-gesp-objective-g24.jpg" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="/css/vendor/share.min.css" media="print" onload="this.media='all'"><script src="/js/vendor/social-share.min.js" defer></script></div></div><div class="post-reward"><div class="reward-button"><i class="fas fa-qrcode"></i> 打赏</div><div class="reward-main"><ul class="reward-all"><li class="reward-item"><a href="/img/wechat.jpg" target="_blank"><img class="post-qr-code-img" src="/img/wechat.jpg" alt="wechat"></a><div class="post-qr-code-desc">wechat</div></li></ul></div></div><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><div><a href="/lesson/gesp-objective/g03/" title="【GESP】C++七级考试大纲知识点梳理（1）数学库常用函数"><img class="cover" src="/images/covers/lesson-gesp-objective-g03.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-18</div><div class="title">【GESP】C++七级考试大纲知识点梳理（1）数学库常用函数</div></div></a></div><div><a href="/lesson/gesp-objective/g04/" title="【GESP】C++七级考试大纲知识点梳理（2）复杂动态规划"><img class="cover" src="/images/covers/lesson-gesp-objective-g04.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-18</div><div class="title">【GESP】C++七级考试大纲知识点梳理（2）复杂动态规划</div></div></a></div><div><a href="/lesson/gesp-objective/g01/" title="GESP 认证大纲"><img class="cover" src="/images/covers/lesson-gesp-objective-g01.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-18</div><div class="title">GESP 认证大纲</div></div></a></div><div><a href="/lesson/gesp-objective/g02/" title="【GESP】C++一级考试大纲知识点梳理计算机基础和操作系统"><img class="cover" src="/images/covers/lesson-gesp-objective-g02.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-18</div><div class="title">【GESP】C++一级考试大纲知识点梳理计算机基础和操作系统</div></div></a></div><div><a href="/lesson/gesp-objective/g07/" title="【GESP】C++三级考试大纲知识点梳理 (7) (8) 枚举算法、模拟算法"><img class="cover" src="/images/covers/lesson-gesp-objective-g07.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-18</div><div class="title">【GESP】C++三级考试大纲知识点梳理 (7) (8) 枚举算法、模拟算法</div></div></a></div><div><a href="/lesson/gesp-objective/g05/" title="【GESP】C++七级考试大纲知识点梳理（3）图论基础与遍历算法"><img class="cover" src="/images/covers/lesson-gesp-objective-g05.jpg" alt="cover"><div class="content is-center"><div class="date"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-18</div><div class="title">【GESP】C++七级考试大纲知识点梳理（3）图论基础与遍历算法</div></div></a></div></div></div><hr><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div><div id="comment-switch"><span class="first-comment">Valine</span><span class="switch-btn"></span><span class="second-comment">Disqus</span></div></div><div class="comment-wrap"><div><div class="vcomment" id="vcomment"></div></div><div><div id="disqus_thread"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info"><div class="is-center"><div class="avatar-img"><img src="https://pic1.zhimg.com/50/v2-530bac941983a6aae866ab34b6290be2_720w.jpg?source=1940ef5c" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"></div><div class="author-info__name">1025</div><div class="author-info__description"></div></div><div class="card-info-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">644</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">12</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">56</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://codeforces.com/profile/2607563994"><i class="fa-solid fa-code-compare"></i><span>MyCodeforces</span></a><div class="card-info-social-icons is-center"><a class="social-icon" href="https://github.com/1025lwk/1025lwk.github.io" target="_blank" title="My GitHub"><i class="fa-brands fa-git-alt"></i></a><a class="social-icon" href="https://atcoder.jp/users/1025hl" target="_blank" title="MyAtcoder"><i class="fa-solid fa-font"></i></a><a class="social-icon" href="https://www.luogu.com.cn/training/169412" target="_blank" title="Practice"><i class="fa-solid fa-poo"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">欢迎来到我的博客，这里是我的世界~Hi~ o(*￣▽￣*)ブ</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E8%BE%97%E8%BD%AC%E7%9B%B8%E9%99%A4%E6%B3%95%EF%BC%88%E6%AC%A7%E5%87%A0%E9%87%8C%E5%BE%97%E7%AE%97%E6%B3%95%EF%BC%89"><span class="toc-number">1.</span> <span class="toc-text">一、辗转相除法（欧几里得算法）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-1-%E8%83%8C%E6%99%AF"><span class="toc-number">1.1.</span> <span class="toc-text">1.1 背景</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-2-%E4%B8%BB%E8%A6%81%E7%94%A8%E9%80%94"><span class="toc-number">1.2.</span> <span class="toc-text">1.2 主要用途</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-3-%E7%AE%97%E6%B3%95%E5%8E%9F%E7%90%86"><span class="toc-number">1.3.</span> <span class="toc-text">1.3 算法原理</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-4-%E7%AE%97%E6%B3%95%E4%BB%A3%E7%A0%81%E7%A4%BA%E4%BE%8B"><span class="toc-number">1.4.</span> <span class="toc-text">1.4 算法代码示例</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E7%B4%A0%E6%95%B0%E8%A1%A8%E7%9A%84%E5%9F%83%E6%B0%8F%E7%AD%9B%E6%B3%95%EF%BC%88Eratosthenes%EF%BC%89"><span class="toc-number">2.</span> <span class="toc-text">二、素数表的埃氏筛法（Eratosthenes）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#2-1-%E8%83%8C%E6%99%AF"><span class="toc-number">2.1.</span> <span class="toc-text">2.1 背景</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-2-%E4%B8%BB%E8%A6%81%E7%94%A8%E9%80%94"><span class="toc-number">2.2.</span> <span class="toc-text">2.2 主要用途</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-3-%E7%AE%97%E6%B3%95%E5%8E%9F%E7%90%86"><span class="toc-number">2.3.</span> <span class="toc-text">2.3 算法原理</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-4-%E7%AE%97%E6%B3%95%E4%BB%A3%E7%A0%81%E7%A4%BA%E4%BE%8B"><span class="toc-number">2.4.</span> <span class="toc-text">2.4 算法代码示例</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E7%B4%A0%E6%95%B0%E8%A1%A8%E7%9A%84%E7%BA%BF%E6%80%A7%E7%AD%9B%E6%B3%95%EF%BC%88%E6%AC%A7%E6%8B%89%E7%AD%9B%E6%B3%95%EF%BC%89"><span class="toc-number">3.</span> <span class="toc-text">三、素数表的线性筛法（欧拉筛法）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#3-1-%E8%83%8C%E6%99%AF"><span class="toc-number">3.1.</span> <span class="toc-text">3.1 背景</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-2-%E4%B8%BB%E8%A6%81%E7%94%A8%E9%80%94"><span class="toc-number">3.2.</span> <span class="toc-text">3.2 主要用途</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-3-%E7%AE%97%E6%B3%95%E5%8E%9F%E7%90%86"><span class="toc-number">3.3.</span> <span class="toc-text">3.3 算法原理</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-4-%E7%AE%97%E6%B3%95%E4%BB%A3%E7%A0%81%E7%A4%BA%E4%BE%8B"><span class="toc-number">3.4.</span> <span class="toc-text">3.4 算法代码示例</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-5-%E5%B0%8F%E7%BB%93%EF%BC%9A%E5%9F%83%E6%B0%8F%E7%AD%9B-vs-%E7%BA%BF%E6%80%A7%E7%AD%9B"><span class="toc-number">3.5.</span> <span class="toc-text">3.5 小结：埃氏筛 vs. 线性筛</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9B%9B%E3%80%81%E5%94%AF%E4%B8%80%E5%88%86%E8%A7%A3%E5%AE%9A%E7%90%86"><span class="toc-number">4.</span> <span class="toc-text">四、唯一分解定理</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#4-1-%E8%83%8C%E6%99%AF"><span class="toc-number">4.1.</span> <span class="toc-text">4.1 背景</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-2-%E5%AE%9A%E7%90%86%E5%86%85%E5%AE%B9%E6%A6%82%E8%BF%B0"><span class="toc-number">4.2.</span> <span class="toc-text">4.2 定理内容概述</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-3-%E8%AF%81%E6%98%8E%E6%80%9D%E8%B7%AF%E6%A6%82%E8%BF%B0%EF%BC%88%E5%AD%98%E5%9C%A8%E6%80%A7-%E5%94%AF%E4%B8%80%E6%80%A7%EF%BC%89"><span class="toc-number">4.3.</span> <span class="toc-text">4.3 证明思路概述（存在性 + 唯一性）</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#4-3-1-%E5%AD%98%E5%9C%A8%E6%80%A7%EF%BC%9A%E5%BD%92%E7%BA%B3%E6%B3%95"><span class="toc-number">4.3.1.</span> <span class="toc-text">4.3.1 存在性：归纳法</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#4-3-2-%E5%94%AF%E4%B8%80%E6%80%A7%EF%BC%9A%E5%80%9F%E5%8A%A9%E6%AC%A7%E5%87%A0%E9%87%8C%E5%BE%97%E5%BC%95%E7%90%86%EF%BC%88Euclid%E2%80%99s-Lemma%EF%BC%89"><span class="toc-number">4.3.2.</span> <span class="toc-text">4.3.2 唯一性：借助欧几里得引理（Euclid’s Lemma）</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-4-%E5%BA%94%E7%94%A8%E7%A4%BA%E4%BE%8B"><span class="toc-number">4.4.</span> <span class="toc-text">4.4 应用示例</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%8F%AF%E4%BB%A5%E9%AA%8C%E8%AF%81%EF%BC%9A-360-%C3%971200-gcd%E2%81%A1-360-1200-%C3%97lcm%E2%81%A1-360-1200"><span class="toc-number">4.4.1.</span> <span class="toc-text">可以验证：$ 360 ×1200 &#x3D;gcd⁡(360,1200) ×lcm⁡(360,1200) $</span></a></li></ol></li></ol></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/lesson/math-foundation/01/" title="整数四则运算"><img src="/images/covers/lesson-math-foundation-01.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="整数四则运算"></a><div class="content"><a class="title" href="/lesson/math-foundation/01/" title="整数四则运算">整数四则运算</a><time datetime="2026-12-18T15:35:59.000Z" title="发表于 2026-12-18 23:35:59">2026-12-18</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/lesson/basic-algorithms/01/" title="STL库的简单应用"><img src="/images/covers/lesson-basic-algorithms-01.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="STL库的简单应用"></a><div class="content"><a class="title" href="/lesson/basic-algorithms/01/" title="STL库的简单应用">STL库的简单应用</a><time datetime="2026-12-18T15:35:59.000Z" title="发表于 2026-12-18 23:35:59">2026-12-18</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/lesson/enrollment-workflow/01/" title="C++零基础体验课"><img src="/images/covers/lesson-enrollment-workflow-01.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="C++零基础体验课"></a><div class="content"><a class="title" href="/lesson/enrollment-workflow/01/" title="C++零基础体验课">C++零基础体验课</a><time datetime="2026-12-18T15:35:59.000Z" title="发表于 2026-12-18 23:35:59">2026-12-18</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/lesson/cpp-syntax/01/" title="初识 C++ · 变量 · 四则运算"><img src="/images/covers/lesson-cpp-syntax-01.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="初识 C++ · 变量 · 四则运算"></a><div class="content"><a class="title" href="/lesson/cpp-syntax/01/" title="初识 C++ · 变量 · 四则运算">初识 C++ · 变量 · 四则运算</a><time datetime="2026-12-18T15:35:59.000Z" title="发表于 2026-12-18 23:35:59">2026-12-18</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/lesson/csp-preliminary-mock/g01/" title="2020 CSP初赛模拟 J 组（带答案）"><img src="/images/covers/lesson-csp-preliminary-mock-g01.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="2020 CSP初赛模拟 J 组（带答案）"></a><div class="content"><a class="title" href="/lesson/csp-preliminary-mock/g01/" title="2020 CSP初赛模拟 J 组（带答案）">2020 CSP初赛模拟 J 组（带答案）</a><time datetime="2026-12-18T15:35:59.000Z" title="发表于 2026-12-18 23:35:59">2026-12-18</time></div></div></div></div></div></div></main><footer id="footer" style="background-image: url('/images/banners/lesson-gesp-objective.jpg')"><div id="footer-wrap"><div class="copyright">&copy;2023 - 2026 By 1025</div><div class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly</a></div><div class="footer_custom_text">Hi, welcome to my <a target="_blank" rel="noopener" href="https://lwkblog.gitee.io/">blog</a>!</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="浅色和深色模式转换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside_config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="chat_btn" type="button" title="聊天"><i class="fas fa-sms"></i></button><a id="to_comment" href="#post-comment" title="直达评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><span id="loading-status"></span><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="is-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span> 数据库加载中</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="搜索文章" type="text"></div></div><hr><div id="local-search-results"></div></div></div><div id="search-mask"></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/vendor/fancybox.umd.min.js"></script><script src="/js/vendor/instantpage.js" type="module"></script><script src="/js/search/local-search.js"></script><div class="js-pjax"><script>if (!window.MathJax) {
+  window.MathJax = {
+    tex: {
+      inlineMath: [ ['$','$'], ["\\(","\\)"]],
+      tags: 'ams'
+    },
+    chtml: {
+      scale: 1.1
+    },
+    options: {
+      renderActions: {
+        findScript: [10, doc => {
+          for (const node of document.querySelectorAll('script[type^="math/tex"]')) {
+            const display = !!node.type.match(/; *mode=display/)
+            const math = new doc.options.MathItem(node.textContent, doc.inputJax[0], display)
+            const text = document.createTextNode('')
+            node.parentNode.replaceChild(text, node)
+            math.start = {node: text, delim: '', n: 0}
+            math.end = {node: text, delim: '', n: 0}
+            doc.math.push(math)
+          }
+        }, ''],
+        insertScript: [200, () => {
+          document.querySelectorAll('mjx-container').forEach(node => {
+            if (node.hasAttribute('display')) {
+              btf.wrap(node, 'div', { class: 'mathjax-overflow' })
+            } else {
+              btf.wrap(node, 'span', { class: 'mathjax-overflow' })
+            }
+          });
+        }, '', false]
+      }
+    }
+  }
+  
+  const script = document.createElement('script')
+  script.src = '/mathjax/tex-mml-chtml.js'
+  script.id = 'MathJax-script'
+  script.async = true
+  document.head.appendChild(script)
+} else {
+  MathJax.startup.document.state(0)
+  MathJax.texReset()
+  MathJax.typeset()
+}</script><script>function loadValine () {
+  function initValine () {
+    const valine = new Valine(Object.assign({
+      el: '#vcomment',
+      appId: 'T4ZmL3yRi9k7xz6QEtS0H2jO-gzGzoHsz',
+      appKey: 'dxkZy1hOCexMwxvUS4TBskNa',
+      avatar: 'monsterid',
+      serverURLs: '',
+      emojiMaps: "",
+      path: window.location.pathname,
+      visitor: false
+    }, null))
+  }
+
+  if (typeof Valine === 'function') initValine() 
+  else getScript('https://cdn.jsdelivr.net/npm/valine/dist/Valine.min.js').then(initValine)
+}
+
+if ('Valine' === 'Valine' || !true) {
+  if (true) btf.loadComment(document.getElementById('vcomment'),loadValine)
+  else setTimeout(loadValine, 0)
+} else {
+  function loadOtherComment () {
+    loadValine()
+  }
+}</script><script>function loadDisqus () {
+  var disqus_config = function () {
+    this.page.url = 'https://lwkblog.github.io/lesson/gesp-objective/g24/'
+    this.page.identifier = '/lesson/gesp-objective/g24/'
+    this.page.title = '【GESP】C++五级考试大纲知识点梳理（4）辗转相除法、素数表和唯一分解定理'
+  };
+
+  window.disqusReset = () => {
+    DISQUS.reset({
+      reload: true,
+      config: disqus_config
+    })
+  }
+
+  if (window.DISQUS) disqusReset()
+  else {
+    (function() { 
+      var d = document, s = d.createElement('script');
+      s.src = 'https://.disqus.com/embed.js';
+      s.setAttribute('data-timestamp', +new Date());
+      (d.head || d.body).appendChild(s);
+    })();
+  }
+
+  document.getElementById('darkmode').addEventListener('click', () => {
+    setTimeout(() => window.disqusReset(), 200)
+  })
+}
+
+if ('Valine' === 'Disqus' || !true) {
+  if (true) btf.loadComment(document.getElementById('disqus_thread'), loadDisqus)
+  else loadDisqus()
+} else {
+  function loadOtherComment () {
+    loadDisqus()
+  }
+}</script></div><canvas class="fireworks" mobile="true"></canvas><script src="/js/vendor/fireworks.min.js"></script><script defer id="fluttering_ribbon" mobile="true" src="/js/vendor/canvas-fluttering-ribbon.min.js"></script><script id="canvas_nest" defer color="0,0,255" opacity="0.5" zindex="-1" count="99" mobile="false" src="/js/vendor/canvas-nest.min.js"></script><script src="/js/vendor/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
+POWERMODE.shake = false;
+POWERMODE.mobile = true;
+document.body.addEventListener('input', POWERMODE);</script><script id="click-show-text" src="/js/vendor/click-show-text.min.js" data-mobile="true" data-text="Dfs,Bfs,Dijkstra,Spfa,Floyd,Kruskal,Dp,BSGS,A*,RMQ,CDQ,FFT,NNT,Ploya" data-fontsize="20px" data-random="false" async></script><script src="/js/vendor/pjax.min.js"></script><script>let pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+var pjax = new Pjax({
+  elements: 'a:not([target="_blank"]):not([href="/music/"])',
+  selectors: pjaxSelectors,
+  cacheBust: false,
+  analytics: false,
+  scrollRestoration: false
+})
+
+document.addEventListener('pjax:send', function () {
+
+  // removeEventListener scroll 
+  window.tocScrollFn && window.removeEventListener('scroll', window.tocScrollFn)
+  window.scrollCollect && window.removeEventListener('scroll', scrollCollect)
+
+  document.getElementById('rightside').style.cssText = "opacity: ''; transform: ''"
+  
+  if (window.aplayers) {
+    for (let i = 0; i < window.aplayers.length; i++) {
+      if (!window.aplayers[i].options.fixed) {
+        window.aplayers[i].destroy()
+      }
+    }
+  }
+
+  typeof typed === 'object' && typed.destroy()
+
+  //reset readmode
+  const $bodyClassList = document.body.classList
+  $bodyClassList.contains('read-mode') && $bodyClassList.remove('read-mode')
+
+  typeof disqusjs === 'object' && disqusjs.destroy()
+})
+
+document.addEventListener('pjax:complete', function () {
+  window.refreshFn()
+
+  document.querySelectorAll('script[data-pjax]').forEach(item => {
+    const newScript = document.createElement('script')
+    const content = item.text || item.textContent || item.innerHTML || ""
+    Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+    newScript.appendChild(document.createTextNode(content))
+    item.parentNode.replaceChild(newScript, item)
+  })
+
+  GLOBAL_CONFIG.islazyload && window.lazyLoadInstance.update()
+
+  typeof chatBtnFn === 'function' && chatBtnFn()
+  typeof panguInit === 'function' && panguInit()
+
+  // google analytics
+  typeof gtag === 'function' && gtag('config', '', {'page_path': window.location.pathname});
+
+  // baidu analytics
+  typeof _hmt === 'object' && _hmt.push(['_trackPageview',window.location.pathname]);
+
+  typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
+
+  // prismjs
+  typeof Prism === 'object' && Prism.highlightAll()
+})
+
+document.addEventListener('pjax:error', (e) => {
+  if (e.request.status === 404) {
+    pjax.loadUrl('/404.html')
+  }
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>
