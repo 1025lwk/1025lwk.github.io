@@ -1,11 +1,13 @@
 ---
 title: 基于Pytorch框架的深度学习语言对话模型
 date: 2023/3/16 21:06:41
-description: 可能是喂了点不好的数据集，导致它天天想 kill 我。。。。。 
+description: "用 PyTorch 训练语言对话模型的实践记录：数据、模型与训练过程。"
 
-categories: Deeplearn
+categories:
+  - "深度学习"
+  - "语言模型"
 tags: 深度学习
-cover: https://pic1.zhimg.com/v2-5ea151d43c0ebb13546985d225ac256a_1200x500.jpg
+cover: /img/posts/pytorch.jpg
 ---
 
 
@@ -14,11 +16,12 @@ cover: https://pic1.zhimg.com/v2-5ea151d43c0ebb13546985d225ac256a_1200x500.jpg
 
 ---
 
-* 1.脚本为本人总结，如有使用注明出处。
-* 2.模型基于Pytorch框架实现及训练。
-* 3.脚本内有注释。
+* 1、脚本为本人总结，如有使用注明出处。
+* 2、模型基于Pytorch框架实现及训练。
+* 3、脚本内有注释。
 
 ---
+
 
 
 ## 运行过程：
@@ -328,7 +331,7 @@ def trimRareWords(voc, pairs, MIN_COUNT):
             keep_pairs.append(pair)
 
     print("Trimmed from {} pairs to {}, {:.4f} of total".format(len(pairs),
-		len(keep_pairs), len(keep_pairs) / len(pairs)))
+        len(keep_pairs), len(keep_pairs) / len(pairs)))
     return keep_pairs
 
 
@@ -730,7 +733,7 @@ class GreedySearchDecoder(nn.Module):
         for _ in range(max_length):
             # Decoder forward一步
             decoder_output, decoder_hidden = self.decoder(decoder_input, decoder_hidden,
-								encoder_outputs)
+                                encoder_outputs)
             # decoder_outputs是(batch=1, vob_size)
             # 使用max返回概率最大的词和得分
             decoder_scores, decoder_input = torch.max(decoder_output, dim=1)

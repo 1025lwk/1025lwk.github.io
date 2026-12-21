@@ -1,0 +1,3082 @@
+{
+ "summary": [
+  {
+   "folder": "C++ 语法基础",
+   "slug": "cpp-syntax",
+   "seq": 1,
+   "nn": "01",
+   "title": "初识 C++ · 变量 · 四则运算",
+   "file": "source/_posts/C++ 语法基础/1. 初识 C++ _ 变量 _ 四则运算.md",
+   "permalink": "lesson/cpp-syntax/01/",
+   "cover": "/images/covers/lesson-cpp-syntax-01.jpg",
+   "cats": [
+    "C++ 语法基础"
+   ],
+   "date": "2026-03-13 10:00:00"
+  },
+  {
+   "folder": "C++ 语法基础",
+   "slug": "cpp-syntax",
+   "seq": 2,
+   "nn": "02",
+   "title": "格式化输入输出 · 取余拆位",
+   "file": "source/_posts/C++ 语法基础/2. 格式化输入输出 _ 取余拆位.md",
+   "permalink": "lesson/cpp-syntax/02/",
+   "cover": "/images/covers/lesson-cpp-syntax-02.jpg",
+   "cats": [
+    "C++ 语法基础"
+   ],
+   "date": "2026-03-12 10:00:00"
+  },
+  {
+   "folder": "C++ 语法基础",
+   "slug": "cpp-syntax",
+   "seq": 3,
+   "nn": "03",
+   "title": "条件分支语句",
+   "file": "source/_posts/C++ 语法基础/3. 条件分支语句.md",
+   "permalink": "lesson/cpp-syntax/03/",
+   "cover": "/images/covers/lesson-cpp-syntax-03.jpg",
+   "cats": [
+    "C++ 语法基础"
+   ],
+   "date": "2026-03-11 10:00:00"
+  },
+  {
+   "folder": "C++ 语法基础",
+   "slug": "cpp-syntax",
+   "seq": 4,
+   "nn": "04",
+   "title": "多分支、分支嵌套",
+   "file": "source/_posts/C++ 语法基础/4. 多分支、分支嵌套.md",
+   "permalink": "lesson/cpp-syntax/04/",
+   "cover": "/images/covers/lesson-cpp-syntax-04.jpg",
+   "cats": [
+    "C++ 语法基础"
+   ],
+   "date": "2026-03-10 10:00:00"
+  },
+  {
+   "folder": "C++ 语法基础",
+   "slug": "cpp-syntax",
+   "seq": 5,
+   "nn": "05",
+   "title": "循环结构基础",
+   "file": "source/_posts/C++ 语法基础/5. 循环结构基础.md",
+   "permalink": "lesson/cpp-syntax/05/",
+   "cover": "/images/covers/lesson-cpp-syntax-05.jpg",
+   "cats": [
+    "C++ 语法基础"
+   ],
+   "date": "2026-03-09 10:00:00"
+  },
+  {
+   "folder": "C++ 语法基础",
+   "slug": "cpp-syntax",
+   "seq": 6,
+   "nn": "06",
+   "title": "循环嵌套和实战",
+   "file": "source/_posts/C++ 语法基础/6. 循环嵌套和实战.md",
+   "permalink": "lesson/cpp-syntax/06/",
+   "cover": "/images/covers/lesson-cpp-syntax-06.jpg",
+   "cats": [
+    "C++ 语法基础"
+   ],
+   "date": "2026-03-08 10:00:00"
+  },
+  {
+   "folder": "C++ 语法基础",
+   "slug": "cpp-syntax",
+   "seq": 7,
+   "nn": "07",
+   "title": "数组的概念和应用",
+   "file": "source/_posts/C++ 语法基础/7. 数组的概念和应用.md",
+   "permalink": "lesson/cpp-syntax/07/",
+   "cover": "/images/covers/lesson-cpp-syntax-07.jpg",
+   "cats": [
+    "C++ 语法基础"
+   ],
+   "date": "2026-03-07 10:00:00"
+  },
+  {
+   "folder": "C++ 语法基础",
+   "slug": "cpp-syntax",
+   "seq": 8,
+   "nn": "08",
+   "title": "二维数组的概念与应用",
+   "file": "source/_posts/C++ 语法基础/8. 二维数组的概念与应用.md",
+   "permalink": "lesson/cpp-syntax/08/",
+   "cover": "/images/covers/lesson-cpp-syntax-08.jpg",
+   "cats": [
+    "C++ 语法基础"
+   ],
+   "date": "2026-03-06 10:00:00"
+  },
+  {
+   "folder": "C++ 语法基础",
+   "slug": "cpp-syntax",
+   "seq": 9,
+   "nn": "09",
+   "title": "字符 · 字符数组 · string",
+   "file": "source/_posts/C++ 语法基础/9. 字符 _ 字符数组 _ string.md",
+   "permalink": "lesson/cpp-syntax/09/",
+   "cover": "/images/covers/lesson-cpp-syntax-09.jpg",
+   "cats": [
+    "C++ 语法基础"
+   ],
+   "date": "2026-03-05 10:00:00"
+  },
+  {
+   "folder": "C++ 语法基础",
+   "slug": "cpp-syntax",
+   "seq": 10,
+   "nn": "10",
+   "title": "函数概念及其应用",
+   "file": "source/_posts/C++ 语法基础/10. 函数概念及其应用.md",
+   "permalink": "lesson/cpp-syntax/10/",
+   "cover": "/images/covers/lesson-cpp-syntax-10.jpg",
+   "cats": [
+    "C++ 语法基础"
+   ],
+   "date": "2026-03-04 10:00:00"
+  },
+  {
+   "folder": "C++ 语法基础",
+   "slug": "cpp-syntax",
+   "seq": 11,
+   "nn": "11",
+   "title": "结构体 · sort 排序",
+   "file": "source/_posts/C++ 语法基础/11. 结构体 _ sort 排序.md",
+   "permalink": "lesson/cpp-syntax/11/",
+   "cover": "/images/covers/lesson-cpp-syntax-11.jpg",
+   "cats": [
+    "C++ 语法基础"
+   ],
+   "date": "2026-03-03 10:00:00"
+  },
+  {
+   "folder": "C++ 语法基础",
+   "slug": "cpp-syntax",
+   "seq": 12,
+   "nn": "12",
+   "title": "指针的概念和应用",
+   "file": "source/_posts/C++ 语法基础/12. 指针的概念和应用.md",
+   "permalink": "lesson/cpp-syntax/12/",
+   "cover": "/images/covers/lesson-cpp-syntax-12.jpg",
+   "cats": [
+    "C++ 语法基础"
+   ],
+   "date": "2026-03-02 10:00:00"
+  },
+  {
+   "folder": "C++ 语法基础",
+   "slug": "cpp-syntax",
+   "seq": 13,
+   "nn": "13",
+   "title": "简单枚举遍历 · 时空复杂度分析",
+   "file": "source/_posts/C++ 语法基础/13. 简单枚举遍历 _ 时空复杂度分析.md",
+   "permalink": "lesson/cpp-syntax/13/",
+   "cover": "/images/covers/lesson-cpp-syntax-13.jpg",
+   "cats": [
+    "C++ 语法基础"
+   ],
+   "date": "2026-03-01 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 1,
+   "nn": "01",
+   "title": "整数四则运算",
+   "file": "source/_posts/C++ 信奥数学基础/1. 整数四则运算.md",
+   "permalink": "lesson/math-foundation/01/",
+   "cover": "/images/covers/lesson-math-foundation-01.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-28 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 2,
+   "nn": "02",
+   "title": "负数运算",
+   "file": "source/_posts/C++ 信奥数学基础/2. 负数运算.md",
+   "permalink": "lesson/math-foundation/02/",
+   "cover": "/images/covers/lesson-math-foundation-02.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-27 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 3,
+   "nn": "03",
+   "title": "小数与浮点数",
+   "file": "source/_posts/C++ 信奥数学基础/3. 小数与浮点数.md",
+   "permalink": "lesson/math-foundation/03/",
+   "cover": "/images/covers/lesson-math-foundation-03.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-26 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 4,
+   "nn": "04",
+   "title": "混合运算与优先级",
+   "file": "source/_posts/C++ 信奥数学基础/4. 混合运算与优先级.md",
+   "permalink": "lesson/math-foundation/04/",
+   "cover": "/images/covers/lesson-math-foundation-04.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-25 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 5,
+   "nn": "05",
+   "title": "幂与开方",
+   "file": "source/_posts/C++ 信奥数学基础/5. 幂与开方.md",
+   "permalink": "lesson/math-foundation/05/",
+   "cover": "/images/covers/lesson-math-foundation-05.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-24 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 6,
+   "nn": "06",
+   "title": "科学计数法",
+   "file": "source/_posts/C++ 信奥数学基础/6. 科学计数法.md",
+   "permalink": "lesson/math-foundation/06/",
+   "cover": "/images/covers/lesson-math-foundation-06.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-23 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 7,
+   "nn": "07",
+   "title": "变量与表达式",
+   "file": "source/_posts/C++ 信奥数学基础/7. 变量与表达式.md",
+   "permalink": "lesson/math-foundation/07/",
+   "cover": "/images/covers/lesson-math-foundation-07.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-22 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 8,
+   "nn": "08",
+   "title": "一元一次方程",
+   "file": "source/_posts/C++ 信奥数学基础/8. 一元一次方程.md",
+   "permalink": "lesson/math-foundation/08/",
+   "cover": "/images/covers/lesson-math-foundation-08.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-21 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 9,
+   "nn": "09",
+   "title": "二元一次方程组",
+   "file": "source/_posts/C++ 信奥数学基础/9. 二元一次方程组.md",
+   "permalink": "lesson/math-foundation/09/",
+   "cover": "/images/covers/lesson-math-foundation-09.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-20 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 10,
+   "nn": "10",
+   "title": "一元二次方程",
+   "file": "source/_posts/C++ 信奥数学基础/10. 一元二次方程.md",
+   "permalink": "lesson/math-foundation/10/",
+   "cover": "/images/covers/lesson-math-foundation-10.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-19 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 11,
+   "nn": "11",
+   "title": "比例与百分数",
+   "file": "source/_posts/C++ 信奥数学基础/11. 比例与百分数.md",
+   "permalink": "lesson/math-foundation/11/",
+   "cover": "/images/covers/lesson-math-foundation-11.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-18 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 12,
+   "nn": "12",
+   "title": "函数概念",
+   "file": "source/_posts/C++ 信奥数学基础/12. 函数概念.md",
+   "permalink": "lesson/math-foundation/12/",
+   "cover": "/images/covers/lesson-math-foundation-12.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-17 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 13,
+   "nn": "13",
+   "title": "坐标系",
+   "file": "source/_posts/C++ 信奥数学基础/13. 坐标系.md",
+   "permalink": "lesson/math-foundation/13/",
+   "cover": "/images/covers/lesson-math-foundation-13.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-16 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 14,
+   "nn": "14",
+   "title": "点、线、角",
+   "file": "source/_posts/C++ 信奥数学基础/14. 点、线、角.md",
+   "permalink": "lesson/math-foundation/14/",
+   "cover": "/images/covers/lesson-math-foundation-14.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-15 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 15,
+   "nn": "15",
+   "title": "三角形",
+   "file": "source/_posts/C++ 信奥数学基础/15. 三角形.md",
+   "permalink": "lesson/math-foundation/15/",
+   "cover": "/images/covers/lesson-math-foundation-15.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-14 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 16,
+   "nn": "16",
+   "title": "四边形与多边形",
+   "file": "source/_posts/C++ 信奥数学基础/16. 四边形与多边形.md",
+   "permalink": "lesson/math-foundation/16/",
+   "cover": "/images/covers/lesson-math-foundation-16.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-13 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 17,
+   "nn": "17",
+   "title": "圆",
+   "file": "source/_posts/C++ 信奥数学基础/17. 圆.md",
+   "permalink": "lesson/math-foundation/17/",
+   "cover": "/images/covers/lesson-math-foundation-17.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-12 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 18,
+   "nn": "18",
+   "title": "勾股定理",
+   "file": "source/_posts/C++ 信奥数学基础/18. 勾股定理.md",
+   "permalink": "lesson/math-foundation/18/",
+   "cover": "/images/covers/lesson-math-foundation-18.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-11 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 19,
+   "nn": "19",
+   "title": "对称与变换",
+   "file": "source/_posts/C++ 信奥数学基础/19. 对称与变换.md",
+   "permalink": "lesson/math-foundation/19/",
+   "cover": "/images/covers/lesson-math-foundation-19.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-10 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 20,
+   "nn": "20",
+   "title": "等差数列",
+   "file": "source/_posts/C++ 信奥数学基础/20. 等差数列.md",
+   "permalink": "lesson/math-foundation/20/",
+   "cover": "/images/covers/lesson-math-foundation-20.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-09 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 21,
+   "nn": "21",
+   "title": "等比数列",
+   "file": "source/_posts/C++ 信奥数学基础/21. 等比数列.md",
+   "permalink": "lesson/math-foundation/21/",
+   "cover": "/images/covers/lesson-math-foundation-21.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-08 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 22,
+   "nn": "22",
+   "title": "斐波那契数列",
+   "file": "source/_posts/C++ 信奥数学基础/22. 斐波那契数列.md",
+   "permalink": "lesson/math-foundation/22/",
+   "cover": "/images/covers/lesson-math-foundation-22.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-07 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 23,
+   "nn": "23",
+   "title": "周期数列",
+   "file": "source/_posts/C++ 信奥数学基础/23. 周期数列.md",
+   "permalink": "lesson/math-foundation/23/",
+   "cover": "/images/covers/lesson-math-foundation-23.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-06 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 24,
+   "nn": "24",
+   "title": "质数与合数",
+   "file": "source/_posts/C++ 信奥数学基础/24. 质数与合数.md",
+   "permalink": "lesson/math-foundation/24/",
+   "cover": "/images/covers/lesson-math-foundation-24.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-05 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 25,
+   "nn": "25",
+   "title": "最大公约数（GCD）",
+   "file": "source/_posts/C++ 信奥数学基础/25. 最大公约数（GCD）.md",
+   "permalink": "lesson/math-foundation/25/",
+   "cover": "/images/covers/lesson-math-foundation-25.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-04 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 26,
+   "nn": "26",
+   "title": "最小公倍数（LCM）",
+   "file": "source/_posts/C++ 信奥数学基础/26. 最小公倍数（LCM）.md",
+   "permalink": "lesson/math-foundation/26/",
+   "cover": "/images/covers/lesson-math-foundation-26.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-03 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 27,
+   "nn": "27",
+   "title": "整除性",
+   "file": "source/_posts/C++ 信奥数学基础/27. 整除性.md",
+   "permalink": "lesson/math-foundation/27/",
+   "cover": "/images/covers/lesson-math-foundation-27.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-02 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 28,
+   "nn": "28",
+   "title": "同余与模运算",
+   "file": "source/_posts/C++ 信奥数学基础/28. 同余与模运算.md",
+   "permalink": "lesson/math-foundation/28/",
+   "cover": "/images/covers/lesson-math-foundation-28.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-05-01 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 29,
+   "nn": "29",
+   "title": "进制转换",
+   "file": "source/_posts/C++ 信奥数学基础/29. 进制转换.md",
+   "permalink": "lesson/math-foundation/29/",
+   "cover": "/images/covers/lesson-math-foundation-29.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-30 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 30,
+   "nn": "30",
+   "title": "位运算基础",
+   "file": "source/_posts/C++ 信奥数学基础/30. 位运算基础.md",
+   "permalink": "lesson/math-foundation/30/",
+   "cover": "/images/covers/lesson-math-foundation-30.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-29 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 31,
+   "nn": "31",
+   "title": "命题与条件",
+   "file": "source/_posts/C++ 信奥数学基础/31. 命题与条件.md",
+   "permalink": "lesson/math-foundation/31/",
+   "cover": "/images/covers/lesson-math-foundation-31.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-28 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 32,
+   "nn": "32",
+   "title": "集合基本概念",
+   "file": "source/_posts/C++ 信奥数学基础/32. 集合基本概念.md",
+   "permalink": "lesson/math-foundation/32/",
+   "cover": "/images/covers/lesson-math-foundation-32.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-27 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 33,
+   "nn": "33",
+   "title": "充分必要条件",
+   "file": "source/_posts/C++ 信奥数学基础/33. 充分必要条件.md",
+   "permalink": "lesson/math-foundation/33/",
+   "cover": "/images/covers/lesson-math-foundation-33.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-26 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 34,
+   "nn": "34",
+   "title": "加法原理",
+   "file": "source/_posts/C++ 信奥数学基础/34. 加法原理.md",
+   "permalink": "lesson/math-foundation/34/",
+   "cover": "/images/covers/lesson-math-foundation-34.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-25 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 35,
+   "nn": "35",
+   "title": "乘法原理",
+   "file": "source/_posts/C++ 信奥数学基础/35. 乘法原理.md",
+   "permalink": "lesson/math-foundation/35/",
+   "cover": "/images/covers/lesson-math-foundation-35.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-24 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 36,
+   "nn": "36",
+   "title": "排列",
+   "file": "source/_posts/C++ 信奥数学基础/36. 排列.md",
+   "permalink": "lesson/math-foundation/36/",
+   "cover": "/images/covers/lesson-math-foundation-36.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-23 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 37,
+   "nn": "37",
+   "title": "组合",
+   "file": "source/_posts/C++ 信奥数学基础/37. 组合.md",
+   "permalink": "lesson/math-foundation/37/",
+   "cover": "/images/covers/lesson-math-foundation-37.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-22 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 38,
+   "nn": "38",
+   "title": "容斥原理",
+   "file": "source/_posts/C++ 信奥数学基础/38. 容斥原理.md",
+   "permalink": "lesson/math-foundation/38/",
+   "cover": "/images/covers/lesson-math-foundation-38.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-21 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 39,
+   "nn": "39",
+   "title": "鸽巢原理（抽屉原理）",
+   "file": "source/_posts/C++ 信奥数学基础/39. 鸽巢原理（抽屉原理）.md",
+   "permalink": "lesson/math-foundation/39/",
+   "cover": "/images/covers/lesson-math-foundation-39.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-20 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 40,
+   "nn": "40",
+   "title": "递推与递归",
+   "file": "source/_posts/C++ 信奥数学基础/40. 递推与递归.md",
+   "permalink": "lesson/math-foundation/40/",
+   "cover": "/images/covers/lesson-math-foundation-40.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-19 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 41,
+   "nn": "41",
+   "title": "二项式系数",
+   "file": "source/_posts/C++ 信奥数学基础/41. 二项式系数.md",
+   "permalink": "lesson/math-foundation/41/",
+   "cover": "/images/covers/lesson-math-foundation-41.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-18 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 42,
+   "nn": "42",
+   "title": "概率定义",
+   "file": "source/_posts/C++ 信奥数学基础/42. 概率定义.md",
+   "permalink": "lesson/math-foundation/42/",
+   "cover": "/images/covers/lesson-math-foundation-42.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-17 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 43,
+   "nn": "43",
+   "title": "期望值",
+   "file": "source/_posts/C++ 信奥数学基础/43. 期望值.md",
+   "permalink": "lesson/math-foundation/43/",
+   "cover": "/images/covers/lesson-math-foundation-43.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-16 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 44,
+   "nn": "44",
+   "title": "频率与概率",
+   "file": "source/_posts/C++ 信奥数学基础/44. 频率与概率.md",
+   "permalink": "lesson/math-foundation/44/",
+   "cover": "/images/covers/lesson-math-foundation-44.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-15 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 45,
+   "nn": "45",
+   "title": "平均数、中位数、众数",
+   "file": "source/_posts/C++ 信奥数学基础/45. 平均数、中位数、众数.md",
+   "permalink": "lesson/math-foundation/45/",
+   "cover": "/images/covers/lesson-math-foundation-45.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-14 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 46,
+   "nn": "46",
+   "title": "方差与标准差",
+   "file": "source/_posts/C++ 信奥数学基础/46. 方差与标准差.md",
+   "permalink": "lesson/math-foundation/46/",
+   "cover": "/images/covers/lesson-math-foundation-46.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-13 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 47,
+   "nn": "47",
+   "title": "枚举法",
+   "file": "source/_posts/C++ 信奥数学基础/47. 枚举法.md",
+   "permalink": "lesson/math-foundation/47/",
+   "cover": "/images/covers/lesson-math-foundation-47.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-12 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 48,
+   "nn": "48",
+   "title": "归纳法",
+   "file": "source/_posts/C++ 信奥数学基础/48. 归纳法.md",
+   "permalink": "lesson/math-foundation/48/",
+   "cover": "/images/covers/lesson-math-foundation-48.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-11 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 49,
+   "nn": "49",
+   "title": "反证法",
+   "file": "source/_posts/C++ 信奥数学基础/49. 反证法.md",
+   "permalink": "lesson/math-foundation/49/",
+   "cover": "/images/covers/lesson-math-foundation-49.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-10 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 50,
+   "nn": "50",
+   "title": "贪心思想",
+   "file": "source/_posts/C++ 信奥数学基础/50. 贪心思想.md",
+   "permalink": "lesson/math-foundation/50/",
+   "cover": "/images/covers/lesson-math-foundation-50.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-09 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 51,
+   "nn": "51",
+   "title": "分治思想",
+   "file": "source/_posts/C++ 信奥数学基础/51. 分治思想.md",
+   "permalink": "lesson/math-foundation/51/",
+   "cover": "/images/covers/lesson-math-foundation-51.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-08 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 52,
+   "nn": "52",
+   "title": "构造法",
+   "file": "source/_posts/C++ 信奥数学基础/52. 构造法.md",
+   "permalink": "lesson/math-foundation/52/",
+   "cover": "/images/covers/lesson-math-foundation-52.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-07 10:00:00"
+  },
+  {
+   "folder": "C++ 信奥数学基础",
+   "slug": "math-foundation",
+   "seq": 53,
+   "nn": "53",
+   "title": "博弈论",
+   "file": "source/_posts/C++ 信奥数学基础/53. 博弈论.md",
+   "permalink": "lesson/math-foundation/53/",
+   "cover": "/images/covers/lesson-math-foundation-53.jpg",
+   "cats": [
+    "C++ 信奥数学基础"
+   ],
+   "date": "2026-04-06 10:00:00"
+  },
+  {
+   "folder": "C++ 竞赛算法/基础算法",
+   "slug": "basic-algorithms",
+   "seq": 1,
+   "nn": "01",
+   "title": "STL库的简单应用",
+   "file": "source/_posts/C++ 竞赛算法/基础算法/1. STL库的简单应用.md",
+   "permalink": "lesson/basic-algorithms/01/",
+   "cover": "/images/covers/lesson-basic-algorithms-01.jpg",
+   "cats": [
+    "C++ 竞赛算法",
+    "基础算法"
+   ],
+   "date": "2026-03-25 10:00:00"
+  },
+  {
+   "folder": "C++ 竞赛算法/基础算法",
+   "slug": "basic-algorithms",
+   "seq": 2,
+   "nn": "02",
+   "title": "递归 · 递推",
+   "file": "source/_posts/C++ 竞赛算法/基础算法/2. 递归 _ 递推.md",
+   "permalink": "lesson/basic-algorithms/02/",
+   "cover": "/images/covers/lesson-basic-algorithms-02.jpg",
+   "cats": [
+    "C++ 竞赛算法",
+    "基础算法"
+   ],
+   "date": "2026-03-24 10:00:00"
+  },
+  {
+   "folder": "C++ 竞赛算法/基础算法",
+   "slug": "basic-algorithms",
+   "seq": 3,
+   "nn": "03",
+   "title": "常用排序算法",
+   "file": "source/_posts/C++ 竞赛算法/基础算法/3. 常用排序算法.md",
+   "permalink": "lesson/basic-algorithms/03/",
+   "cover": "/images/covers/lesson-basic-algorithms-03.jpg",
+   "cats": [
+    "C++ 竞赛算法",
+    "基础算法"
+   ],
+   "date": "2026-03-23 10:00:00"
+  },
+  {
+   "folder": "C++ 竞赛算法/基础算法",
+   "slug": "basic-algorithms",
+   "seq": 4,
+   "nn": "04",
+   "title": "进制转换 · 位运算",
+   "file": "source/_posts/C++ 竞赛算法/基础算法/4. 进制转换 _ 位运算.md",
+   "permalink": "lesson/basic-algorithms/04/",
+   "cover": "/images/covers/lesson-basic-algorithms-04.jpg",
+   "cats": [
+    "C++ 竞赛算法",
+    "基础算法"
+   ],
+   "date": "2026-03-22 10:00:00"
+  },
+  {
+   "folder": "C++ 竞赛算法/基础算法",
+   "slug": "basic-algorithms",
+   "seq": 5,
+   "nn": "05",
+   "title": "前缀和 · 差分",
+   "file": "source/_posts/C++ 竞赛算法/基础算法/5. 前缀和 _ 差分.md",
+   "permalink": "lesson/basic-algorithms/05/",
+   "cover": "/images/covers/lesson-basic-algorithms-05.jpg",
+   "cats": [
+    "C++ 竞赛算法",
+    "基础算法"
+   ],
+   "date": "2026-03-21 10:00:00"
+  },
+  {
+   "folder": "C++ 竞赛算法/基础算法",
+   "slug": "basic-algorithms",
+   "seq": 6,
+   "nn": "06",
+   "title": "整数 · 小数二分 · 二分答案",
+   "file": "source/_posts/C++ 竞赛算法/基础算法/6. 整数 _ 小数二分 _ 二分答案.md",
+   "permalink": "lesson/basic-algorithms/06/",
+   "cover": "/images/covers/lesson-basic-algorithms-06.jpg",
+   "cats": [
+    "C++ 竞赛算法",
+    "基础算法"
+   ],
+   "date": "2026-03-20 10:00:00"
+  },
+  {
+   "folder": "C++ 竞赛算法/基础算法",
+   "slug": "basic-algorithms",
+   "seq": 7,
+   "nn": "07",
+   "title": "双指针模板和应用",
+   "file": "source/_posts/C++ 竞赛算法/基础算法/7. 双指针模板和应用.md",
+   "permalink": "lesson/basic-algorithms/07/",
+   "cover": "/images/covers/lesson-basic-algorithms-07.jpg",
+   "cats": [
+    "C++ 竞赛算法",
+    "基础算法"
+   ],
+   "date": "2026-03-19 10:00:00"
+  },
+  {
+   "folder": "C++ 竞赛算法/基础算法",
+   "slug": "basic-algorithms",
+   "seq": 8,
+   "nn": "08",
+   "title": "高精度算法",
+   "file": "source/_posts/C++ 竞赛算法/基础算法/8. 高精度算法.md",
+   "permalink": "lesson/basic-algorithms/08/",
+   "cover": "/images/covers/lesson-basic-algorithms-08.jpg",
+   "cats": [
+    "C++ 竞赛算法",
+    "基础算法"
+   ],
+   "date": "2026-03-18 10:00:00"
+  },
+  {
+   "folder": "C++ 竞赛算法/基础算法",
+   "slug": "basic-algorithms",
+   "seq": 9,
+   "nn": "09",
+   "title": "贪心思维",
+   "file": "source/_posts/C++ 竞赛算法/基础算法/9. 贪心思维.md",
+   "permalink": "lesson/basic-algorithms/09/",
+   "cover": "/images/covers/lesson-basic-algorithms-09.jpg",
+   "cats": [
+    "C++ 竞赛算法",
+    "基础算法"
+   ],
+   "date": "2026-03-17 10:00:00"
+  },
+  {
+   "folder": "CSP 初赛模拟卷",
+   "slug": "csp-preliminary-mock",
+   "seq": 0,
+   "nn": "g01",
+   "title": "2020 CSP初赛模拟 J 组（带答案）",
+   "file": "source/_posts/CSP 初赛模拟卷/2020 CSP初赛模拟 J 组（带答案）.md",
+   "permalink": "lesson/csp-preliminary-mock/g01/",
+   "cover": "/images/covers/lesson-csp-preliminary-mock-g01.jpg",
+   "cats": [
+    "CSP 初赛模拟卷"
+   ],
+   "date": "2026-06-23 10:00:00"
+  },
+  {
+   "folder": "CSP 初赛模拟卷",
+   "slug": "csp-preliminary-mock",
+   "seq": 0,
+   "nn": "g02",
+   "title": "2021 CSP初赛模拟 J 组（带答案）",
+   "file": "source/_posts/CSP 初赛模拟卷/2021 CSP初赛模拟 J 组（带答案）.md",
+   "permalink": "lesson/csp-preliminary-mock/g02/",
+   "cover": "/images/covers/lesson-csp-preliminary-mock-g02.jpg",
+   "cats": [
+    "CSP 初赛模拟卷"
+   ],
+   "date": "2026-06-22 10:00:00"
+  },
+  {
+   "folder": "CSP 初赛模拟卷",
+   "slug": "csp-preliminary-mock",
+   "seq": 0,
+   "nn": "g03",
+   "title": "2022 CSP初赛模拟 J 组（带答案）",
+   "file": "source/_posts/CSP 初赛模拟卷/2022 CSP初赛模拟 J 组（带答案）.md",
+   "permalink": "lesson/csp-preliminary-mock/g03/",
+   "cover": "/images/covers/lesson-csp-preliminary-mock-g03.jpg",
+   "cats": [
+    "CSP 初赛模拟卷"
+   ],
+   "date": "2026-06-21 10:00:00"
+  },
+  {
+   "folder": "CSP 初赛模拟卷",
+   "slug": "csp-preliminary-mock",
+   "seq": 0,
+   "nn": "g04",
+   "title": "2022 CSP初赛模拟 S 组（带答案）",
+   "file": "source/_posts/CSP 初赛模拟卷/2022 CSP初赛模拟 S 组（带答案）.md",
+   "permalink": "lesson/csp-preliminary-mock/g04/",
+   "cover": "/images/covers/lesson-csp-preliminary-mock-g04.jpg",
+   "cats": [
+    "CSP 初赛模拟卷"
+   ],
+   "date": "2026-06-20 10:00:00"
+  },
+  {
+   "folder": "CSP 初赛模拟卷",
+   "slug": "csp-preliminary-mock",
+   "seq": 0,
+   "nn": "g05",
+   "title": "2023 CSP初赛模拟 J 组（带答案）",
+   "file": "source/_posts/CSP 初赛模拟卷/2023 CSP初赛模拟 J 组（带答案）.md",
+   "permalink": "lesson/csp-preliminary-mock/g05/",
+   "cover": "/images/covers/lesson-csp-preliminary-mock-g05.jpg",
+   "cats": [
+    "CSP 初赛模拟卷"
+   ],
+   "date": "2026-06-19 10:00:00"
+  },
+  {
+   "folder": "CSP 初赛模拟卷",
+   "slug": "csp-preliminary-mock",
+   "seq": 0,
+   "nn": "g06",
+   "title": "2023 CSP初赛模拟 S 组（带答案）",
+   "file": "source/_posts/CSP 初赛模拟卷/2023 CSP初赛模拟 S 组（带答案）.md",
+   "permalink": "lesson/csp-preliminary-mock/g06/",
+   "cover": "/images/covers/lesson-csp-preliminary-mock-g06.jpg",
+   "cats": [
+    "CSP 初赛模拟卷"
+   ],
+   "date": "2026-06-18 10:00:00"
+  },
+  {
+   "folder": "CSP 初赛模拟卷",
+   "slug": "csp-preliminary-mock",
+   "seq": 0,
+   "nn": "g07",
+   "title": "2024 CSP初赛模拟 J 组（带答案）",
+   "file": "source/_posts/CSP 初赛模拟卷/2024 CSP初赛模拟 J 组（带答案）.md",
+   "permalink": "lesson/csp-preliminary-mock/g07/",
+   "cover": "/images/covers/lesson-csp-preliminary-mock-g07.jpg",
+   "cats": [
+    "CSP 初赛模拟卷"
+   ],
+   "date": "2026-06-17 10:00:00"
+  },
+  {
+   "folder": "CSP 初赛模拟卷",
+   "slug": "csp-preliminary-mock",
+   "seq": 0,
+   "nn": "g08",
+   "title": "2024 CSP初赛模拟 S 组（带答案）",
+   "file": "source/_posts/CSP 初赛模拟卷/2024 CSP初赛模拟 S 组（带答案）.md",
+   "permalink": "lesson/csp-preliminary-mock/g08/",
+   "cover": "/images/covers/lesson-csp-preliminary-mock-g08.jpg",
+   "cats": [
+    "CSP 初赛模拟卷"
+   ],
+   "date": "2026-06-16 10:00:00"
+  },
+  {
+   "folder": "CSP 初赛模拟卷",
+   "slug": "csp-preliminary-mock",
+   "seq": 0,
+   "nn": "g09",
+   "title": "2025 CSP初赛模拟 J 组（带答案）",
+   "file": "source/_posts/CSP 初赛模拟卷/2025 CSP初赛模拟 J 组（带答案）.md",
+   "permalink": "lesson/csp-preliminary-mock/g09/",
+   "cover": "/images/covers/lesson-csp-preliminary-mock-g09.jpg",
+   "cats": [
+    "CSP 初赛模拟卷"
+   ],
+   "date": "2026-06-15 10:00:00"
+  },
+  {
+   "folder": "CSP 初赛模拟卷",
+   "slug": "csp-preliminary-mock",
+   "seq": 0,
+   "nn": "g10",
+   "title": "2025 CSP初赛模拟 S 组（带答案）",
+   "file": "source/_posts/CSP 初赛模拟卷/2025 CSP初赛模拟 S 组（带答案）.md",
+   "permalink": "lesson/csp-preliminary-mock/g10/",
+   "cover": "/images/covers/lesson-csp-preliminary-mock-g10.jpg",
+   "cats": [
+    "CSP 初赛模拟卷"
+   ],
+   "date": "2026-06-14 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g01",
+   "title": "GESP 认证大纲",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/GESP 认证大纲.md",
+   "permalink": "lesson/gesp-objective/g01/",
+   "cover": "/images/covers/lesson-gesp-objective-g01.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳"
+   ],
+   "date": "2026-08-17 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g02",
+   "title": "【GESP】C++一级考试大纲知识点梳理计算机基础和操作系统",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++一级考试大纲知识点梳理计算机基础和操作系统.md",
+   "permalink": "lesson/gesp-objective/g02/",
+   "cover": "/images/covers/lesson-gesp-objective-g02.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "一级"
+   ],
+   "date": "2026-08-16 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g03",
+   "title": "【GESP】C++七级考试大纲知识点梳理（1）数学库常用函数",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++七级考试大纲知识点梳理（1）数学库常用函数.md",
+   "permalink": "lesson/gesp-objective/g03/",
+   "cover": "/images/covers/lesson-gesp-objective-g03.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "七级"
+   ],
+   "date": "2026-08-15 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g04",
+   "title": "【GESP】C++七级考试大纲知识点梳理（2）复杂动态规划",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++七级考试大纲知识点梳理（2）复杂动态规划.md",
+   "permalink": "lesson/gesp-objective/g04/",
+   "cover": "/images/covers/lesson-gesp-objective-g04.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "七级"
+   ],
+   "date": "2026-08-14 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g05",
+   "title": "【GESP】C++七级考试大纲知识点梳理（3）图论基础与遍历算法",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++七级考试大纲知识点梳理（3）图论基础与遍历算法.md",
+   "permalink": "lesson/gesp-objective/g05/",
+   "cover": "/images/covers/lesson-gesp-objective-g05.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "七级"
+   ],
+   "date": "2026-08-13 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g06",
+   "title": "【GESP】C++七级考试大纲知识点梳理（4）哈希表：概念、实现与应用",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++七级考试大纲知识点梳理（4）哈希表：概念、实现与应用.md",
+   "permalink": "lesson/gesp-objective/g06/",
+   "cover": "/images/covers/lesson-gesp-objective-g06.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "七级"
+   ],
+   "date": "2026-08-12 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g07",
+   "title": "【GESP】C++三级考试大纲知识点梳理 (7) (8) 枚举算法、模拟算法",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++三级考试大纲知识点梳理 (7) (8) 枚举算法、模拟算法.md",
+   "permalink": "lesson/gesp-objective/g07/",
+   "cover": "/images/covers/lesson-gesp-objective-g07.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "三级"
+   ],
+   "date": "2026-08-11 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g08",
+   "title": "【GESP】C++三级考试大纲知识点梳理（1）二进制数据编码",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++三级考试大纲知识点梳理（1）二进制数据编码.md",
+   "permalink": "lesson/gesp-objective/g08/",
+   "cover": "/images/covers/lesson-gesp-objective-g08.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "三级"
+   ],
+   "date": "2026-08-10 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g09",
+   "title": "【GESP】C++三级考试大纲知识点梳理（2）数据的进制转换",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++三级考试大纲知识点梳理（2）数据的进制转换.md",
+   "permalink": "lesson/gesp-objective/g09/",
+   "cover": "/images/covers/lesson-gesp-objective-g09.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "三级"
+   ],
+   "date": "2026-08-09 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g10",
+   "title": "【GESP】C++三级考试大纲知识点梳理（3）位运算",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++三级考试大纲知识点梳理（3）位运算.md",
+   "permalink": "lesson/gesp-objective/g10/",
+   "cover": "/images/covers/lesson-gesp-objective-g10.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "三级"
+   ],
+   "date": "2026-08-08 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g11",
+   "title": "【GESP】C++三级考试大纲知识点梳理（4）算法",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++三级考试大纲知识点梳理（4）算法.md",
+   "permalink": "lesson/gesp-objective/g11/",
+   "cover": "/images/covers/lesson-gesp-objective-g11.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "三级"
+   ],
+   "date": "2026-08-07 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g12",
+   "title": "【GESP】C++三级考试大纲知识点梳理（5）一维数组",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++三级考试大纲知识点梳理（5）一维数组.md",
+   "permalink": "lesson/gesp-objective/g12/",
+   "cover": "/images/covers/lesson-gesp-objective-g12.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "三级"
+   ],
+   "date": "2026-08-06 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g13",
+   "title": "【GESP】C++三级考试大纲知识点梳理（6）字符串",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++三级考试大纲知识点梳理（6）字符串.md",
+   "permalink": "lesson/gesp-objective/g13/",
+   "cover": "/images/covers/lesson-gesp-objective-g13.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "三级"
+   ],
+   "date": "2026-08-05 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g14",
+   "title": "【GESP】C++二级考试大纲知识点梳理（1）计算机存储的基本概念及分类",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++二级考试大纲知识点梳理（1）计算机存储的基本概念及分类.md",
+   "permalink": "lesson/gesp-objective/g14/",
+   "cover": "/images/covers/lesson-gesp-objective-g14.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "二级"
+   ],
+   "date": "2026-08-04 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g15",
+   "title": "【GESP】C++二级考试大纲知识点梳理（2）计算机网络的基本概念及分类",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++二级考试大纲知识点梳理（2）计算机网络的基本概念及分类.md",
+   "permalink": "lesson/gesp-objective/g15/",
+   "cover": "/images/covers/lesson-gesp-objective-g15.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "二级"
+   ],
+   "date": "2026-08-03 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g16",
+   "title": "【GESP】C++二级考试大纲知识点梳理（3）计算机程序设计语言相关知识",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++二级考试大纲知识点梳理（3）计算机程序设计语言相关知识.md",
+   "permalink": "lesson/gesp-objective/g16/",
+   "cover": "/images/covers/lesson-gesp-objective-g16.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "二级"
+   ],
+   "date": "2026-08-02 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g17",
+   "title": "【GESP】C++二级考试大纲知识点梳理（4）流程图",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++二级考试大纲知识点梳理（4）流程图.md",
+   "permalink": "lesson/gesp-objective/g17/",
+   "cover": "/images/covers/lesson-gesp-objective-g17.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "二级"
+   ],
+   "date": "2026-08-01 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g18",
+   "title": "【GESP】C++五级考试大纲知识点梳理（1）初等数论",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++五级考试大纲知识点梳理（1）初等数论.md",
+   "permalink": "lesson/gesp-objective/g18/",
+   "cover": "/images/covers/lesson-gesp-objective-g18.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "五级"
+   ],
+   "date": "2026-07-31 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g19",
+   "title": "【GESP】C++五级考试大纲知识点梳理（2）模拟高精度计算",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++五级考试大纲知识点梳理（2）模拟高精度计算.md",
+   "permalink": "lesson/gesp-objective/g19/",
+   "cover": "/images/covers/lesson-gesp-objective-g19.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "五级"
+   ],
+   "date": "2026-07-30 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g20",
+   "title": "【GESP】C++五级考试大纲知识点梳理（3-1）链表-单链表",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++五级考试大纲知识点梳理（3-1）链表-单链表.md",
+   "permalink": "lesson/gesp-objective/g20/",
+   "cover": "/images/covers/lesson-gesp-objective-g20.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "五级"
+   ],
+   "date": "2026-07-29 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g21",
+   "title": "【GESP】C++五级考试大纲知识点梳理（3-2）链表-双向链表",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++五级考试大纲知识点梳理（3-2）链表-双向链表.md",
+   "permalink": "lesson/gesp-objective/g21/",
+   "cover": "/images/covers/lesson-gesp-objective-g21.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "五级"
+   ],
+   "date": "2026-07-28 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g22",
+   "title": "【GESP】C++五级考试大纲知识点梳理（3-3）链表-单向循环链表",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++五级考试大纲知识点梳理（3-3）链表-单向循环链表.md",
+   "permalink": "lesson/gesp-objective/g22/",
+   "cover": "/images/covers/lesson-gesp-objective-g22.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "五级"
+   ],
+   "date": "2026-07-27 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g23",
+   "title": "【GESP】C++五级考试大纲知识点梳理（3-4）链表-双向循环链表",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++五级考试大纲知识点梳理（3-4）链表-双向循环链表.md",
+   "permalink": "lesson/gesp-objective/g23/",
+   "cover": "/images/covers/lesson-gesp-objective-g23.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "五级"
+   ],
+   "date": "2026-07-26 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g24",
+   "title": "【GESP】C++五级考试大纲知识点梳理（4）辗转相除法、素数表和唯一分解定理",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++五级考试大纲知识点梳理（4）辗转相除法、素数表和唯一分解定理.md",
+   "permalink": "lesson/gesp-objective/g24/",
+   "cover": "/images/covers/lesson-gesp-objective-g24.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "五级"
+   ],
+   "date": "2026-07-25 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g25",
+   "title": "【GESP】C++五级考试大纲知识点梳理（5）算法复杂度估算（多项式、对数）",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++五级考试大纲知识点梳理（5）算法复杂度估算（多项式、对数）.md",
+   "permalink": "lesson/gesp-objective/g25/",
+   "cover": "/images/covers/lesson-gesp-objective-g25.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "五级"
+   ],
+   "date": "2026-07-24 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g26",
+   "title": "【GESP】C++五级考试大纲知识点梳理（6）二分查找和二分答案",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++五级考试大纲知识点梳理（6）二分查找和二分答案.md",
+   "permalink": "lesson/gesp-objective/g26/",
+   "cover": "/images/covers/lesson-gesp-objective-g26.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "五级"
+   ],
+   "date": "2026-07-23 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g27",
+   "title": "【GESP】C++八级考试大纲知识点梳理（1）计数原理：加法与乘法",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++八级考试大纲知识点梳理（1）计数原理：加法与乘法.md",
+   "permalink": "lesson/gesp-objective/g27/",
+   "cover": "/images/covers/lesson-gesp-objective-g27.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "八级"
+   ],
+   "date": "2026-07-22 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g28",
+   "title": "【GESP】C++八级考试大纲知识点梳理（2）排列与组合",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++八级考试大纲知识点梳理（2）排列与组合.md",
+   "permalink": "lesson/gesp-objective/g28/",
+   "cover": "/images/covers/lesson-gesp-objective-g28.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "八级"
+   ],
+   "date": "2026-07-21 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g29",
+   "title": "【GESP】C++八级考试大纲知识点梳理（3）杨辉三角与组合数",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++八级考试大纲知识点梳理（3）杨辉三角与组合数.md",
+   "permalink": "lesson/gesp-objective/g29/",
+   "cover": "/images/covers/lesson-gesp-objective-g29.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "八级"
+   ],
+   "date": "2026-07-20 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g30",
+   "title": "【GESP】C++八级考试大纲知识点梳理（4）倍增法",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++八级考试大纲知识点梳理（4）倍增法.md",
+   "permalink": "lesson/gesp-objective/g30/",
+   "cover": "/images/covers/lesson-gesp-objective-g30.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "八级"
+   ],
+   "date": "2026-07-19 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g31",
+   "title": "【GESP】C++八级考试大纲知识点梳理（5）代数与平面几何",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++八级考试大纲知识点梳理（5）代数与平面几何.md",
+   "permalink": "lesson/gesp-objective/g31/",
+   "cover": "/images/covers/lesson-gesp-objective-g31.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "八级"
+   ],
+   "date": "2026-07-18 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g32",
+   "title": "【GESP】C++八级考试大纲知识点梳理（6）图论算法：最小生成树与最短路",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++八级考试大纲知识点梳理（6）图论算法：最小生成树与最短路.md",
+   "permalink": "lesson/gesp-objective/g32/",
+   "cover": "/images/covers/lesson-gesp-objective-g32.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "八级"
+   ],
+   "date": "2026-07-17 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g33",
+   "title": "【GESP】C++八级考试大纲知识点梳理（7）算法的时间和空间效率分析",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++八级考试大纲知识点梳理（7）算法的时间和空间效率分析.md",
+   "permalink": "lesson/gesp-objective/g33/",
+   "cover": "/images/covers/lesson-gesp-objective-g33.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "八级"
+   ],
+   "date": "2026-07-16 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g34",
+   "title": "【GESP】C++八级考试大纲知识点梳理（8）算法优化技巧",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++八级考试大纲知识点梳理（8）算法优化技巧.md",
+   "permalink": "lesson/gesp-objective/g34/",
+   "cover": "/images/covers/lesson-gesp-objective-g34.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "八级"
+   ],
+   "date": "2026-07-15 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g35",
+   "title": "【GESP】C++六级考试大纲知识点梳理（1）树的概念与遍历",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++六级考试大纲知识点梳理（1）树的概念与遍历.md",
+   "permalink": "lesson/gesp-objective/g35/",
+   "cover": "/images/covers/lesson-gesp-objective-g35.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "六级"
+   ],
+   "date": "2026-07-14 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g36",
+   "title": "【GESP】C++六级考试大纲知识点梳理（2）哈夫曼树、完全二叉树与二叉排序树",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++六级考试大纲知识点梳理（2）哈夫曼树、完全二叉树与二叉排序树.md",
+   "permalink": "lesson/gesp-objective/g36/",
+   "cover": "/images/covers/lesson-gesp-objective-g36.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "六级"
+   ],
+   "date": "2026-07-13 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g37",
+   "title": "【GESP】C++六级考试大纲知识点梳理（3）哈夫曼编码与格雷码",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++六级考试大纲知识点梳理（3）哈夫曼编码与格雷码.md",
+   "permalink": "lesson/gesp-objective/g37/",
+   "cover": "/images/covers/lesson-gesp-objective-g37.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "六级"
+   ],
+   "date": "2026-07-12 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g38",
+   "title": "【GESP】C++六级考试大纲知识点梳理（4）搜索算法",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++六级考试大纲知识点梳理（4）搜索算法.md",
+   "permalink": "lesson/gesp-objective/g38/",
+   "cover": "/images/covers/lesson-gesp-objective-g38.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "六级"
+   ],
+   "date": "2026-07-11 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g39",
+   "title": "【GESP】C++六级考试大纲知识点梳理（5）动态规划与背包问题",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++六级考试大纲知识点梳理（5）动态规划与背包问题.md",
+   "permalink": "lesson/gesp-objective/g39/",
+   "cover": "/images/covers/lesson-gesp-objective-g39.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "六级"
+   ],
+   "date": "2026-07-10 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g40",
+   "title": "【GESP】C++六级考试大纲知识点梳理（6）面向对象编程(OOP)基础",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++六级考试大纲知识点梳理（6）面向对象编程(OOP)基础.md",
+   "permalink": "lesson/gesp-objective/g40/",
+   "cover": "/images/covers/lesson-gesp-objective-g40.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "六级"
+   ],
+   "date": "2026-07-09 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g41",
+   "title": "【GESP】C++六级考试大纲知识点梳理（7）栈与队列",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++六级考试大纲知识点梳理（7）栈与队列.md",
+   "permalink": "lesson/gesp-objective/g41/",
+   "cover": "/images/covers/lesson-gesp-objective-g41.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "六级"
+   ],
+   "date": "2026-07-08 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g42",
+   "title": "【GESP】C++四级考试大纲知识点梳理（10）文件读写和重定向",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++四级考试大纲知识点梳理（10）文件读写和重定向.md",
+   "permalink": "lesson/gesp-objective/g42/",
+   "cover": "/images/covers/lesson-gesp-objective-g42.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "四级"
+   ],
+   "date": "2026-07-07 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g43",
+   "title": "【GESP】C++四级考试大纲知识点梳理（11）异常处理机制",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++四级考试大纲知识点梳理（11）异常处理机制.md",
+   "permalink": "lesson/gesp-objective/g43/",
+   "cover": "/images/covers/lesson-gesp-objective-g43.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "四级"
+   ],
+   "date": "2026-07-06 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g44",
+   "title": "【GESP】C++四级考试大纲知识点梳理（1）指针",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++四级考试大纲知识点梳理（1）指针.md",
+   "permalink": "lesson/gesp-objective/g44/",
+   "cover": "/images/covers/lesson-gesp-objective-g44.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "四级"
+   ],
+   "date": "2026-07-05 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g45",
+   "title": "【GESP】C++四级考试大纲知识点梳理（2）结构体和二维数组",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++四级考试大纲知识点梳理（2）结构体和二维数组.md",
+   "permalink": "lesson/gesp-objective/g45/",
+   "cover": "/images/covers/lesson-gesp-objective-g45.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "四级"
+   ],
+   "date": "2026-07-04 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g46",
+   "title": "【GESP】C++四级考试大纲知识点梳理（3）模块化和函数",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++四级考试大纲知识点梳理（3）模块化和函数.md",
+   "permalink": "lesson/gesp-objective/g46/",
+   "cover": "/images/covers/lesson-gesp-objective-g46.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "四级"
+   ],
+   "date": "2026-07-03 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g47",
+   "title": "【GESP】C++四级考试大纲知识点梳理（4）变量和作用域",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++四级考试大纲知识点梳理（4）变量和作用域.md",
+   "permalink": "lesson/gesp-objective/g47/",
+   "cover": "/images/covers/lesson-gesp-objective-g47.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "四级"
+   ],
+   "date": "2026-07-02 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g48",
+   "title": "【GESP】C++四级考试大纲知识点梳理（5）值传递",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++四级考试大纲知识点梳理（5）值传递.md",
+   "permalink": "lesson/gesp-objective/g48/",
+   "cover": "/images/covers/lesson-gesp-objective-g48.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "四级"
+   ],
+   "date": "2026-07-01 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g49",
+   "title": "【GESP】C++四级考试大纲知识点梳理（6）递推算法",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++四级考试大纲知识点梳理（6）递推算法.md",
+   "permalink": "lesson/gesp-objective/g49/",
+   "cover": "/images/covers/lesson-gesp-objective-g49.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "四级"
+   ],
+   "date": "2026-06-30 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g50",
+   "title": "【GESP】C++四级考试大纲知识点梳理（7）排序算法基本概念",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++四级考试大纲知识点梳理（7）排序算法基本概念.md",
+   "permalink": "lesson/gesp-objective/g50/",
+   "cover": "/images/covers/lesson-gesp-objective-g50.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "四级"
+   ],
+   "date": "2026-06-29 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g51",
+   "title": "【GESP】C++四级考试大纲知识点梳理（8）冒泡、插入、选择排序",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++四级考试大纲知识点梳理（8）冒泡、插入、选择排序.md",
+   "permalink": "lesson/gesp-objective/g51/",
+   "cover": "/images/covers/lesson-gesp-objective-g51.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "四级"
+   ],
+   "date": "2026-06-28 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8级客观题知识点归纳",
+   "slug": "gesp-objective",
+   "seq": 0,
+   "nn": "g52",
+   "title": "【GESP】C++四级考试大纲知识点梳理（9）简单算法复杂度的估算",
+   "file": "source/_posts/GESP 1~8级客观题知识点归纳/【GESP】C++四级考试大纲知识点梳理（9）简单算法复杂度的估算.md",
+   "permalink": "lesson/gesp-objective/g52/",
+   "cover": "/images/covers/lesson-gesp-objective-g52.jpg",
+   "cats": [
+    "GESP 1~8级客观题知识点归纳",
+    "四级"
+   ],
+   "date": "2026-06-27 10:00:00"
+  },
+  {
+   "folder": "计算机基础知识",
+   "slug": "computer-basics",
+   "seq": 1,
+   "nn": "01",
+   "title": "计算机发展史",
+   "file": "source/_posts/计算机基础知识/1. 计算机发展史.md",
+   "permalink": "lesson/computer-basics/01/",
+   "cover": "/images/covers/lesson-computer-basics-01.jpg",
+   "cats": [
+    "计算机基础知识"
+   ],
+   "date": "2026-06-10 10:00:00"
+  },
+  {
+   "folder": "计算机基础知识",
+   "slug": "computer-basics",
+   "seq": 2,
+   "nn": "02",
+   "title": "计算机硬件（电脑的身体）",
+   "file": "source/_posts/计算机基础知识/2. 计算机硬件（电脑的身体）.md",
+   "permalink": "lesson/computer-basics/02/",
+   "cover": "/images/covers/lesson-computer-basics-02.jpg",
+   "cats": [
+    "计算机基础知识"
+   ],
+   "date": "2026-06-09 10:00:00"
+  },
+  {
+   "folder": "计算机基础知识",
+   "slug": "computer-basics",
+   "seq": 3,
+   "nn": "03",
+   "title": "计算机软件（电脑的灵魂）",
+   "file": "source/_posts/计算机基础知识/3. 计算机软件（电脑的灵魂）.md",
+   "permalink": "lesson/computer-basics/03/",
+   "cover": "/images/covers/lesson-computer-basics-03.jpg",
+   "cats": [
+    "计算机基础知识"
+   ],
+   "date": "2026-06-08 10:00:00"
+  },
+  {
+   "folder": "计算机基础知识",
+   "slug": "computer-basics",
+   "seq": 4,
+   "nn": "04",
+   "title": "存储单位（电脑记忆）",
+   "file": "source/_posts/计算机基础知识/4. 存储单位（电脑记忆）.md",
+   "permalink": "lesson/computer-basics/04/",
+   "cover": "/images/covers/lesson-computer-basics-04.jpg",
+   "cats": [
+    "计算机基础知识"
+   ],
+   "date": "2026-06-07 10:00:00"
+  },
+  {
+   "folder": "计算机基础知识",
+   "slug": "computer-basics",
+   "seq": 5,
+   "nn": "05",
+   "title": "文件管理",
+   "file": "source/_posts/计算机基础知识/5. 文件管理.md",
+   "permalink": "lesson/computer-basics/05/",
+   "cover": "/images/covers/lesson-computer-basics-05.jpg",
+   "cats": [
+    "计算机基础知识"
+   ],
+   "date": "2026-06-06 10:00:00"
+  },
+  {
+   "folder": "计算机基础知识",
+   "slug": "computer-basics",
+   "seq": 6,
+   "nn": "06",
+   "title": "进制与转换（数字的不同表示法）",
+   "file": "source/_posts/计算机基础知识/6. 进制与转换（数字的不同表示法）.md",
+   "permalink": "lesson/computer-basics/06/",
+   "cover": "/images/covers/lesson-computer-basics-06.jpg",
+   "cats": [
+    "计算机基础知识"
+   ],
+   "date": "2026-06-05 10:00:00"
+  },
+  {
+   "folder": "计算机基础知识",
+   "slug": "computer-basics",
+   "seq": 7,
+   "nn": "07",
+   "title": "信息编码（让电脑认识字）",
+   "file": "source/_posts/计算机基础知识/7. 信息编码（让电脑认识字）.md",
+   "permalink": "lesson/computer-basics/07/",
+   "cover": "/images/covers/lesson-computer-basics-07.jpg",
+   "cats": [
+    "计算机基础知识"
+   ],
+   "date": "2026-06-04 10:00:00"
+  },
+  {
+   "folder": "计算机基础知识",
+   "slug": "computer-basics",
+   "seq": 8,
+   "nn": "08",
+   "title": "计算机网络",
+   "file": "source/_posts/计算机基础知识/8. 计算机网络.md",
+   "permalink": "lesson/computer-basics/08/",
+   "cover": "/images/covers/lesson-computer-basics-08.jpg",
+   "cats": [
+    "计算机基础知识"
+   ],
+   "date": "2026-06-03 10:00:00"
+  },
+  {
+   "folder": "计算机基础知识",
+   "slug": "computer-basics",
+   "seq": 9,
+   "nn": "09",
+   "title": "信息安全",
+   "file": "source/_posts/计算机基础知识/9. 信息安全.md",
+   "permalink": "lesson/computer-basics/09/",
+   "cover": "/images/covers/lesson-computer-basics-09.jpg",
+   "cats": [
+    "计算机基础知识"
+   ],
+   "date": "2026-06-02 10:00:00"
+  },
+  {
+   "folder": "计算机基础知识",
+   "slug": "computer-basics",
+   "seq": 10,
+   "nn": "10",
+   "title": "题目参考答案与简析",
+   "file": "source/_posts/计算机基础知识/10. 题目参考答案与简析.md",
+   "permalink": "lesson/computer-basics/10/",
+   "cover": "/images/covers/lesson-computer-basics-10.jpg",
+   "cats": [
+    "计算机基础知识"
+   ],
+   "date": "2026-06-01 10:00:00"
+  },
+  {
+   "folder": "C++ 招生标准化流程步骤",
+   "slug": "enrollment-workflow",
+   "seq": 1,
+   "nn": "01",
+   "title": "C++零基础体验课",
+   "file": "source/_posts/C++ 招生标准化流程步骤/1. C++零基础体验课.md",
+   "permalink": "lesson/enrollment-workflow/01/",
+   "cover": "/images/covers/lesson-enrollment-workflow-01.jpg",
+   "cats": [
+    "C++ 招生标准化流程步骤"
+   ],
+   "date": "2026-10-22 10:00:00"
+  },
+  {
+   "folder": "C++ 招生标准化流程步骤",
+   "slug": "enrollment-workflow",
+   "seq": 2,
+   "nn": "02",
+   "title": "GESP、CSP带训体验课",
+   "file": "source/_posts/C++ 招生标准化流程步骤/2. GESP、CSP带训体验课.md",
+   "permalink": "lesson/enrollment-workflow/02/",
+   "cover": "/images/covers/lesson-enrollment-workflow-02.jpg",
+   "cats": [
+    "C++ 招生标准化流程步骤"
+   ],
+   "date": "2026-10-21 10:00:00"
+  },
+  {
+   "folder": "C++ 招生标准化流程步骤",
+   "slug": "enrollment-workflow",
+   "seq": 3,
+   "nn": "03",
+   "title": "C++ 学习规划模板（一年期）",
+   "file": "source/_posts/C++ 招生标准化流程步骤/3. C++ 学习规划模板（一年期）.md",
+   "permalink": "lesson/enrollment-workflow/03/",
+   "cover": "/images/covers/lesson-enrollment-workflow-03.jpg",
+   "cats": [
+    "C++ 招生标准化流程步骤"
+   ],
+   "date": "2026-10-20 10:00:00"
+  },
+  {
+   "folder": "C++ 招生标准化流程步骤",
+   "slug": "enrollment-workflow",
+   "seq": 4,
+   "nn": "04",
+   "title": "软编课后反馈及作业管理标准化方案",
+   "file": "source/_posts/C++ 招生标准化流程步骤/4. 软编课后反馈及作业管理标准化方案.md",
+   "permalink": "lesson/enrollment-workflow/04/",
+   "cover": "/images/covers/lesson-enrollment-workflow-04.jpg",
+   "cats": [
+    "C++ 招生标准化流程步骤"
+   ],
+   "date": "2026-10-19 10:00:00"
+  },
+  {
+   "folder": "C++ 招生标准化流程步骤",
+   "slug": "enrollment-workflow",
+   "seq": 5,
+   "nn": "05",
+   "title": "编程组课后讲义（语雀）制作标准化手册",
+   "file": "source/_posts/C++ 招生标准化流程步骤/5. 编程组课后讲义（语雀）制作标准化手册.md",
+   "permalink": "lesson/enrollment-workflow/05/",
+   "cover": "/images/covers/lesson-enrollment-workflow-05.jpg",
+   "cats": [
+    "C++ 招生标准化流程步骤"
+   ],
+   "date": "2026-10-18 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p01",
+   "title": "【GESP一级】知识点大全",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP一级】知识点大全.md",
+   "permalink": "lesson/gesp-programming/p01/",
+   "cover": "/images/covers/lesson-gesp-programming-p01.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "一级"
+   ],
+   "level": "一级",
+   "date": "2026-09-24 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p02",
+   "title": "【GESP二级】二维字符画专题",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP二级】二维字符画专题.md",
+   "permalink": "lesson/gesp-programming/p02/",
+   "cover": "/images/covers/lesson-gesp-programming-p02.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "二级"
+   ],
+   "level": "二级",
+   "date": "2026-09-23 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p03",
+   "title": "【GESP二级】多层分支&循环结构",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP二级】多层分支&循环结构.md",
+   "permalink": "lesson/gesp-programming/p03/",
+   "cover": "/images/covers/lesson-gesp-programming-p03.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "二级"
+   ],
+   "level": "二级",
+   "date": "2026-09-22 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p04",
+   "title": "【GESP二级】常用数学函数",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP二级】常用数学函数.md",
+   "permalink": "lesson/gesp-programming/p04/",
+   "cover": "/images/covers/lesson-gesp-programming-p04.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "二级"
+   ],
+   "level": "二级",
+   "date": "2026-09-21 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p05",
+   "title": "【GESP二级】数据类型转换",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP二级】数据类型转换.md",
+   "permalink": "lesson/gesp-programming/p05/",
+   "cover": "/images/covers/lesson-gesp-programming-p05.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "二级"
+   ],
+   "level": "二级",
+   "date": "2026-09-20 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p06",
+   "title": "【GESP三级】一维数组应用",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP三级】一维数组应用.md",
+   "permalink": "lesson/gesp-programming/p06/",
+   "cover": "/images/covers/lesson-gesp-programming-p06.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "三级"
+   ],
+   "level": "三级",
+   "date": "2026-09-19 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p07",
+   "title": "【GESP三级】位运算",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP三级】位运算.md",
+   "permalink": "lesson/gesp-programming/p07/",
+   "cover": "/images/covers/lesson-gesp-programming-p07.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "三级"
+   ],
+   "level": "三级",
+   "date": "2026-09-18 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p08",
+   "title": "【GESP三级】原反补码",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP三级】原反补码.md",
+   "permalink": "lesson/gesp-programming/p08/",
+   "cover": "/images/covers/lesson-gesp-programming-p08.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "三级"
+   ],
+   "level": "三级",
+   "date": "2026-09-17 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p09",
+   "title": "【GESP三级】字符串基本操作",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP三级】字符串基本操作.md",
+   "permalink": "lesson/gesp-programming/p09/",
+   "cover": "/images/covers/lesson-gesp-programming-p09.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "三级"
+   ],
+   "level": "三级",
+   "date": "2026-09-16 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p10",
+   "title": "【GESP三级】枚举&模拟",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP三级】枚举&模拟.md",
+   "permalink": "lesson/gesp-programming/p10/",
+   "cover": "/images/covers/lesson-gesp-programming-p10.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "三级"
+   ],
+   "level": "三级",
+   "date": "2026-09-15 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p11",
+   "title": "【GESP三级】进制转换",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP三级】进制转换.md",
+   "permalink": "lesson/gesp-programming/p11/",
+   "cover": "/images/covers/lesson-gesp-programming-p11.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "三级"
+   ],
+   "level": "三级",
+   "date": "2026-09-14 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p12",
+   "title": "【GESP四级】STL库的简单应用",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP四级】STL库的简单应用.md",
+   "permalink": "lesson/gesp-programming/p12/",
+   "cover": "/images/covers/lesson-gesp-programming-p12.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "四级"
+   ],
+   "level": "四级",
+   "date": "2026-09-13 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p13",
+   "title": "【GESP四级】Sort 结构体自定义排序",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP四级】Sort 结构体自定义排序.md",
+   "permalink": "lesson/gesp-programming/p13/",
+   "cover": "/images/covers/lesson-gesp-programming-p13.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "四级"
+   ],
+   "level": "四级",
+   "date": "2026-09-12 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p14",
+   "title": "【GESP四级】二维数组与矩阵",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP四级】二维数组与矩阵.md",
+   "permalink": "lesson/gesp-programming/p14/",
+   "cover": "/images/covers/lesson-gesp-programming-p14.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "四级"
+   ],
+   "level": "四级",
+   "date": "2026-09-11 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p15",
+   "title": "【GESP四级】双指针算法",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP四级】双指针算法.md",
+   "permalink": "lesson/gesp-programming/p15/",
+   "cover": "/images/covers/lesson-gesp-programming-p15.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "四级"
+   ],
+   "level": "四级",
+   "date": "2026-09-10 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p16",
+   "title": "【GESP四级】文件读写和重定向 & 异常处理机制（try-catch）",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP四级】文件读写和重定向 & 异常处理机制（try-catch）.md",
+   "permalink": "lesson/gesp-programming/p16/",
+   "cover": "/images/covers/lesson-gesp-programming-p16.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "四级"
+   ],
+   "level": "四级",
+   "date": "2026-09-09 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p17",
+   "title": "【GESP四级】简单排序算法",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP四级】简单排序算法.md",
+   "permalink": "lesson/gesp-programming/p17/",
+   "cover": "/images/covers/lesson-gesp-programming-p17.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "四级"
+   ],
+   "level": "四级",
+   "date": "2026-09-08 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p18",
+   "title": "【GESP四级】编程题分类整理与题解",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP四级】编程题分类整理与题解.md",
+   "permalink": "lesson/gesp-programming/p18/",
+   "cover": "/images/covers/lesson-gesp-programming-p18.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "四级"
+   ],
+   "level": "四级",
+   "date": "2026-09-07 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p19",
+   "title": "【GESP四级】贪心算法",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP四级】贪心算法.md",
+   "permalink": "lesson/gesp-programming/p19/",
+   "cover": "/images/covers/lesson-gesp-programming-p19.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "四级"
+   ],
+   "level": "四级",
+   "date": "2026-09-06 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p20",
+   "title": "【GESP四级】递推算法",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP四级】递推算法.md",
+   "permalink": "lesson/gesp-programming/p20/",
+   "cover": "/images/covers/lesson-gesp-programming-p20.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "四级"
+   ],
+   "level": "四级",
+   "date": "2026-09-05 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p21",
+   "title": "【GESP五级】分治排序算法",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP五级】分治排序算法.md",
+   "permalink": "lesson/gesp-programming/p21/",
+   "cover": "/images/covers/lesson-gesp-programming-p21.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "五级"
+   ],
+   "level": "五级",
+   "date": "2026-09-04 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p22",
+   "title": "【GESP五级】整数&小数二分&二分答案",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP五级】整数&小数二分&二分答案.md",
+   "permalink": "lesson/gesp-programming/p22/",
+   "cover": "/images/covers/lesson-gesp-programming-p22.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "五级"
+   ],
+   "level": "五级",
+   "date": "2026-09-03 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p23",
+   "title": "【GESP五级】时间复杂度",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP五级】时间复杂度.md",
+   "permalink": "lesson/gesp-programming/p23/",
+   "cover": "/images/covers/lesson-gesp-programming-p23.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "五级"
+   ],
+   "level": "五级",
+   "date": "2026-09-02 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p24",
+   "title": "【GESP五级】约数",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP五级】约数.md",
+   "permalink": "lesson/gesp-programming/p24/",
+   "cover": "/images/covers/lesson-gesp-programming-p24.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "五级"
+   ],
+   "level": "五级",
+   "date": "2026-09-01 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p25",
+   "title": "【GESP五级】质数",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP五级】质数.md",
+   "permalink": "lesson/gesp-programming/p25/",
+   "cover": "/images/covers/lesson-gesp-programming-p25.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "五级"
+   ],
+   "level": "五级",
+   "date": "2026-08-31 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p26",
+   "title": "【GESP五级】贪心",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP五级】贪心.md",
+   "permalink": "lesson/gesp-programming/p26/",
+   "cover": "/images/covers/lesson-gesp-programming-p26.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "五级"
+   ],
+   "level": "五级",
+   "date": "2026-08-30 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p27",
+   "title": "【GESP五级】递归",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP五级】递归.md",
+   "permalink": "lesson/gesp-programming/p27/",
+   "cover": "/images/covers/lesson-gesp-programming-p27.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "五级"
+   ],
+   "level": "五级",
+   "date": "2026-08-29 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p28",
+   "title": "【GESP五级】高精度",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP五级】高精度.md",
+   "permalink": "lesson/gesp-programming/p28/",
+   "cover": "/images/covers/lesson-gesp-programming-p28.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "五级"
+   ],
+   "level": "五级",
+   "date": "2026-08-28 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p29",
+   "title": "【GESP六级】BFS（广度优先算法）",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP六级】BFS（广度优先算法）.md",
+   "permalink": "lesson/gesp-programming/p29/",
+   "cover": "/images/covers/lesson-gesp-programming-p29.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "六级"
+   ],
+   "level": "六级",
+   "date": "2026-08-27 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p30",
+   "title": "【GESP六级】DFS（深度优先搜索）",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP六级】DFS（深度优先搜索）.md",
+   "permalink": "lesson/gesp-programming/p30/",
+   "cover": "/images/covers/lesson-gesp-programming-p30.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "六级"
+   ],
+   "level": "六级",
+   "date": "2026-08-26 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p31",
+   "title": "【GESP六级】动态规划（DP）",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP六级】动态规划（DP）.md",
+   "permalink": "lesson/gesp-programming/p31/",
+   "cover": "/images/covers/lesson-gesp-programming-p31.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "六级"
+   ],
+   "level": "六级",
+   "date": "2026-08-25 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p32",
+   "title": "【GESP六级】哈夫曼编码",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP六级】哈夫曼编码.md",
+   "permalink": "lesson/gesp-programming/p32/",
+   "cover": "/images/covers/lesson-gesp-programming-p32.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "六级"
+   ],
+   "level": "六级",
+   "date": "2026-08-24 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p33",
+   "title": "【GESP六级】栈、队列",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP六级】栈、队列.md",
+   "permalink": "lesson/gesp-programming/p33/",
+   "cover": "/images/covers/lesson-gesp-programming-p33.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "六级"
+   ],
+   "level": "六级",
+   "date": "2026-08-23 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p34",
+   "title": "【GESP六级】树的定义&存储和遍历",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP六级】树的定义&存储和遍历.md",
+   "permalink": "lesson/gesp-programming/p34/",
+   "cover": "/images/covers/lesson-gesp-programming-p34.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "六级"
+   ],
+   "level": "六级",
+   "date": "2026-08-22 10:00:00"
+  },
+  {
+   "folder": "GESP 1~8编程题知识点大全",
+   "slug": "gesp-programming",
+   "seq": 0,
+   "nn": "p35",
+   "title": "【GESP六级】编程题分类整理与题解",
+   "file": "source/_posts/GESP 1~8编程题知识点大全/【GESP六级】编程题分类整理与题解.md",
+   "permalink": "lesson/gesp-programming/p35/",
+   "cover": "/images/covers/lesson-gesp-programming-p35.jpg",
+   "cats": [
+    "GESP 1~8编程题知识点大全",
+    "六级"
+   ],
+   "level": "六级",
+   "date": "2026-08-21 10:00:00"
+  },
+  {
+   "folder": "C++ 竞赛算法/数据结构",
+   "slug": "data-structures",
+   "seq": 1,
+   "nn": "01",
+   "title": "栈 & 单调栈",
+   "file": "source/_posts/C++ 竞赛算法/数据结构/1. 栈 & 单调栈.md",
+   "permalink": "lesson/data-structures/01/",
+   "cover": "/images/covers/lesson-data-structures-01.jpg",
+   "cats": [
+    "C++ 竞赛算法",
+    "数据结构"
+   ],
+   "date": "2026-04-02 10:00:00"
+  },
+  {
+   "folder": "C++ 竞赛算法/数据结构",
+   "slug": "data-structures",
+   "seq": 2,
+   "nn": "02",
+   "title": "队列 & 单调队列",
+   "file": "source/_posts/C++ 竞赛算法/数据结构/队列 & 单调队列.md",
+   "permalink": "lesson/data-structures/02/",
+   "cover": "/images/covers/lesson-data-structures-02.jpg",
+   "cats": [
+    "C++ 竞赛算法",
+    "数据结构"
+   ],
+   "date": "2026-04-01 10:00:00"
+  },
+  {
+   "folder": "C++ 竞赛算法/数据结构",
+   "slug": "data-structures",
+   "seq": 3,
+   "nn": "03",
+   "title": "链表 & 树和图的存储",
+   "file": "source/_posts/C++ 竞赛算法/数据结构/链表 & 树和图的存储.md",
+   "permalink": "lesson/data-structures/03/",
+   "cover": "/images/covers/lesson-data-structures-03.jpg",
+   "cats": [
+    "C++ 竞赛算法",
+    "数据结构"
+   ],
+   "date": "2026-03-31 10:00:00"
+  },
+  {
+   "folder": "C++ 竞赛算法/数据结构",
+   "slug": "data-structures",
+   "seq": 4,
+   "nn": "04",
+   "title": "优先队列（堆）",
+   "file": "source/_posts/C++ 竞赛算法/数据结构/优先队列（堆）.md",
+   "permalink": "lesson/data-structures/04/",
+   "cover": "/images/covers/lesson-data-structures-04.jpg",
+   "cats": [
+    "C++ 竞赛算法",
+    "数据结构"
+   ],
+   "date": "2026-03-30 10:00:00"
+  },
+  {
+   "folder": "C++ 竞赛算法/数据结构",
+   "slug": "data-structures",
+   "seq": 5,
+   "nn": "05",
+   "title": "并查集",
+   "file": "source/_posts/C++ 竞赛算法/数据结构/并查集.md",
+   "permalink": "lesson/data-structures/05/",
+   "cover": "/images/covers/lesson-data-structures-05.jpg",
+   "cats": [
+    "C++ 竞赛算法",
+    "数据结构"
+   ],
+   "date": "2026-03-29 10:00:00"
+  },
+  {
+   "folder": "天梯赛国奖冲刺篇/1. 了解天梯赛的规则和赛制",
+   "slug": "tianti-guojiang",
+   "seq": 0,
+   "nn": "t01",
+   "title": "7周系统化赛训方案",
+   "file": "source/_posts/天梯赛国奖冲刺篇/1. 了解天梯赛的规则和赛制/1. 7周系统化赛训方案.md",
+   "permalink": "lesson/tianti-guojiang/t01/",
+   "cover": "/images/covers/lesson-tianti-guojiang-t01.jpg",
+   "cats": [
+    "天梯赛国奖冲刺篇",
+    "了解天梯赛的规则和赛制"
+   ],
+   "date": "2026-10-14 10:00:00"
+  },
+  {
+   "folder": "天梯赛国奖冲刺篇/1. 了解天梯赛的规则和赛制",
+   "slug": "tianti-guojiang",
+   "seq": 0,
+   "nn": "t02",
+   "title": "了解天梯赛的规则和赛制",
+   "file": "source/_posts/天梯赛国奖冲刺篇/1. 了解天梯赛的规则和赛制/2. 了解天梯赛的规则和赛制.md",
+   "permalink": "lesson/tianti-guojiang/t02/",
+   "cover": "/images/covers/lesson-tianti-guojiang-t02.jpg",
+   "cats": [
+    "天梯赛国奖冲刺篇",
+    "了解天梯赛的规则和赛制"
+   ],
+   "date": "2026-10-13 10:00:00"
+  },
+  {
+   "folder": "天梯赛国奖冲刺篇/2. L1部分",
+   "slug": "tianti-guojiang",
+   "seq": 0,
+   "nn": "t03",
+   "title": "L1部分学习安排与计划",
+   "file": "source/_posts/天梯赛国奖冲刺篇/2. L1部分/1. L1部分学习安排与计划.md",
+   "permalink": "lesson/tianti-guojiang/t03/",
+   "cover": "/images/covers/lesson-tianti-guojiang-t03.jpg",
+   "cats": [
+    "天梯赛国奖冲刺篇",
+    "L1部分"
+   ],
+   "date": "2026-10-12 10:00:00"
+  },
+  {
+   "folder": "天梯赛国奖冲刺篇/2. L1部分",
+   "slug": "tianti-guojiang",
+   "seq": 0,
+   "nn": "t04",
+   "title": "L1部分（第一阶段）考点解析 + 知识点预习",
+   "file": "source/_posts/天梯赛国奖冲刺篇/2. L1部分/2. L1部分（第一阶段）考点解析 + 知识点预习.md",
+   "permalink": "lesson/tianti-guojiang/t04/",
+   "cover": "/images/covers/lesson-tianti-guojiang-t04.jpg",
+   "cats": [
+    "天梯赛国奖冲刺篇",
+    "L1部分"
+   ],
+   "date": "2026-10-11 10:00:00"
+  },
+  {
+   "folder": "天梯赛国奖冲刺篇/2. L1部分",
+   "slug": "tianti-guojiang",
+   "seq": 0,
+   "nn": "t05",
+   "title": "L1部分训练-第一阶段真题参考代码",
+   "file": "source/_posts/天梯赛国奖冲刺篇/2. L1部分/3. L1部分训练-第一阶段真题参考代码.md",
+   "permalink": "lesson/tianti-guojiang/t05/",
+   "cover": "/images/covers/lesson-tianti-guojiang-t05.jpg",
+   "cats": [
+    "天梯赛国奖冲刺篇",
+    "L1部分"
+   ],
+   "date": "2026-10-10 10:00:00"
+  },
+  {
+   "folder": "天梯赛国奖冲刺篇/2. L1部分",
+   "slug": "tianti-guojiang",
+   "seq": 0,
+   "nn": "t06",
+   "title": "L1部分（第二阶段）考点解析 + 知识点预习",
+   "file": "source/_posts/天梯赛国奖冲刺篇/2. L1部分/4. L1部分（第二阶段）考点解析 + 知识点预习.md",
+   "permalink": "lesson/tianti-guojiang/t06/",
+   "cover": "/images/covers/lesson-tianti-guojiang-t06.jpg",
+   "cats": [
+    "天梯赛国奖冲刺篇",
+    "L1部分"
+   ],
+   "date": "2026-10-09 10:00:00"
+  },
+  {
+   "folder": "天梯赛国奖冲刺篇/2. L1部分",
+   "slug": "tianti-guojiang",
+   "seq": 0,
+   "nn": "t07",
+   "title": "L1部分训练-第二阶段真题参考代码",
+   "file": "source/_posts/天梯赛国奖冲刺篇/2. L1部分/5. L1部分训练-第二阶段真题参考代码.md",
+   "permalink": "lesson/tianti-guojiang/t07/",
+   "cover": "/images/covers/lesson-tianti-guojiang-t07.jpg",
+   "cats": [
+    "天梯赛国奖冲刺篇",
+    "L1部分"
+   ],
+   "date": "2026-10-08 10:00:00"
+  },
+  {
+   "folder": "天梯赛国奖冲刺篇/3. L2部分",
+   "slug": "tianti-guojiang",
+   "seq": 0,
+   "nn": "t08",
+   "title": "L2部分学习安排与计划",
+   "file": "source/_posts/天梯赛国奖冲刺篇/3. L2部分/1. L2部分学习安排与计划.md",
+   "permalink": "lesson/tianti-guojiang/t08/",
+   "cover": "/images/covers/lesson-tianti-guojiang-t08.jpg",
+   "cats": [
+    "天梯赛国奖冲刺篇",
+    "L2部分"
+   ],
+   "date": "2026-10-07 10:00:00"
+  },
+  {
+   "folder": "天梯赛国奖冲刺篇/3. L2部分",
+   "slug": "tianti-guojiang",
+   "seq": 0,
+   "nn": "t09",
+   "title": "L2部分（第一阶段）考点解析 + 知识点预习",
+   "file": "source/_posts/天梯赛国奖冲刺篇/3. L2部分/2. L2部分（第一阶段）考点解析 + 知识点预习.md",
+   "permalink": "lesson/tianti-guojiang/t09/",
+   "cover": "/images/covers/lesson-tianti-guojiang-t09.jpg",
+   "cats": [
+    "天梯赛国奖冲刺篇",
+    "L2部分"
+   ],
+   "date": "2026-10-06 10:00:00"
+  },
+  {
+   "folder": "天梯赛国奖冲刺篇/3. L2部分",
+   "slug": "tianti-guojiang",
+   "seq": 0,
+   "nn": "t10",
+   "title": "L2部分训练-第一阶段真题参考代码",
+   "file": "source/_posts/天梯赛国奖冲刺篇/3. L2部分/3. L2部分训练-第一阶段真题参考代码.md",
+   "permalink": "lesson/tianti-guojiang/t10/",
+   "cover": "/images/covers/lesson-tianti-guojiang-t10.jpg",
+   "cats": [
+    "天梯赛国奖冲刺篇",
+    "L2部分"
+   ],
+   "date": "2026-10-05 10:00:00"
+  },
+  {
+   "folder": "天梯赛国奖冲刺篇/3. L2部分",
+   "slug": "tianti-guojiang",
+   "seq": 0,
+   "nn": "t11",
+   "title": "L2部分（第二阶段）考点解析 + 知识点预习",
+   "file": "source/_posts/天梯赛国奖冲刺篇/3. L2部分/4. L2部分（第二阶段）考点解析 + 知识点预习.md",
+   "permalink": "lesson/tianti-guojiang/t11/",
+   "cover": "/images/covers/lesson-tianti-guojiang-t11.jpg",
+   "cats": [
+    "天梯赛国奖冲刺篇",
+    "L2部分"
+   ],
+   "date": "2026-10-04 10:00:00"
+  },
+  {
+   "folder": "天梯赛国奖冲刺篇/3. L2部分",
+   "slug": "tianti-guojiang",
+   "seq": 0,
+   "nn": "t12",
+   "title": "L2部分训练-第二阶段真题参考代码",
+   "file": "source/_posts/天梯赛国奖冲刺篇/3. L2部分/5. L2部分训练-第二阶段真题参考代码.md",
+   "permalink": "lesson/tianti-guojiang/t12/",
+   "cover": "/images/covers/lesson-tianti-guojiang-t12.jpg",
+   "cats": [
+    "天梯赛国奖冲刺篇",
+    "L2部分"
+   ],
+   "date": "2026-10-03 10:00:00"
+  },
+  {
+   "folder": "天梯赛国奖冲刺篇/4. L2~L3部分",
+   "slug": "tianti-guojiang",
+   "seq": 0,
+   "nn": "t13",
+   "title": "L2~L3部分学习安排与计划",
+   "file": "source/_posts/天梯赛国奖冲刺篇/4. L2~L3部分/1. L2~L3部分学习安排与计划.md",
+   "permalink": "lesson/tianti-guojiang/t13/",
+   "cover": "/images/covers/lesson-tianti-guojiang-t13.jpg",
+   "cats": [
+    "天梯赛国奖冲刺篇",
+    "L2~L3部分"
+   ],
+   "date": "2026-10-02 10:00:00"
+  },
+  {
+   "folder": "天梯赛国奖冲刺篇/4. L2~L3部分",
+   "slug": "tianti-guojiang",
+   "seq": 0,
+   "nn": "t14",
+   "title": "L2~L3部分（第一阶段）考点解析 + 知识点预习",
+   "file": "source/_posts/天梯赛国奖冲刺篇/4. L2~L3部分/2. L2~L3部分（第一阶段）考点解析 + 知识点预习.md",
+   "permalink": "lesson/tianti-guojiang/t14/",
+   "cover": "/images/covers/lesson-tianti-guojiang-t14.jpg",
+   "cats": [
+    "天梯赛国奖冲刺篇",
+    "L2~L3部分"
+   ],
+   "date": "2026-10-01 10:00:00"
+  },
+  {
+   "folder": "天梯赛国奖冲刺篇/4. L2~L3部分",
+   "slug": "tianti-guojiang",
+   "seq": 0,
+   "nn": "t15",
+   "title": "L2~L3部分训练-第一阶段真题参考代码",
+   "file": "source/_posts/天梯赛国奖冲刺篇/4. L2~L3部分/3. L2~L3部分训练-第一阶段真题参考代码.md",
+   "permalink": "lesson/tianti-guojiang/t15/",
+   "cover": "/images/covers/lesson-tianti-guojiang-t15.jpg",
+   "cats": [
+    "天梯赛国奖冲刺篇",
+    "L2~L3部分"
+   ],
+   "date": "2026-09-30 10:00:00"
+  },
+  {
+   "folder": "天梯赛国奖冲刺篇/4. L2~L3部分",
+   "slug": "tianti-guojiang",
+   "seq": 0,
+   "nn": "t16",
+   "title": "L2~L3部分（第二阶段）骗分技巧",
+   "file": "source/_posts/天梯赛国奖冲刺篇/4. L2~L3部分/4. L2~L3部分（第二阶段）骗分技巧.md",
+   "permalink": "lesson/tianti-guojiang/t16/",
+   "cover": "/images/covers/lesson-tianti-guojiang-t16.jpg",
+   "cats": [
+    "天梯赛国奖冲刺篇",
+    "L2~L3部分"
+   ],
+   "date": "2026-09-29 10:00:00"
+  },
+  {
+   "folder": "天梯赛国奖冲刺篇/4. L2~L3部分",
+   "slug": "tianti-guojiang",
+   "seq": 0,
+   "nn": "t17",
+   "title": "L2~L3部分训练-第二阶段真题参考代码",
+   "file": "source/_posts/天梯赛国奖冲刺篇/4. L2~L3部分/5. L2~L3部分训练-第二阶段真题参考代码.md",
+   "permalink": "lesson/tianti-guojiang/t17/",
+   "cover": "/images/covers/lesson-tianti-guojiang-t17.jpg",
+   "cats": [
+    "天梯赛国奖冲刺篇",
+    "L2~L3部分"
+   ],
+   "date": "2026-09-28 10:00:00"
+  }
+ ]
+}

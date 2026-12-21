@@ -1,11 +1,13 @@
 ---
 title: 基于Pytorch框架的深度学习入门基础
 date: 2023/3/14 21:06:41
-description: 深度学习入门，让你的机器产生思维吧！
+description: "PyTorch 深度学习入门笔记：张量、自动求导与模型训练的基础流程。"
 
-categories: Deeplearn
+categories:
+  - "深度学习"
+  - "入门基础"
 tags: 深度学习
-cover: https://pic1.zhimg.com/v2-5ea151d43c0ebb13546985d225ac256a_1200x500.jpg
+cover: /img/posts/pytorch.jpg
 ---
 
 
@@ -14,9 +16,9 @@ cover: https://pic1.zhimg.com/v2-5ea151d43c0ebb13546985d225ac256a_1200x500.jpg
 
 ---
 
-* 1.脚本为本人总结，如有使用注明出处。
-* 2.模型基于Pytorch框架实现及训练。
-* 3.脚本内有注释。
+* 1、脚本为本人总结，如有使用注明出处。
+* 2、模型基于Pytorch框架实现及训练。
+* 3、脚本内有注释。
 
 ---
 

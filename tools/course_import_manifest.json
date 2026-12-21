@@ -1,0 +1,7189 @@
+{
+ "summary": [
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 1,
+   "rel": "源代码/C++基础语法汇总.md",
+   "title": "C++基础语法汇总",
+   "kind": "md",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/001/",
+   "size": 41197,
+   "cover": "/images/covers/cpp-basic-001.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 2,
+   "rel": "源代码/sort排序函数.md",
+   "title": "sort排序函数",
+   "kind": "md",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/002/",
+   "size": 4049,
+   "cover": "/images/covers/cpp-basic-002.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 3,
+   "rel": "源代码/STL库的使用.md",
+   "title": "STL库的使用",
+   "kind": "md",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/003/",
+   "size": 265,
+   "cover": "/images/covers/cpp-basic-003.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 4,
+   "rel": "源代码/第一讲：初识C++.md",
+   "title": "第一讲：初识C++",
+   "kind": "md",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/004/",
+   "size": 3590,
+   "cover": "/images/covers/cpp-basic-004.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 5,
+   "rel": "源代码/第七讲：结构体.md",
+   "title": "第七讲：结构体",
+   "kind": "md",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/005/",
+   "size": 6734,
+   "cover": "/images/covers/cpp-basic-005.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 6,
+   "rel": "源代码/第三讲：运算符.md",
+   "title": "第三讲：运算符",
+   "kind": "md",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/006/",
+   "size": 5001,
+   "cover": "/images/covers/cpp-basic-006.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 7,
+   "rel": "源代码/第二讲：数据类型.md",
+   "title": "第二讲：数据类型",
+   "kind": "md",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/007/",
+   "size": 6443,
+   "cover": "/images/covers/cpp-basic-007.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 8,
+   "rel": "源代码/第五讲：数组.md",
+   "title": "第五讲：数组",
+   "kind": "md",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/008/",
+   "size": 5811,
+   "cover": "/images/covers/cpp-basic-008.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 9,
+   "rel": "源代码/第六讲：函数.md",
+   "title": "第六讲：函数",
+   "kind": "md",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/009/",
+   "size": 3753,
+   "cover": "/images/covers/cpp-basic-009.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 10,
+   "rel": "源代码/第四讲：程序流程结构.md",
+   "title": "第四讲：程序流程结构",
+   "kind": "md",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/010/",
+   "size": 11662,
+   "cover": "/images/covers/cpp-basic-010.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 11,
+   "rel": "课件PDF/C++基础语法汇总.pdf",
+   "title": "C++基础语法汇总",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/011/",
+   "size": 40801,
+   "cover": "/images/covers/cpp-basic-011.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 12,
+   "rel": "课件PDF/sort排序函数.pdf",
+   "title": "sort排序函数",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/012/",
+   "size": 4209,
+   "cover": "/images/covers/cpp-basic-012.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 13,
+   "rel": "课件PDF/第一讲：初识C++.pdf",
+   "title": "第一讲：初识C++",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/013/",
+   "size": 3730,
+   "cover": "/images/covers/cpp-basic-013.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 14,
+   "rel": "课件PDF/第七讲：结构体.pdf",
+   "title": "第七讲：结构体",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/014/",
+   "size": 6924,
+   "cover": "/images/covers/cpp-basic-014.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 15,
+   "rel": "课件PDF/第三讲：运算符.pdf",
+   "title": "第三讲：运算符",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/015/",
+   "size": 4943,
+   "cover": "/images/covers/cpp-basic-015.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 16,
+   "rel": "课件PDF/第二讲：数据类型.pdf",
+   "title": "第二讲：数据类型",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/016/",
+   "size": 6760,
+   "cover": "/images/covers/cpp-basic-016.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 17,
+   "rel": "课件PDF/第五讲：数组.pdf",
+   "title": "第五讲：数组",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/017/",
+   "size": 5823,
+   "cover": "/images/covers/cpp-basic-017.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 18,
+   "rel": "课件PDF/第六讲：函数.pdf",
+   "title": "第六讲：函数",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/018/",
+   "size": 3873,
+   "cover": "/images/covers/cpp-basic-018.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 19,
+   "rel": "课件PDF/第四讲：程序流程结构.pdf",
+   "title": "第四讲：程序流程结构",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/019/",
+   "size": 11984,
+   "cover": "/images/covers/cpp-basic-019.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 20,
+   "rel": "（1）初识 C++ _ 变量 _ 四则运算.pdf",
+   "title": "（1）初识 C++ · 变量 · 四则运算",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/020/",
+   "size": 6036,
+   "cover": "/images/covers/cpp-basic-020.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 21,
+   "rel": "（2）格式化输入输出 _ 取余拆位.pdf",
+   "title": "（2）格式化输入输出 · 取余拆位",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/021/",
+   "size": 9292,
+   "cover": "/images/covers/cpp-basic-021.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 22,
+   "rel": "（3）条件分支语句.pdf",
+   "title": "（3）条件分支语句",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/022/",
+   "size": 5274,
+   "cover": "/images/covers/cpp-basic-022.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 23,
+   "rel": "（4）多分支、分支嵌套.pdf",
+   "title": "（4）多分支、分支嵌套",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/023/",
+   "size": 5658,
+   "cover": "/images/covers/cpp-basic-023.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 24,
+   "rel": "（5）循环结构基础.pdf",
+   "title": "（5）循环结构基础",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/024/",
+   "size": 6902,
+   "cover": "/images/covers/cpp-basic-024.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 25,
+   "rel": "（6）循环嵌套和实战.pdf",
+   "title": "（6）循环嵌套和实战",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/025/",
+   "size": 9188,
+   "cover": "/images/covers/cpp-basic-025.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 26,
+   "rel": "（7）数组的概念和应用.pdf",
+   "title": "（7）数组的概念和应用",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/026/",
+   "size": 11148,
+   "cover": "/images/covers/cpp-basic-026.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 27,
+   "rel": "（8）二维数组的概念与应用.pdf",
+   "title": "（8）二维数组的概念与应用",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/027/",
+   "size": 1209,
+   "cover": "/images/covers/cpp-basic-027.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 28,
+   "rel": "（9）字符 _ 字符数组 _ string.pdf",
+   "title": "（9）字符 · 字符数组 · string",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/028/",
+   "size": 13998,
+   "cover": "/images/covers/cpp-basic-028.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 29,
+   "rel": "（10）函数概念及其应用.pdf",
+   "title": "（10）函数概念及其应用",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/029/",
+   "size": 12353,
+   "cover": "/images/covers/cpp-basic-029.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 30,
+   "rel": "（11）结构体 _ sort 排序.pdf",
+   "title": "（11）结构体 · sort 排序",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/030/",
+   "size": 9590,
+   "cover": "/images/covers/cpp-basic-030.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 31,
+   "rel": "（12）指针的概念和应用.pdf",
+   "title": "（12）指针的概念和应用",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/031/",
+   "size": 9723,
+   "cover": "/images/covers/cpp-basic-031.jpg"
+  },
+  {
+   "top": "C++基础语法",
+   "slug": "cpp-basic",
+   "seq": 32,
+   "rel": "（13）简单枚举遍历 + 时空复杂度分析.pdf",
+   "title": "（13）简单枚举遍历 + 时空复杂度分析",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "C++ 基础语法"
+   ],
+   "permalink": "/course/cpp-basic/032/",
+   "size": 9118,
+   "cover": "/images/covers/cpp-basic-032.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 1,
+   "rel": "C++数学测评题目/C++编程升班数学能力测试.pdf",
+   "title": "C++编程升班数学能力测试",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/001/",
+   "size": 4023,
+   "cover": "/images/covers/cpp-math-001.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 2,
+   "rel": "C++数学测评题目/C++编程升班数学能力测试（参考答案）.pdf",
+   "title": "C++编程升班数学能力测试（参考答案）",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/002/",
+   "size": 2910,
+   "cover": "/images/covers/cpp-math-002.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 3,
+   "rel": "（0）CSP-J 数学知识点大纲.pdf",
+   "title": "（0）CSP-J 数学知识点大纲",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/003/",
+   "size": 5242,
+   "cover": "/images/covers/cpp-math-003.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 4,
+   "rel": "（1）算术运算基础/（1）整数四则运算.pdf",
+   "title": "（1）整数四则运算",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/004/",
+   "size": 8100,
+   "cover": "/images/covers/cpp-math-004.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 5,
+   "rel": "（1）算术运算基础/（2）负数运算.pdf",
+   "title": "（2）负数运算",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/005/",
+   "size": 8605,
+   "cover": "/images/covers/cpp-math-005.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 6,
+   "rel": "（1）算术运算基础/（3）小数与浮点数.pdf",
+   "title": "（3）小数与浮点数",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/006/",
+   "size": 11040,
+   "cover": "/images/covers/cpp-math-006.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 7,
+   "rel": "（1）算术运算基础/（4）混合运算与优先级.pdf",
+   "title": "（4）混合运算与优先级",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/007/",
+   "size": 9609,
+   "cover": "/images/covers/cpp-math-007.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 8,
+   "rel": "（1）算术运算基础/（5）幂与开方.pdf",
+   "title": "（5）幂与开方",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/008/",
+   "size": 8056,
+   "cover": "/images/covers/cpp-math-008.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 9,
+   "rel": "（1）算术运算基础/（6）科学计数法.pdf",
+   "title": "（6）科学计数法",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/009/",
+   "size": 7543,
+   "cover": "/images/covers/cpp-math-009.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 10,
+   "rel": "（2）代数方程/（1）变量与表达式.pdf",
+   "title": "（1）变量与表达式",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/010/",
+   "size": 6837,
+   "cover": "/images/covers/cpp-math-010.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 11,
+   "rel": "（2）代数方程/（2）一元一次方程.pdf",
+   "title": "（2）一元一次方程",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/011/",
+   "size": 6838,
+   "cover": "/images/covers/cpp-math-011.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 12,
+   "rel": "（2）代数方程/（3）二元一次方程组.pdf",
+   "title": "（3）二元一次方程组",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/012/",
+   "size": 5874,
+   "cover": "/images/covers/cpp-math-012.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 13,
+   "rel": "（2）代数方程/（4）一元二次方程.pdf",
+   "title": "（4）一元二次方程",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/013/",
+   "size": 6406,
+   "cover": "/images/covers/cpp-math-013.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 14,
+   "rel": "（2）代数方程/（5）比例与百分数.pdf",
+   "title": "（5）比例与百分数",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/014/",
+   "size": 6985,
+   "cover": "/images/covers/cpp-math-014.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 15,
+   "rel": "（2）代数方程/（6）函数概念.pdf",
+   "title": "（6）函数概念",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/015/",
+   "size": 7563,
+   "cover": "/images/covers/cpp-math-015.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 16,
+   "rel": "（3）几何图形/（1）坐标系.pdf",
+   "title": "（1）坐标系",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/016/",
+   "size": 7093,
+   "cover": "/images/covers/cpp-math-016.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 17,
+   "rel": "（3）几何图形/（2）点、线、角.pdf",
+   "title": "（2）点、线、角",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/017/",
+   "size": 6612,
+   "cover": "/images/covers/cpp-math-017.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 18,
+   "rel": "（3）几何图形/（3）三角形.pdf",
+   "title": "（3）三角形",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/018/",
+   "size": 7434,
+   "cover": "/images/covers/cpp-math-018.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 19,
+   "rel": "（3）几何图形/（4）四边形与多边形.pdf",
+   "title": "（4）四边形与多边形",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/019/",
+   "size": 6167,
+   "cover": "/images/covers/cpp-math-019.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 20,
+   "rel": "（3）几何图形/（5）圆.pdf",
+   "title": "（5）圆",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/020/",
+   "size": 6834,
+   "cover": "/images/covers/cpp-math-020.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 21,
+   "rel": "（3）几何图形/（6）勾股定理.pdf",
+   "title": "（6）勾股定理",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/021/",
+   "size": 7335,
+   "cover": "/images/covers/cpp-math-021.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 22,
+   "rel": "（3）几何图形/（7）对称与变换.pdf",
+   "title": "（7）对称与变换",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/022/",
+   "size": 8787,
+   "cover": "/images/covers/cpp-math-022.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 23,
+   "rel": "（4）数列与规律/（1）等差数列.pdf",
+   "title": "（1）等差数列",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/023/",
+   "size": 6350,
+   "cover": "/images/covers/cpp-math-023.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 24,
+   "rel": "（4）数列与规律/（2）等比数列.pdf",
+   "title": "（2）等比数列",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/024/",
+   "size": 7399,
+   "cover": "/images/covers/cpp-math-024.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 25,
+   "rel": "（4）数列与规律/（3）斐波那契数列.pdf",
+   "title": "（3）斐波那契数列",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/025/",
+   "size": 6753,
+   "cover": "/images/covers/cpp-math-025.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 26,
+   "rel": "（4）数列与规律/（4）周期数列.pdf",
+   "title": "（4）周期数列",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/026/",
+   "size": 6578,
+   "cover": "/images/covers/cpp-math-026.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 27,
+   "rel": "（5）数论基础/（1）质数与合数.pdf",
+   "title": "（1）质数与合数",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/027/",
+   "size": 7139,
+   "cover": "/images/covers/cpp-math-027.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 28,
+   "rel": "（5）数论基础/（2）最大公约数（GCD）.pdf",
+   "title": "（2）最大公约数（GCD）",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/028/",
+   "size": 6757,
+   "cover": "/images/covers/cpp-math-028.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 29,
+   "rel": "（5）数论基础/（3）最小公倍数（LCM）.pdf",
+   "title": "（3）最小公倍数（LCM）",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/029/",
+   "size": 5800,
+   "cover": "/images/covers/cpp-math-029.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 30,
+   "rel": "（5）数论基础/（4）整除性.pdf",
+   "title": "（4）整除性",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/030/",
+   "size": 6498,
+   "cover": "/images/covers/cpp-math-030.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 31,
+   "rel": "（5）数论基础/（5）同余与模运算.pdf",
+   "title": "（5）同余与模运算",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/031/",
+   "size": 6293,
+   "cover": "/images/covers/cpp-math-031.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 32,
+   "rel": "（5）数论基础/（6）进制转换.pdf",
+   "title": "（6）进制转换",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/032/",
+   "size": 7582,
+   "cover": "/images/covers/cpp-math-032.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 33,
+   "rel": "（5）数论基础/（7）位运算基础.pdf",
+   "title": "（7）位运算基础",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/033/",
+   "size": 8617,
+   "cover": "/images/covers/cpp-math-033.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 34,
+   "rel": "（6）逻辑与集合/（1）命题与条件.pdf",
+   "title": "（1）命题与条件",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/034/",
+   "size": 7253,
+   "cover": "/images/covers/cpp-math-034.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 35,
+   "rel": "（6）逻辑与集合/（2）集合基本概念.pdf",
+   "title": "（2）集合基本概念",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/035/",
+   "size": 8158,
+   "cover": "/images/covers/cpp-math-035.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 36,
+   "rel": "（6）逻辑与集合/（3）充分必要条件.pdf",
+   "title": "（3）充分必要条件",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/036/",
+   "size": 5632,
+   "cover": "/images/covers/cpp-math-036.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 37,
+   "rel": "（7）组合数学计数/（1）加法原理.pdf",
+   "title": "（1）加法原理",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/037/",
+   "size": 5476,
+   "cover": "/images/covers/cpp-math-037.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 38,
+   "rel": "（7）组合数学计数/（2）乘法原理.pdf",
+   "title": "（2）乘法原理",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/038/",
+   "size": 6214,
+   "cover": "/images/covers/cpp-math-038.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 39,
+   "rel": "（7）组合数学计数/（3）排列.pdf",
+   "title": "（3）排列",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/039/",
+   "size": 6034,
+   "cover": "/images/covers/cpp-math-039.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 40,
+   "rel": "（7）组合数学计数/（4）组合.pdf",
+   "title": "（4）组合",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/040/",
+   "size": 6051,
+   "cover": "/images/covers/cpp-math-040.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 41,
+   "rel": "（7）组合数学计数/（5）容斥原理.pdf",
+   "title": "（5）容斥原理",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/041/",
+   "size": 6942,
+   "cover": "/images/covers/cpp-math-041.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 42,
+   "rel": "（7）组合数学计数/（6）鸽巢原理（抽屉原理）.pdf",
+   "title": "（6）鸽巢原理（抽屉原理）",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/042/",
+   "size": 6561,
+   "cover": "/images/covers/cpp-math-042.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 43,
+   "rel": "（7）组合数学计数/（7）递推与递归.pdf",
+   "title": "（7）递推与递归",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/043/",
+   "size": 7874,
+   "cover": "/images/covers/cpp-math-043.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 44,
+   "rel": "（7）组合数学计数/（8）二项式系数.pdf",
+   "title": "（8）二项式系数",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/044/",
+   "size": 7109,
+   "cover": "/images/covers/cpp-math-044.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 45,
+   "rel": "（8）概率统计基础/（1）概率定义.pdf",
+   "title": "（1）概率定义",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/045/",
+   "size": 5987,
+   "cover": "/images/covers/cpp-math-045.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 46,
+   "rel": "（8）概率统计基础/（2）期望值.pdf",
+   "title": "（2）期望值",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/046/",
+   "size": 5894,
+   "cover": "/images/covers/cpp-math-046.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 47,
+   "rel": "（8）概率统计基础/（3）频率与概率.pdf",
+   "title": "（3）频率与概率",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/047/",
+   "size": 6153,
+   "cover": "/images/covers/cpp-math-047.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 48,
+   "rel": "（8）概率统计基础/（4）平均数、中位数、众数.pdf",
+   "title": "（4）平均数、中位数、众数",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/048/",
+   "size": 6752,
+   "cover": "/images/covers/cpp-math-048.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 49,
+   "rel": "（8）概率统计基础/（5）方差与标准差.pdf",
+   "title": "（5）方差与标准差",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/049/",
+   "size": 5831,
+   "cover": "/images/covers/cpp-math-049.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 50,
+   "rel": "（9）其他重要数学思想/（1）枚举法.pdf",
+   "title": "（1）枚举法",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/050/",
+   "size": 6352,
+   "cover": "/images/covers/cpp-math-050.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 51,
+   "rel": "（9）其他重要数学思想/（2）归纳法.pdf",
+   "title": "（2）归纳法",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/051/",
+   "size": 7940,
+   "cover": "/images/covers/cpp-math-051.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 52,
+   "rel": "（9）其他重要数学思想/（3）递推与递归.pdf",
+   "title": "（3）递推与递归",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/052/",
+   "size": 738,
+   "cover": "/images/covers/cpp-math-052.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 53,
+   "rel": "（9）其他重要数学思想/（4）贪心思想.pdf",
+   "title": "（4）贪心思想",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/053/",
+   "size": 7098,
+   "cover": "/images/covers/cpp-math-053.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 54,
+   "rel": "（9）其他重要数学思想/（5）分治思想.pdf",
+   "title": "（5）分治思想",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/054/",
+   "size": 7647,
+   "cover": "/images/covers/cpp-math-054.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 55,
+   "rel": "（9）其他重要数学思想/（6）构造法.pdf",
+   "title": "（6）构造法",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/055/",
+   "size": 6035,
+   "cover": "/images/covers/cpp-math-055.jpg"
+  },
+  {
+   "top": "C++数学知识点大全",
+   "slug": "cpp-math",
+   "seq": 56,
+   "rel": "（9）其他重要数学思想/（7）博弈论.pdf",
+   "title": "（7）博弈论",
+   "kind": "pdf",
+   "cats": [
+    "语法入门",
+    "数学基础"
+   ],
+   "permalink": "/course/cpp-math/056/",
+   "size": 8073,
+   "cover": "/images/covers/cpp-math-056.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 1,
+   "rel": "动态规划/源代码/区间dp.md",
+   "title": "区间dp",
+   "kind": "md-fix",
+   "cats": [
+    "算法与数据结构",
+    "动态规划"
+   ],
+   "permalink": "/course/cpp-outline/001/",
+   "size": 1288,
+   "cover": "/images/covers/cpp-outline-001.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 2,
+   "rel": "动态规划/源代码/数位dp.md",
+   "title": "数位dp",
+   "kind": "md-fix",
+   "cats": [
+    "算法与数据结构",
+    "动态规划"
+   ],
+   "permalink": "/course/cpp-outline/002/",
+   "size": 1423,
+   "cover": "/images/covers/cpp-outline-002.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 3,
+   "rel": "动态规划/源代码/树形dp.md",
+   "title": "树形dp",
+   "kind": "md-fix",
+   "cats": [
+    "算法与数据结构",
+    "动态规划"
+   ],
+   "permalink": "/course/cpp-outline/003/",
+   "size": 1176,
+   "cover": "/images/covers/cpp-outline-003.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 4,
+   "rel": "动态规划/源代码/状压dp.md",
+   "title": "状压dp",
+   "kind": "md-fix",
+   "cats": [
+    "算法与数据结构",
+    "动态规划"
+   ],
+   "permalink": "/course/cpp-outline/004/",
+   "size": 1179,
+   "cover": "/images/covers/cpp-outline-004.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 5,
+   "rel": "动态规划/源代码/线性dp.md",
+   "title": "线性dp",
+   "kind": "md",
+   "cats": [
+    "算法与数据结构",
+    "动态规划"
+   ],
+   "permalink": "/course/cpp-outline/005/",
+   "size": 7700,
+   "cover": "/images/covers/cpp-outline-005.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 6,
+   "rel": "动态规划/源代码/背包问题.md",
+   "title": "背包问题",
+   "kind": "md",
+   "cats": [
+    "算法与数据结构",
+    "动态规划"
+   ],
+   "permalink": "/course/cpp-outline/006/",
+   "size": 10539,
+   "cover": "/images/covers/cpp-outline-006.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 7,
+   "rel": "动态规划/源代码/记忆化搜索.md",
+   "title": "记忆化搜索",
+   "kind": "md-fix",
+   "cats": [
+    "算法与数据结构",
+    "动态规划"
+   ],
+   "permalink": "/course/cpp-outline/007/",
+   "size": 1081,
+   "cover": "/images/covers/cpp-outline-007.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 8,
+   "rel": "动态规划/课件PDF/线性dp.pdf",
+   "title": "线性dp",
+   "kind": "pdf",
+   "cats": [
+    "算法与数据结构",
+    "动态规划"
+   ],
+   "permalink": "/course/cpp-outline/008/",
+   "size": 1281,
+   "cover": "/images/covers/cpp-outline-008.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 9,
+   "rel": "动态规划/课件PDF/背包问题.pdf",
+   "title": "背包问题",
+   "kind": "pdf",
+   "cats": [
+    "算法与数据结构",
+    "动态规划"
+   ],
+   "permalink": "/course/cpp-outline/009/",
+   "size": 1407,
+   "cover": "/images/covers/cpp-outline-009.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 10,
+   "rel": "图论/源代码/二分图.md",
+   "title": "二分图",
+   "kind": "md-fix",
+   "cats": [
+    "算法与数据结构",
+    "图论"
+   ],
+   "permalink": "/course/cpp-outline/010/",
+   "size": 1058,
+   "cover": "/images/covers/cpp-outline-010.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 11,
+   "rel": "图论/源代码/单源最短路.md",
+   "title": "单源最短路",
+   "kind": "md",
+   "cats": [
+    "算法与数据结构",
+    "图论"
+   ],
+   "permalink": "/course/cpp-outline/011/",
+   "size": 1663,
+   "cover": "/images/covers/cpp-outline-011.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 12,
+   "rel": "图论/源代码/多源最短路.md",
+   "title": "多源最短路",
+   "kind": "md-fix",
+   "cats": [
+    "算法与数据结构",
+    "图论"
+   ],
+   "permalink": "/course/cpp-outline/012/",
+   "size": 910,
+   "cover": "/images/covers/cpp-outline-012.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 13,
+   "rel": "图论/源代码/拓扑排序.md",
+   "title": "拓扑排序",
+   "kind": "md",
+   "cats": [
+    "算法与数据结构",
+    "图论"
+   ],
+   "permalink": "/course/cpp-outline/013/",
+   "size": 279,
+   "cover": "/images/covers/cpp-outline-013.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 14,
+   "rel": "图论/源代码/最小生成树.md",
+   "title": "最小生成树",
+   "kind": "md-fix",
+   "cats": [
+    "算法与数据结构",
+    "图论"
+   ],
+   "permalink": "/course/cpp-outline/014/",
+   "size": 1120,
+   "cover": "/images/covers/cpp-outline-014.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 15,
+   "rel": "基础算法/源代码/二分算法.md",
+   "title": "二分算法",
+   "kind": "md",
+   "cats": [
+    "算法与数据结构",
+    "基础算法"
+   ],
+   "permalink": "/course/cpp-outline/015/",
+   "size": 6340,
+   "cover": "/images/covers/cpp-outline-015.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 16,
+   "rel": "基础算法/源代码/位运算.md",
+   "title": "位运算",
+   "kind": "md",
+   "cats": [
+    "算法与数据结构",
+    "基础算法"
+   ],
+   "permalink": "/course/cpp-outline/016/",
+   "size": 6504,
+   "cover": "/images/covers/cpp-outline-016.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 17,
+   "rel": "基础算法/源代码/前缀和算法.md",
+   "title": "前缀和算法",
+   "kind": "md",
+   "cats": [
+    "算法与数据结构",
+    "基础算法"
+   ],
+   "permalink": "/course/cpp-outline/017/",
+   "size": 5401,
+   "cover": "/images/covers/cpp-outline-017.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 18,
+   "rel": "基础算法/源代码/双指针算法.md",
+   "title": "双指针算法",
+   "kind": "md",
+   "cats": [
+    "算法与数据结构",
+    "基础算法"
+   ],
+   "permalink": "/course/cpp-outline/018/",
+   "size": 4080,
+   "cover": "/images/covers/cpp-outline-018.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 19,
+   "rel": "基础算法/源代码/差分算法.md",
+   "title": "差分算法",
+   "kind": "md",
+   "cats": [
+    "算法与数据结构",
+    "基础算法"
+   ],
+   "permalink": "/course/cpp-outline/019/",
+   "size": 7066,
+   "cover": "/images/covers/cpp-outline-019.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 20,
+   "rel": "基础算法/源代码/排序算法.md",
+   "title": "排序算法",
+   "kind": "md",
+   "cats": [
+    "算法与数据结构",
+    "基础算法"
+   ],
+   "permalink": "/course/cpp-outline/020/",
+   "size": 2409,
+   "cover": "/images/covers/cpp-outline-020.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 21,
+   "rel": "基础算法/源代码/贪心算法.md",
+   "title": "贪心算法",
+   "kind": "md",
+   "cats": [
+    "算法与数据结构",
+    "基础算法"
+   ],
+   "permalink": "/course/cpp-outline/021/",
+   "size": 5416,
+   "cover": "/images/covers/cpp-outline-021.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 22,
+   "rel": "基础算法/课件PDF/二分算法.pdf",
+   "title": "二分算法",
+   "kind": "pdf",
+   "cats": [
+    "算法与数据结构",
+    "基础算法"
+   ],
+   "permalink": "/course/cpp-outline/022/",
+   "size": 1289,
+   "cover": "/images/covers/cpp-outline-022.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 23,
+   "rel": "基础算法/课件PDF/位运算.pdf",
+   "title": "位运算",
+   "kind": "pdf",
+   "cats": [
+    "算法与数据结构",
+    "基础算法"
+   ],
+   "permalink": "/course/cpp-outline/023/",
+   "size": 1342,
+   "cover": "/images/covers/cpp-outline-023.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 24,
+   "rel": "基础算法/课件PDF/前缀和算法.pdf",
+   "title": "前缀和算法",
+   "kind": "pdf",
+   "cats": [
+    "算法与数据结构",
+    "基础算法"
+   ],
+   "permalink": "/course/cpp-outline/024/",
+   "size": 1472,
+   "cover": "/images/covers/cpp-outline-024.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 25,
+   "rel": "基础算法/课件PDF/双指针算法.pdf",
+   "title": "双指针算法",
+   "kind": "pdf",
+   "cats": [
+    "算法与数据结构",
+    "基础算法"
+   ],
+   "permalink": "/course/cpp-outline/025/",
+   "size": 1236,
+   "cover": "/images/covers/cpp-outline-025.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 26,
+   "rel": "基础算法/课件PDF/差分算法.pdf",
+   "title": "差分算法",
+   "kind": "pdf",
+   "cats": [
+    "算法与数据结构",
+    "基础算法"
+   ],
+   "permalink": "/course/cpp-outline/026/",
+   "size": 1348,
+   "cover": "/images/covers/cpp-outline-026.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 27,
+   "rel": "基础算法/课件PDF/贪心算法.pdf",
+   "title": "贪心算法",
+   "kind": "pdf",
+   "cats": [
+    "算法与数据结构",
+    "基础算法"
+   ],
+   "permalink": "/course/cpp-outline/027/",
+   "size": 994,
+   "cover": "/images/covers/cpp-outline-027.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 28,
+   "rel": "思维训练/源代码/0-800.md",
+   "title": "0-800",
+   "kind": "md-fix",
+   "cats": [
+    "算法与数据结构",
+    "思维训练"
+   ],
+   "permalink": "/course/cpp-outline/028/",
+   "size": 861,
+   "cover": "/images/covers/cpp-outline-028.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 29,
+   "rel": "思维训练/源代码/900-1100.md",
+   "title": "900-1100",
+   "kind": "md-fix",
+   "cats": [
+    "算法与数据结构",
+    "思维训练"
+   ],
+   "permalink": "/course/cpp-outline/029/",
+   "size": 720,
+   "cover": "/images/covers/cpp-outline-029.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 30,
+   "rel": "思维训练/源代码/1200-1400.md",
+   "title": "1200-1400",
+   "kind": "md-fix",
+   "cats": [
+    "算法与数据结构",
+    "思维训练"
+   ],
+   "permalink": "/course/cpp-outline/030/",
+   "size": 785,
+   "cover": "/images/covers/cpp-outline-030.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 31,
+   "rel": "思维训练/源代码/1500-1700.md",
+   "title": "1500-1700",
+   "kind": "md-fix",
+   "cats": [
+    "算法与数据结构",
+    "思维训练"
+   ],
+   "permalink": "/course/cpp-outline/031/",
+   "size": 877,
+   "cover": "/images/covers/cpp-outline-031.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 32,
+   "rel": "搜索/源代码/dfs求全排列.md",
+   "title": "dfs求全排列",
+   "kind": "md",
+   "cats": [
+    "算法与数据结构",
+    "搜索"
+   ],
+   "permalink": "/course/cpp-outline/032/",
+   "size": 3555,
+   "cover": "/images/covers/cpp-outline-032.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 33,
+   "rel": "搜索/源代码/暴搜求方案数.md",
+   "title": "暴搜求方案数",
+   "kind": "md",
+   "cats": [
+    "算法与数据结构",
+    "搜索"
+   ],
+   "permalink": "/course/cpp-outline/033/",
+   "size": 3241,
+   "cover": "/images/covers/cpp-outline-033.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 34,
+   "rel": "搜索/源代码/树和图的搜索.md",
+   "title": "树和图的搜索",
+   "kind": "md",
+   "cats": [
+    "算法与数据结构",
+    "搜索"
+   ],
+   "permalink": "/course/cpp-outline/034/",
+   "size": 9595,
+   "cover": "/images/covers/cpp-outline-034.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 35,
+   "rel": "搜索/源代码/连通块问题.md",
+   "title": "连通块问题",
+   "kind": "md",
+   "cats": [
+    "算法与数据结构",
+    "搜索"
+   ],
+   "permalink": "/course/cpp-outline/035/",
+   "size": 5342,
+   "cover": "/images/covers/cpp-outline-035.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 36,
+   "rel": "搜索/课件PDF/dfs求全排列.pdf",
+   "title": "dfs求全排列",
+   "kind": "pdf",
+   "cats": [
+    "算法与数据结构",
+    "搜索"
+   ],
+   "permalink": "/course/cpp-outline/036/",
+   "size": 877,
+   "cover": "/images/covers/cpp-outline-036.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 37,
+   "rel": "搜索/课件PDF/暴搜求方案数.pdf",
+   "title": "暴搜求方案数",
+   "kind": "pdf",
+   "cats": [
+    "算法与数据结构",
+    "搜索"
+   ],
+   "permalink": "/course/cpp-outline/037/",
+   "size": 825,
+   "cover": "/images/covers/cpp-outline-037.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 38,
+   "rel": "搜索/课件PDF/连通块问题.pdf",
+   "title": "连通块问题",
+   "kind": "pdf",
+   "cats": [
+    "算法与数据结构",
+    "搜索"
+   ],
+   "permalink": "/course/cpp-outline/038/",
+   "size": 1053,
+   "cover": "/images/covers/cpp-outline-038.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 39,
+   "rel": "数据结构/源代码/优先队列（堆）.md",
+   "title": "优先队列（堆）",
+   "kind": "md",
+   "cats": [
+    "算法与数据结构",
+    "数据结构"
+   ],
+   "permalink": "/course/cpp-outline/039/",
+   "size": 5700,
+   "cover": "/images/covers/cpp-outline-039.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 40,
+   "rel": "数据结构/源代码/单调栈.md",
+   "title": "单调栈",
+   "kind": "md-fix",
+   "cats": [
+    "算法与数据结构",
+    "数据结构"
+   ],
+   "permalink": "/course/cpp-outline/040/",
+   "size": 966,
+   "cover": "/images/covers/cpp-outline-040.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 41,
+   "rel": "数据结构/源代码/单调队列.md",
+   "title": "单调队列",
+   "kind": "md-fix",
+   "cats": [
+    "算法与数据结构",
+    "数据结构"
+   ],
+   "permalink": "/course/cpp-outline/041/",
+   "size": 1060,
+   "cover": "/images/covers/cpp-outline-041.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 42,
+   "rel": "数据结构/源代码/图（树）的存储.md",
+   "title": "图（树）的存储",
+   "kind": "md",
+   "cats": [
+    "算法与数据结构",
+    "数据结构"
+   ],
+   "permalink": "/course/cpp-outline/042/",
+   "size": 4502,
+   "cover": "/images/covers/cpp-outline-042.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 43,
+   "rel": "数据结构/源代码/并查集.md",
+   "title": "并查集",
+   "kind": "md",
+   "cats": [
+    "算法与数据结构",
+    "数据结构"
+   ],
+   "permalink": "/course/cpp-outline/043/",
+   "size": 8529,
+   "cover": "/images/covers/cpp-outline-043.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 44,
+   "rel": "数据结构/源代码/链式前向星.md",
+   "title": "链式前向星",
+   "kind": "md",
+   "cats": [
+    "算法与数据结构",
+    "数据结构"
+   ],
+   "permalink": "/course/cpp-outline/044/",
+   "size": 2982,
+   "cover": "/images/covers/cpp-outline-044.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 45,
+   "rel": "数据结构/课件PDF/优先队列（堆）.pdf",
+   "title": "优先队列（堆）",
+   "kind": "pdf",
+   "cats": [
+    "算法与数据结构",
+    "数据结构"
+   ],
+   "permalink": "/course/cpp-outline/045/",
+   "size": 895,
+   "cover": "/images/covers/cpp-outline-045.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 46,
+   "rel": "数据结构/课件PDF/图（树）的存储.pdf",
+   "title": "图（树）的存储",
+   "kind": "pdf",
+   "cats": [
+    "算法与数据结构",
+    "数据结构"
+   ],
+   "permalink": "/course/cpp-outline/046/",
+   "size": 1130,
+   "cover": "/images/covers/cpp-outline-046.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 47,
+   "rel": "数据结构/课件PDF/并查集.pdf",
+   "title": "并查集",
+   "kind": "pdf",
+   "cats": [
+    "算法与数据结构",
+    "数据结构"
+   ],
+   "permalink": "/course/cpp-outline/047/",
+   "size": 1283,
+   "cover": "/images/covers/cpp-outline-047.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 48,
+   "rel": "数据结构/课件PDF/链式前向星.pdf",
+   "title": "链式前向星",
+   "kind": "pdf",
+   "cats": [
+    "算法与数据结构",
+    "数据结构"
+   ],
+   "permalink": "/course/cpp-outline/048/",
+   "size": 767,
+   "cover": "/images/covers/cpp-outline-048.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 49,
+   "rel": "数论/源代码/gcd、lcm.md",
+   "title": "gcd、lcm",
+   "kind": "md-fix",
+   "cats": [
+    "算法与数据结构",
+    "数论"
+   ],
+   "permalink": "/course/cpp-outline/049/",
+   "size": 857,
+   "cover": "/images/covers/cpp-outline-049.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 50,
+   "rel": "数论/源代码/博弈论.md",
+   "title": "博弈论",
+   "kind": "md-fix",
+   "cats": [
+    "算法与数据结构",
+    "数论"
+   ],
+   "permalink": "/course/cpp-outline/050/",
+   "size": 993,
+   "cover": "/images/covers/cpp-outline-050.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 51,
+   "rel": "数论/源代码/快速幂.md",
+   "title": "快速幂",
+   "kind": "md-fix",
+   "cats": [
+    "算法与数据结构",
+    "数论"
+   ],
+   "permalink": "/course/cpp-outline/051/",
+   "size": 841,
+   "cover": "/images/covers/cpp-outline-051.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 52,
+   "rel": "数论/源代码/欧拉函数.md",
+   "title": "欧拉函数",
+   "kind": "md-fix",
+   "cats": [
+    "算法与数据结构",
+    "数论"
+   ],
+   "permalink": "/course/cpp-outline/052/",
+   "size": 1077,
+   "cover": "/images/covers/cpp-outline-052.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 53,
+   "rel": "数论/源代码/组合数.md",
+   "title": "组合数",
+   "kind": "md",
+   "cats": [
+    "算法与数据结构",
+    "数论"
+   ],
+   "permalink": "/course/cpp-outline/053/",
+   "size": 4828,
+   "cover": "/images/covers/cpp-outline-053.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 54,
+   "rel": "数论/源代码/质数.md",
+   "title": "质数",
+   "kind": "md-fix",
+   "cats": [
+    "算法与数据结构",
+    "数论"
+   ],
+   "permalink": "/course/cpp-outline/054/",
+   "size": 1053,
+   "cover": "/images/covers/cpp-outline-054.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 55,
+   "rel": "数论/课件PDF/组合数.pdf",
+   "title": "组合数",
+   "kind": "pdf",
+   "cats": [
+    "算法与数据结构",
+    "数论"
+   ],
+   "permalink": "/course/cpp-outline/055/",
+   "size": 1218,
+   "cover": "/images/covers/cpp-outline-055.jpg"
+  },
+  {
+   "top": "C++算法阶段知识大纲",
+   "slug": "cpp-outline",
+   "seq": 56,
+   "rel": "比较器专题题单.md",
+   "title": "比较器专题题单",
+   "kind": "md",
+   "cats": [
+    "算法与数据结构",
+    "综合题单"
+   ],
+   "permalink": "/course/cpp-outline/056/",
+   "size": 4027,
+   "cover": "/images/covers/cpp-outline-056.jpg"
+  },
+  {
+   "top": "C++算法之路攻略",
+   "slug": "cpp-roadmap",
+   "seq": 1,
+   "rel": "CSP-J-selfcheck.pdf",
+   "title": "CSP-J-selfcheck",
+   "kind": "pdf",
+   "cats": [
+    "学习路线",
+    "算法竞赛入门攻略"
+   ],
+   "permalink": "/course/cpp-roadmap/001/",
+   "size": 37650,
+   "cover": "/images/covers/cpp-roadmap-001.jpg"
+  },
+  {
+   "top": "C++算法之路攻略",
+   "slug": "cpp-roadmap",
+   "seq": 2,
+   "rel": "CSP-S-selfcheck.pdf",
+   "title": "CSP-S-selfcheck",
+   "kind": "pdf",
+   "cats": [
+    "学习路线",
+    "算法竞赛入门攻略"
+   ],
+   "permalink": "/course/cpp-roadmap/002/",
+   "size": 65901,
+   "cover": "/images/covers/cpp-roadmap-002.jpg"
+  },
+  {
+   "top": "C++算法之路攻略",
+   "slug": "cpp-roadmap",
+   "seq": 3,
+   "rel": "【打破信息差】萌新认识与入门算法竞赛v2.1.4.pdf",
+   "title": "【打破信息差】萌新认识与入门算法竞赛v2.1.4",
+   "kind": "pdf",
+   "cats": [
+    "学习路线",
+    "算法竞赛入门攻略"
+   ],
+   "permalink": "/course/cpp-roadmap/003/",
+   "size": 65347,
+   "cover": "/images/covers/cpp-roadmap-003.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 1,
+   "rel": "C++程序基础与阅读/函数与递归.md",
+   "title": "函数与递归",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/001/",
+   "size": 16048,
+   "cover": "/images/covers/csp-preliminary-001.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 2,
+   "rel": "C++程序基础与阅读/基本语法与程序结构.md",
+   "title": "基本语法与程序结构",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/002/",
+   "size": 14090,
+   "cover": "/images/covers/csp-preliminary-002.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 3,
+   "rel": "C++程序基础与阅读/指针与引用基础.md",
+   "title": "指针与引用基础",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/003/",
+   "size": 14469,
+   "cover": "/images/covers/csp-preliminary-003.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 4,
+   "rel": "C++程序基础与阅读/数据类型、变量与常量.md",
+   "title": "数据类型、变量与常量",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/004/",
+   "size": 10582,
+   "cover": "/images/covers/csp-preliminary-004.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 5,
+   "rel": "C++程序基础与阅读/数组与字符串操作.md",
+   "title": "数组与字符串操作",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/005/",
+   "size": 17490,
+   "cover": "/images/covers/csp-preliminary-005.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 6,
+   "rel": "C++程序基础与阅读/文件操作基础.md",
+   "title": "文件操作基础",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/006/",
+   "size": 17538,
+   "cover": "/images/covers/csp-preliminary-006.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 7,
+   "rel": "C++程序基础与阅读/运算符与表达式.md",
+   "title": "运算符与表达式",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/007/",
+   "size": 15997,
+   "cover": "/images/covers/csp-preliminary-007.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 8,
+   "rel": "C++程序基础与阅读/顺序、分支与循环结构.md",
+   "title": "顺序、分支与循环结构",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/008/",
+   "size": 11919,
+   "cover": "/images/covers/csp-preliminary-008.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 9,
+   "rel": "数学与逻辑/数论基础.md",
+   "title": "数论基础",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/009/",
+   "size": 16452,
+   "cover": "/images/covers/csp-preliminary-009.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 10,
+   "rel": "数学与逻辑/离散数学常识.md",
+   "title": "离散数学常识",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/010/",
+   "size": 10148,
+   "cover": "/images/covers/csp-preliminary-010.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 11,
+   "rel": "数学与逻辑/组合数学基础.md",
+   "title": "组合数学基础",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/011/",
+   "size": 20138,
+   "cover": "/images/covers/csp-preliminary-011.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 12,
+   "rel": "数学与逻辑/逻辑运算与表达式求值.md",
+   "title": "逻辑运算与表达式求值",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/012/",
+   "size": 19963,
+   "cover": "/images/covers/csp-preliminary-012.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 13,
+   "rel": "数据结构基础/哈希表与集合.md",
+   "title": "哈希表与集合",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/013/",
+   "size": 21621,
+   "cover": "/images/covers/csp-preliminary-013.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 14,
+   "rel": "数据结构基础/图的基本概念与遍历.md",
+   "title": "图的基本概念与遍历",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/014/",
+   "size": 23325,
+   "cover": "/images/covers/csp-preliminary-014.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 15,
+   "rel": "数据结构基础/栈与队列.md",
+   "title": "栈与队列",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/015/",
+   "size": 15385,
+   "cover": "/images/covers/csp-preliminary-015.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 16,
+   "rel": "数据结构基础/树与二叉树.md",
+   "title": "树与二叉树",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/016/",
+   "size": 20323,
+   "cover": "/images/covers/csp-preliminary-016.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 17,
+   "rel": "数据结构基础/线性表（顺序表、链表）.md",
+   "title": "线性表（顺序表、链表）",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/017/",
+   "size": 14367,
+   "cover": "/images/covers/csp-preliminary-017.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 18,
+   "rel": "算法基础与复杂度/动态规划初步.md",
+   "title": "动态规划初步",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/018/",
+   "size": 15227,
+   "cover": "/images/covers/csp-preliminary-018.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 19,
+   "rel": "算法基础与复杂度/基础数论算法.md",
+   "title": "基础数论算法",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/019/",
+   "size": 18888,
+   "cover": "/images/covers/csp-preliminary-019.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 20,
+   "rel": "算法基础与复杂度/排序算法.md",
+   "title": "排序算法",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/020/",
+   "size": 24029,
+   "cover": "/images/covers/csp-preliminary-020.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 21,
+   "rel": "算法基础与复杂度/搜索（深度优先、广度优先）.md",
+   "title": "搜索（深度优先、广度优先）",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/021/",
+   "size": 11133,
+   "cover": "/images/covers/csp-preliminary-021.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 22,
+   "rel": "算法基础与复杂度/枚举与模拟.md",
+   "title": "枚举与模拟",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/022/",
+   "size": 16403,
+   "cover": "/images/covers/csp-preliminary-022.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 23,
+   "rel": "算法基础与复杂度/算法时间复杂度分析.md",
+   "title": "算法时间复杂度分析",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/023/",
+   "size": 19534,
+   "cover": "/images/covers/csp-preliminary-023.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 24,
+   "rel": "算法基础与复杂度/贪心算法.md",
+   "title": "贪心算法",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/024/",
+   "size": 19849,
+   "cover": "/images/covers/csp-preliminary-024.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 25,
+   "rel": "算法基础与复杂度/递推与递归.md",
+   "title": "递推与递归",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/025/",
+   "size": 20573,
+   "cover": "/images/covers/csp-preliminary-025.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 26,
+   "rel": "算法基础与复杂度/高精度运算.md",
+   "title": "高精度运算",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/026/",
+   "size": 19104,
+   "cover": "/images/covers/csp-preliminary-026.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 27,
+   "rel": "计算机基础知识与常识/信息存储与进制转换.md",
+   "title": "信息存储与进制转换",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/027/",
+   "size": 19338,
+   "cover": "/images/covers/csp-preliminary-027.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 28,
+   "rel": "计算机基础知识与常识/信息安全与伦理.md",
+   "title": "信息安全与伦理",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/028/",
+   "size": 18745,
+   "cover": "/images/covers/csp-preliminary-028.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 29,
+   "rel": "计算机基础知识与常识/网络基础与协议.md",
+   "title": "网络基础与协议",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/029/",
+   "size": 26087,
+   "cover": "/images/covers/csp-preliminary-029.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 30,
+   "rel": "计算机基础知识与常识/计算机发展、分类与应用.md",
+   "title": "计算机发展、分类与应用",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/030/",
+   "size": 8722,
+   "cover": "/images/covers/csp-preliminary-030.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 31,
+   "rel": "计算机基础知识与常识/计算机硬件系统.md",
+   "title": "计算机硬件系统",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/031/",
+   "size": 13301,
+   "cover": "/images/covers/csp-preliminary-031.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 32,
+   "rel": "计算机基础知识与常识/计算机软件系统.md",
+   "title": "计算机软件系统",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/032/",
+   "size": 17181,
+   "cover": "/images/covers/csp-preliminary-032.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 33,
+   "rel": "阅读程序与完善程序/典型程序阅读（循环、递归、数组、指针等）.md",
+   "title": "典型程序阅读（循环、递归、数组、指针等）",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/033/",
+   "size": 26309,
+   "cover": "/images/covers/csp-preliminary-033.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 34,
+   "rel": "阅读程序与完善程序/变量作用域与生命周期.md",
+   "title": "变量作用域与生命周期",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/034/",
+   "size": 10659,
+   "cover": "/images/covers/csp-preliminary-034.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 35,
+   "rel": "阅读程序与完善程序/程序填空与补全思路.md",
+   "title": "程序填空与补全思路",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/035/",
+   "size": 25345,
+   "cover": "/images/covers/csp-preliminary-035.jpg"
+  },
+  {
+   "top": "CSP-J-S初赛知识点大全（md）",
+   "slug": "csp-preliminary",
+   "seq": 36,
+   "rel": "阅读程序与完善程序/程序执行流程分析.md",
+   "title": "程序执行流程分析",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛知识点"
+   ],
+   "permalink": "/course/csp-preliminary/036/",
+   "size": 23181,
+   "cover": "/images/covers/csp-preliminary-036.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 1,
+   "rel": "CSP-J复赛比赛要求与注意事项.md",
+   "title": "CSP-J复赛比赛要求与注意事项",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/001/",
+   "size": 6518,
+   "cover": "/images/covers/csp-semifinal-001.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 2,
+   "rel": "（1）C++ 编程基础/（1）基本语法与程序结构.md",
+   "title": "（1）基本语法与程序结构",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/002/",
+   "size": 12755,
+   "cover": "/images/covers/csp-semifinal-002.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 3,
+   "rel": "（1）C++ 编程基础/（2）文件输入输出（freopen）.md",
+   "title": "（2）文件输入输出（freopen）",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/003/",
+   "size": 7782,
+   "cover": "/images/covers/csp-semifinal-003.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 4,
+   "rel": "（2）数据结构/（1）数组.md",
+   "title": "（1）数组",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/004/",
+   "size": 7760,
+   "cover": "/images/covers/csp-semifinal-004.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 5,
+   "rel": "（2）数据结构/（2）栈、队列.md",
+   "title": "（2）栈、队列",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/005/",
+   "size": 11486,
+   "cover": "/images/covers/csp-semifinal-005.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 6,
+   "rel": "（2）数据结构/（3）树与二叉树.md",
+   "title": "（3）树与二叉树",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/006/",
+   "size": 9869,
+   "cover": "/images/covers/csp-semifinal-006.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 7,
+   "rel": "（2）数据结构/（4）图基础.md",
+   "title": "（4）图基础",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/007/",
+   "size": 8410,
+   "cover": "/images/covers/csp-semifinal-007.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 8,
+   "rel": "（2）数据结构/（5）哈希表.md",
+   "title": "（5）哈希表",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/008/",
+   "size": 8995,
+   "cover": "/images/covers/csp-semifinal-008.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 9,
+   "rel": "（3）算法基础/（1）时间复杂度分析.md",
+   "title": "（1）时间复杂度分析",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/009/",
+   "size": 9759,
+   "cover": "/images/covers/csp-semifinal-009.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 10,
+   "rel": "（3）算法基础/（2）基础枚举与模拟.md",
+   "title": "（2）基础枚举与模拟",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/010/",
+   "size": 7607,
+   "cover": "/images/covers/csp-semifinal-010.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 11,
+   "rel": "（3）算法基础/（3）基础排序算法.md",
+   "title": "（3）基础排序算法",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/011/",
+   "size": 10308,
+   "cover": "/images/covers/csp-semifinal-011.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 12,
+   "rel": "（3）算法基础/（4）递推与递归.md",
+   "title": "（4）递推与递归",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/012/",
+   "size": 9406,
+   "cover": "/images/covers/csp-semifinal-012.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 13,
+   "rel": "（3）算法基础/（5）前缀和算法、差分算法（一维、二维）.md",
+   "title": "（5）前缀和算法、差分算法（一维、二维）",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/013/",
+   "size": 8564,
+   "cover": "/images/covers/csp-semifinal-013.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 14,
+   "rel": "（3）算法基础/（6）二分算法（整数、小数二分、二分答案）.md",
+   "title": "（6）二分算法（整数、小数二分、二分答案）",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/014/",
+   "size": 10533,
+   "cover": "/images/covers/csp-semifinal-014.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 15,
+   "rel": "（3）算法基础/（7）双指针算法.md",
+   "title": "（7）双指针算法",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/015/",
+   "size": 9495,
+   "cover": "/images/covers/csp-semifinal-015.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 16,
+   "rel": "（3）算法基础/（8）高精度运算.md",
+   "title": "（8）高精度运算",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/016/",
+   "size": 9697,
+   "cover": "/images/covers/csp-semifinal-016.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 17,
+   "rel": "（3）算法基础/（9）贪心算法.md",
+   "title": "（9）贪心算法",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/017/",
+   "size": 9754,
+   "cover": "/images/covers/csp-semifinal-017.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 18,
+   "rel": "（3）算法基础/（10）基础数论（整除、质数、最大公约数、最小公倍数等）.md",
+   "title": "（10）基础数论（整除、质数、最大公约数、最小公倍数等）",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/018/",
+   "size": 8258,
+   "cover": "/images/covers/csp-semifinal-018.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 19,
+   "rel": "（3）算法基础/（11）全排列枚举、指数级枚举.md",
+   "title": "（11）全排列枚举、指数级枚举",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/019/",
+   "size": 9243,
+   "cover": "/images/covers/csp-semifinal-019.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 20,
+   "rel": "（3）算法基础/（12）搜索（深搜、广搜、回溯，搜树和图）.md",
+   "title": "（12）搜索（深搜、广搜、回溯，搜树和图）",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/020/",
+   "size": 10519,
+   "cover": "/images/covers/csp-semifinal-020.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 21,
+   "rel": "（3）算法基础/（13）动态规划初步（背包DP、线性DP）.md",
+   "title": "（13）动态规划初步（背包DP、线性DP）",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/021/",
+   "size": 10034,
+   "cover": "/images/covers/csp-semifinal-021.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 22,
+   "rel": "（3）算法基础/（14）组合数学基础.md",
+   "title": "（14）组合数学基础",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/022/",
+   "size": 8979,
+   "cover": "/images/covers/csp-semifinal-022.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 23,
+   "rel": "（4）综合应用/（1）简单问题建模.md",
+   "title": "（1）简单问题建模",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/023/",
+   "size": 10598,
+   "cover": "/images/covers/csp-semifinal-023.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 24,
+   "rel": "（4）综合应用/（2）代码调试与测试.md",
+   "title": "（2）代码调试与测试",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/024/",
+   "size": 10448,
+   "cover": "/images/covers/csp-semifinal-024.jpg"
+  },
+  {
+   "top": "CSP-J-S复赛知识点大全（md）",
+   "slug": "csp-semifinal",
+   "seq": 25,
+   "rel": "（4）综合应用/（3）复杂度分析与优化选择.md",
+   "title": "（3）复杂度分析与优化选择",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "复赛知识点"
+   ],
+   "permalink": "/course/csp-semifinal/025/",
+   "size": 12117,
+   "cover": "/images/covers/csp-semifinal-025.jpg"
+  },
+  {
+   "top": "CSP-J初赛训练+真题题解",
+   "slug": "csp-j-prelim-training",
+   "seq": 1,
+   "rel": "csp初赛全套模拟题训练（附答案）/提高模拟卷2.pdf",
+   "title": "提高模拟卷2",
+   "kind": "pdf",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛模拟与真题"
+   ],
+   "permalink": "/course/csp-j-prelim-training/001/",
+   "size": 1328,
+   "cover": "/images/covers/csp-j-prelim-training-001.jpg"
+  },
+  {
+   "top": "CSP-J初赛训练+真题题解",
+   "slug": "csp-j-prelim-training",
+   "seq": 2,
+   "rel": "csp初赛全套模拟题训练（附答案）/提高模拟卷3.pdf",
+   "title": "提高模拟卷3",
+   "kind": "pdf",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛模拟与真题"
+   ],
+   "permalink": "/course/csp-j-prelim-training/002/",
+   "size": 1466,
+   "cover": "/images/covers/csp-j-prelim-training-002.jpg"
+  },
+  {
+   "top": "CSP-J初赛训练+真题题解",
+   "slug": "csp-j-prelim-training",
+   "seq": 3,
+   "rel": "csp初赛全套模拟题训练（附答案）/提高组答案2(1).pdf",
+   "title": "提高组答案2(1)",
+   "kind": "pdf",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛模拟与真题"
+   ],
+   "permalink": "/course/csp-j-prelim-training/003/",
+   "size": 721,
+   "cover": "/images/covers/csp-j-prelim-training-003.jpg"
+  },
+  {
+   "top": "CSP-J初赛训练+真题题解",
+   "slug": "csp-j-prelim-training",
+   "seq": 4,
+   "rel": "csp初赛全套模拟题训练（附答案）/提高组答案3(1).pdf",
+   "title": "提高组答案3(1)",
+   "kind": "pdf",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛模拟与真题"
+   ],
+   "permalink": "/course/csp-j-prelim-training/004/",
+   "size": 721,
+   "cover": "/images/covers/csp-j-prelim-training-004.jpg"
+  },
+  {
+   "top": "CSP-J初赛训练+真题题解",
+   "slug": "csp-j-prelim-training",
+   "seq": 5,
+   "rel": "csp初赛全套模拟题训练（附答案）/普及模拟卷5.pdf",
+   "title": "普及模拟卷5",
+   "kind": "pdf",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛模拟与真题"
+   ],
+   "permalink": "/course/csp-j-prelim-training/005/",
+   "size": 1121,
+   "cover": "/images/covers/csp-j-prelim-training-005.jpg"
+  },
+  {
+   "top": "CSP-J初赛训练+真题题解",
+   "slug": "csp-j-prelim-training",
+   "seq": 6,
+   "rel": "csp初赛全套模拟题训练（附答案）/普及组模拟卷7.pdf",
+   "title": "普及组模拟卷7",
+   "kind": "pdf",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛模拟与真题"
+   ],
+   "permalink": "/course/csp-j-prelim-training/006/",
+   "size": 1061,
+   "cover": "/images/covers/csp-j-prelim-training-006.jpg"
+  },
+  {
+   "top": "CSP-J初赛训练+真题题解",
+   "slug": "csp-j-prelim-training",
+   "seq": 7,
+   "rel": "csp初赛全套模拟题训练（附答案）/普及组答案5.pdf",
+   "title": "普及组答案5",
+   "kind": "pdf",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛模拟与真题"
+   ],
+   "permalink": "/course/csp-j-prelim-training/007/",
+   "size": 712,
+   "cover": "/images/covers/csp-j-prelim-training-007.jpg"
+  },
+  {
+   "top": "CSP-J初赛训练+真题题解",
+   "slug": "csp-j-prelim-training",
+   "seq": 8,
+   "rel": "csp初赛全套模拟题训练（附答案）/普及组答案7.pdf",
+   "title": "普及组答案7",
+   "kind": "pdf",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛模拟与真题"
+   ],
+   "permalink": "/course/csp-j-prelim-training/008/",
+   "size": 712,
+   "cover": "/images/covers/csp-j-prelim-training-008.jpg"
+  },
+  {
+   "top": "CSP-J初赛训练+真题题解",
+   "slug": "csp-j-prelim-training",
+   "seq": 9,
+   "rel": "csp初赛程序阅读+填空专项训练（附答案）/# 阅读程序与完善程序 专项训练 第一套.pdf",
+   "title": "# 阅读程序与完善程序 专项训练 第一套",
+   "kind": "pdf",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛模拟与真题"
+   ],
+   "permalink": "/course/csp-j-prelim-training/009/",
+   "size": 1951,
+   "cover": "/images/covers/csp-j-prelim-training-009.jpg"
+  },
+  {
+   "top": "CSP-J初赛训练+真题题解",
+   "slug": "csp-j-prelim-training",
+   "seq": 10,
+   "rel": "csp初赛程序阅读+填空专项训练（附答案）/# 阅读程序与完善程序 专项训练 第一套讲评.pdf",
+   "title": "# 阅读程序与完善程序 专项训练 第一套讲评",
+   "kind": "pdf",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛模拟与真题"
+   ],
+   "permalink": "/course/csp-j-prelim-training/010/",
+   "size": 4617,
+   "cover": "/images/covers/csp-j-prelim-training-010.jpg"
+  },
+  {
+   "top": "CSP-J初赛训练+真题题解",
+   "slug": "csp-j-prelim-training",
+   "seq": 11,
+   "rel": "csp初赛程序阅读+填空专项训练（附答案）/# 阅读程序与完善程序 专项训练 第三套.pdf",
+   "title": "# 阅读程序与完善程序 专项训练 第三套",
+   "kind": "pdf",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛模拟与真题"
+   ],
+   "permalink": "/course/csp-j-prelim-training/011/",
+   "size": 1557,
+   "cover": "/images/covers/csp-j-prelim-training-011.jpg"
+  },
+  {
+   "top": "CSP-J初赛训练+真题题解",
+   "slug": "csp-j-prelim-training",
+   "seq": 12,
+   "rel": "csp初赛程序阅读+填空专项训练（附答案）/# 阅读程序与完善程序 专项训练 第三套讲评.pdf",
+   "title": "# 阅读程序与完善程序 专项训练 第三套讲评",
+   "kind": "pdf",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛模拟与真题"
+   ],
+   "permalink": "/course/csp-j-prelim-training/012/",
+   "size": 4473,
+   "cover": "/images/covers/csp-j-prelim-training-012.jpg"
+  },
+  {
+   "top": "CSP-J初赛训练+真题题解",
+   "slug": "csp-j-prelim-training",
+   "seq": 13,
+   "rel": "csp初赛程序阅读+填空专项训练（附答案）/# 阅读程序与完善程序 专项训练 第二套.pdf",
+   "title": "# 阅读程序与完善程序 专项训练 第二套",
+   "kind": "pdf",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛模拟与真题"
+   ],
+   "permalink": "/course/csp-j-prelim-training/013/",
+   "size": 976,
+   "cover": "/images/covers/csp-j-prelim-training-013.jpg"
+  },
+  {
+   "top": "CSP-J初赛训练+真题题解",
+   "slug": "csp-j-prelim-training",
+   "seq": 14,
+   "rel": "历年真题题解/25-J.pdf",
+   "title": "25-J",
+   "kind": "pdf",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛模拟与真题"
+   ],
+   "permalink": "/course/csp-j-prelim-training/014/",
+   "size": 962,
+   "cover": "/images/covers/csp-j-prelim-training-014.jpg"
+  },
+  {
+   "top": "CSP-J初赛训练+真题题解",
+   "slug": "csp-j-prelim-training",
+   "seq": 15,
+   "rel": "历年真题题解/2025-csp-j初赛真题解析.md",
+   "title": "2025-csp-j初赛真题解析",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "初赛模拟与真题"
+   ],
+   "permalink": "/course/csp-j-prelim-training/015/",
+   "size": 16652,
+   "cover": "/images/covers/csp-j-prelim-training-015.jpg"
+  },
+  {
+   "top": "CSP-J复赛真题题解",
+   "slug": "csp-j-solutions",
+   "seq": 1,
+   "rel": "源码/2022-T1.md",
+   "title": "2022-T1",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "CSP-J 复赛题解"
+   ],
+   "permalink": "/course/csp-j-solutions/001/",
+   "size": 874,
+   "cover": "/images/covers/csp-j-solutions-001.jpg"
+  },
+  {
+   "top": "CSP-J复赛真题题解",
+   "slug": "csp-j-solutions",
+   "seq": 2,
+   "rel": "源码/2022-T2.md",
+   "title": "2022-T2",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "CSP-J 复赛题解"
+   ],
+   "permalink": "/course/csp-j-solutions/002/",
+   "size": 797,
+   "cover": "/images/covers/csp-j-solutions-002.jpg"
+  },
+  {
+   "top": "CSP-J复赛真题题解",
+   "slug": "csp-j-solutions",
+   "seq": 3,
+   "rel": "源码/2022-T3.md",
+   "title": "2022-T3",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "CSP-J 复赛题解"
+   ],
+   "permalink": "/course/csp-j-solutions/003/",
+   "size": 1691,
+   "cover": "/images/covers/csp-j-solutions-003.jpg"
+  },
+  {
+   "top": "CSP-J复赛真题题解",
+   "slug": "csp-j-solutions",
+   "seq": 4,
+   "rel": "源码/2022-T4.md",
+   "title": "2022-T4",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "CSP-J 复赛题解"
+   ],
+   "permalink": "/course/csp-j-solutions/004/",
+   "size": 1093,
+   "cover": "/images/covers/csp-j-solutions-004.jpg"
+  },
+  {
+   "top": "CSP-J复赛真题题解",
+   "slug": "csp-j-solutions",
+   "seq": 5,
+   "rel": "源码/2023-T1.md",
+   "title": "2023-T1",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "CSP-J 复赛题解"
+   ],
+   "permalink": "/course/csp-j-solutions/005/",
+   "size": 811,
+   "cover": "/images/covers/csp-j-solutions-005.jpg"
+  },
+  {
+   "top": "CSP-J复赛真题题解",
+   "slug": "csp-j-solutions",
+   "seq": 6,
+   "rel": "源码/2023-T2.md",
+   "title": "2023-T2",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "CSP-J 复赛题解"
+   ],
+   "permalink": "/course/csp-j-solutions/006/",
+   "size": 1181,
+   "cover": "/images/covers/csp-j-solutions-006.jpg"
+  },
+  {
+   "top": "CSP-J复赛真题题解",
+   "slug": "csp-j-solutions",
+   "seq": 7,
+   "rel": "源码/2023-T3.md",
+   "title": "2023-T3",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "CSP-J 复赛题解"
+   ],
+   "permalink": "/course/csp-j-solutions/007/",
+   "size": 759,
+   "cover": "/images/covers/csp-j-solutions-007.jpg"
+  },
+  {
+   "top": "CSP-J复赛真题题解",
+   "slug": "csp-j-solutions",
+   "seq": 8,
+   "rel": "源码/2024-T1.md",
+   "title": "2024-T1",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "CSP-J 复赛题解"
+   ],
+   "permalink": "/course/csp-j-solutions/008/",
+   "size": 612,
+   "cover": "/images/covers/csp-j-solutions-008.jpg"
+  },
+  {
+   "top": "CSP-J复赛真题题解",
+   "slug": "csp-j-solutions",
+   "seq": 9,
+   "rel": "源码/2024-T2.md",
+   "title": "2024-T2",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "CSP-J 复赛题解"
+   ],
+   "permalink": "/course/csp-j-solutions/009/",
+   "size": 1656,
+   "cover": "/images/covers/csp-j-solutions-009.jpg"
+  },
+  {
+   "top": "CSP-J复赛真题题解",
+   "slug": "csp-j-solutions",
+   "seq": 10,
+   "rel": "源码/2024-T3.md",
+   "title": "2024-T3",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "CSP-J 复赛题解"
+   ],
+   "permalink": "/course/csp-j-solutions/010/",
+   "size": 1371,
+   "cover": "/images/covers/csp-j-solutions-010.jpg"
+  },
+  {
+   "top": "CSP-J复赛真题题解",
+   "slug": "csp-j-solutions",
+   "seq": 11,
+   "rel": "源码/2024-T4.md",
+   "title": "2024-T4",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "CSP-J 复赛题解"
+   ],
+   "permalink": "/course/csp-j-solutions/011/",
+   "size": 1995,
+   "cover": "/images/covers/csp-j-solutions-011.jpg"
+  },
+  {
+   "top": "CSP-S复赛真题题解",
+   "slug": "csp-s-solutions",
+   "seq": 1,
+   "rel": "源码/2020-T1.md",
+   "title": "2020-T1",
+   "kind": "md-fix",
+   "cats": [
+    "CSP-J/S 备考",
+    "CSP-S 复赛题解"
+   ],
+   "permalink": "/course/csp-s-solutions/001/",
+   "size": 1193,
+   "cover": "/images/covers/csp-s-solutions-001.jpg"
+  },
+  {
+   "top": "CSP-S复赛真题题解",
+   "slug": "csp-s-solutions",
+   "seq": 2,
+   "rel": "源码/2020-T2.md",
+   "title": "2020-T2",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "CSP-S 复赛题解"
+   ],
+   "permalink": "/course/csp-s-solutions/002/",
+   "size": 1170,
+   "cover": "/images/covers/csp-s-solutions-002.jpg"
+  },
+  {
+   "top": "CSP-S复赛真题题解",
+   "slug": "csp-s-solutions",
+   "seq": 3,
+   "rel": "源码/2021-T1.md",
+   "title": "2021-T1",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "CSP-S 复赛题解"
+   ],
+   "permalink": "/course/csp-s-solutions/003/",
+   "size": 1699,
+   "cover": "/images/covers/csp-s-solutions-003.jpg"
+  },
+  {
+   "top": "CSP-S复赛真题题解",
+   "slug": "csp-s-solutions",
+   "seq": 4,
+   "rel": "源码/2022-T1.md",
+   "title": "2022-T1",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "CSP-S 复赛题解"
+   ],
+   "permalink": "/course/csp-s-solutions/004/",
+   "size": 264,
+   "cover": "/images/covers/csp-s-solutions-004.jpg"
+  },
+  {
+   "top": "CSP-S复赛真题题解",
+   "slug": "csp-s-solutions",
+   "seq": 5,
+   "rel": "源码/2022-T2.md",
+   "title": "2022-T2",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "CSP-S 复赛题解"
+   ],
+   "permalink": "/course/csp-s-solutions/005/",
+   "size": 2843,
+   "cover": "/images/covers/csp-s-solutions-005.jpg"
+  },
+  {
+   "top": "CSP-S复赛真题题解",
+   "slug": "csp-s-solutions",
+   "seq": 6,
+   "rel": "源码/2022-T3.md",
+   "title": "2022-T3",
+   "kind": "md-fix",
+   "cats": [
+    "CSP-J/S 备考",
+    "CSP-S 复赛题解"
+   ],
+   "permalink": "/course/csp-s-solutions/006/",
+   "size": 1115,
+   "cover": "/images/covers/csp-s-solutions-006.jpg"
+  },
+  {
+   "top": "CSP-S复赛真题题解",
+   "slug": "csp-s-solutions",
+   "seq": 7,
+   "rel": "源码/2023-T1.md",
+   "title": "2023-T1",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "CSP-S 复赛题解"
+   ],
+   "permalink": "/course/csp-s-solutions/007/",
+   "size": 1107,
+   "cover": "/images/covers/csp-s-solutions-007.jpg"
+  },
+  {
+   "top": "CSP-S复赛真题题解",
+   "slug": "csp-s-solutions",
+   "seq": 8,
+   "rel": "源码/2023-T2.md",
+   "title": "2023-T2",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "CSP-S 复赛题解"
+   ],
+   "permalink": "/course/csp-s-solutions/008/",
+   "size": 3885,
+   "cover": "/images/covers/csp-s-solutions-008.jpg"
+  },
+  {
+   "top": "CSP-S复赛真题题解",
+   "slug": "csp-s-solutions",
+   "seq": 9,
+   "rel": "源码/2023-T3.md",
+   "title": "2023-T3",
+   "kind": "md-fix",
+   "cats": [
+    "CSP-J/S 备考",
+    "CSP-S 复赛题解"
+   ],
+   "permalink": "/course/csp-s-solutions/009/",
+   "size": 1269,
+   "cover": "/images/covers/csp-s-solutions-009.jpg"
+  },
+  {
+   "top": "CSP-S复赛真题题解",
+   "slug": "csp-s-solutions",
+   "seq": 10,
+   "rel": "源码/2024-T1.md",
+   "title": "2024-T1",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "CSP-S 复赛题解"
+   ],
+   "permalink": "/course/csp-s-solutions/010/",
+   "size": 794,
+   "cover": "/images/covers/csp-s-solutions-010.jpg"
+  },
+  {
+   "top": "CSP-S复赛真题题解",
+   "slug": "csp-s-solutions",
+   "seq": 11,
+   "rel": "源码/2024-T2.md",
+   "title": "2024-T2",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "CSP-S 复赛题解"
+   ],
+   "permalink": "/course/csp-s-solutions/011/",
+   "size": 2391,
+   "cover": "/images/covers/csp-s-solutions-011.jpg"
+  },
+  {
+   "top": "CSP-S复赛真题题解",
+   "slug": "csp-s-solutions",
+   "seq": 12,
+   "rel": "源码/2024-T3.md",
+   "title": "2024-T3",
+   "kind": "md",
+   "cats": [
+    "CSP-J/S 备考",
+    "CSP-S 复赛题解"
+   ],
+   "permalink": "/course/csp-s-solutions/012/",
+   "size": 2982,
+   "cover": "/images/covers/csp-s-solutions-012.jpg"
+  },
+  {
+   "top": "GESP1~2级客观题知识点大全",
+   "slug": "gesp-1-2-objective",
+   "seq": 1,
+   "rel": "【GESP】C++一级考试大纲知识点梳理计算机基础和操作系统.pdf",
+   "title": "【GESP】C++一级考试大纲知识点梳理计算机基础和操作系统",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-2-objective/001/",
+   "size": 6562,
+   "cover": "/images/covers/gesp-1-2-objective-001.jpg"
+  },
+  {
+   "top": "GESP1~2级客观题知识点大全",
+   "slug": "gesp-1-2-objective",
+   "seq": 2,
+   "rel": "【GESP】C++二级考试大纲知识点梳理（1）计算机存储的基本概念及分类.pdf",
+   "title": "【GESP】C++二级考试大纲知识点梳理（1）计算机存储的基本概念及分类",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-2-objective/002/",
+   "size": 10423,
+   "cover": "/images/covers/gesp-1-2-objective-002.jpg"
+  },
+  {
+   "top": "GESP1~2级客观题知识点大全",
+   "slug": "gesp-1-2-objective",
+   "seq": 3,
+   "rel": "【GESP】C++二级考试大纲知识点梳理（2）计算机网络的基本概念及分类.pdf",
+   "title": "【GESP】C++二级考试大纲知识点梳理（2）计算机网络的基本概念及分类",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-2-objective/003/",
+   "size": 22816,
+   "cover": "/images/covers/gesp-1-2-objective-003.jpg"
+  },
+  {
+   "top": "GESP1~2级客观题知识点大全",
+   "slug": "gesp-1-2-objective",
+   "seq": 4,
+   "rel": "【GESP】C++二级考试大纲知识点梳理（3）计算机程序设计语言相关知识.pdf",
+   "title": "【GESP】C++二级考试大纲知识点梳理（3）计算机程序设计语言相关知识",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-2-objective/004/",
+   "size": 9569,
+   "cover": "/images/covers/gesp-1-2-objective-004.jpg"
+  },
+  {
+   "top": "GESP1~2级客观题知识点大全",
+   "slug": "gesp-1-2-objective",
+   "seq": 5,
+   "rel": "【GESP】C++二级考试大纲知识点梳理（4）流程图.pdf",
+   "title": "【GESP】C++二级考试大纲知识点梳理（4）流程图",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-2-objective/005/",
+   "size": 5912,
+   "cover": "/images/covers/gesp-1-2-objective-005.jpg"
+  },
+  {
+   "top": "GESP1~2级客观题知识点大全",
+   "slug": "gesp-1-2-objective",
+   "seq": 6,
+   "rel": "存储单位（电脑记忆）.pdf",
+   "title": "存储单位（电脑记忆）",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-2-objective/006/",
+   "size": 1739,
+   "cover": "/images/covers/gesp-1-2-objective-006.jpg"
+  },
+  {
+   "top": "GESP1~2级客观题知识点大全",
+   "slug": "gesp-1-2-objective",
+   "seq": 7,
+   "rel": "计算机发展史.pdf",
+   "title": "计算机发展史",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-2-objective/007/",
+   "size": 2012,
+   "cover": "/images/covers/gesp-1-2-objective-007.jpg"
+  },
+  {
+   "top": "GESP1~2级客观题知识点大全",
+   "slug": "gesp-1-2-objective",
+   "seq": 8,
+   "rel": "计算机硬件（电脑的身体）.pdf",
+   "title": "计算机硬件（电脑的身体）",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-2-objective/008/",
+   "size": 3112,
+   "cover": "/images/covers/gesp-1-2-objective-008.jpg"
+  },
+  {
+   "top": "GESP1~2级客观题知识点大全",
+   "slug": "gesp-1-2-objective",
+   "seq": 9,
+   "rel": "计算机软件（电脑的灵魂）.pdf",
+   "title": "计算机软件（电脑的灵魂）",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-2-objective/009/",
+   "size": 1701,
+   "cover": "/images/covers/gesp-1-2-objective-009.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 1,
+   "rel": "GESP-1级/2025年6月.pdf",
+   "title": "2025年6月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/001/",
+   "size": 4752,
+   "cover": "/images/covers/gesp-1-6-solutions-001.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 2,
+   "rel": "GESP-1级/2025年9月.pdf",
+   "title": "2025年9月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/002/",
+   "size": 5220,
+   "cover": "/images/covers/gesp-1-6-solutions-002.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 3,
+   "rel": "GESP-1级/2025年12月.pdf",
+   "title": "2025年12月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/003/",
+   "size": 6778,
+   "cover": "/images/covers/gesp-1-6-solutions-003.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 4,
+   "rel": "GESP-1级/2026年3月.pdf",
+   "title": "2026年3月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/004/",
+   "size": 6521,
+   "cover": "/images/covers/gesp-1-6-solutions-004.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 5,
+   "rel": "GESP-1级/2026年6月.pdf",
+   "title": "2026年6月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/005/",
+   "size": 685,
+   "cover": "/images/covers/gesp-1-6-solutions-005.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 6,
+   "rel": "GESP-2级/2025年6月.pdf",
+   "title": "2025年6月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/006/",
+   "size": 5102,
+   "cover": "/images/covers/gesp-1-6-solutions-006.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 7,
+   "rel": "GESP-2级/2025年9月.pdf",
+   "title": "2025年9月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/007/",
+   "size": 6126,
+   "cover": "/images/covers/gesp-1-6-solutions-007.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 8,
+   "rel": "GESP-2级/2025年12月.pdf",
+   "title": "2025年12月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/008/",
+   "size": 6457,
+   "cover": "/images/covers/gesp-1-6-solutions-008.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 9,
+   "rel": "GESP-2级/2026年3月.pdf",
+   "title": "2026年3月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/009/",
+   "size": 5451,
+   "cover": "/images/covers/gesp-1-6-solutions-009.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 10,
+   "rel": "GESP-2级/2026年6月.pdf",
+   "title": "2026年6月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/010/",
+   "size": 5399,
+   "cover": "/images/covers/gesp-1-6-solutions-010.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 11,
+   "rel": "GESP-3级/2025年6月.pdf",
+   "title": "2025年6月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/011/",
+   "size": 6720,
+   "cover": "/images/covers/gesp-1-6-solutions-011.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 12,
+   "rel": "GESP-3级/2025年9月.pdf",
+   "title": "2025年9月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/012/",
+   "size": 10272,
+   "cover": "/images/covers/gesp-1-6-solutions-012.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 13,
+   "rel": "GESP-3级/2025年12月.pdf",
+   "title": "2025年12月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/013/",
+   "size": 7259,
+   "cover": "/images/covers/gesp-1-6-solutions-013.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 14,
+   "rel": "GESP-3级/2026年3月.pdf",
+   "title": "2026年3月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/014/",
+   "size": 6240,
+   "cover": "/images/covers/gesp-1-6-solutions-014.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 15,
+   "rel": "GESP-3级/2026年6月.pdf",
+   "title": "2026年6月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/015/",
+   "size": 6189,
+   "cover": "/images/covers/gesp-1-6-solutions-015.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 16,
+   "rel": "GESP-4级/2025年6月.pdf",
+   "title": "2025年6月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/016/",
+   "size": 9343,
+   "cover": "/images/covers/gesp-1-6-solutions-016.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 17,
+   "rel": "GESP-4级/2025年9月.pdf",
+   "title": "2025年9月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/017/",
+   "size": 6573,
+   "cover": "/images/covers/gesp-1-6-solutions-017.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 18,
+   "rel": "GESP-4级/2025年12月.pdf",
+   "title": "2025年12月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/018/",
+   "size": 6638,
+   "cover": "/images/covers/gesp-1-6-solutions-018.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 19,
+   "rel": "GESP-4级/2026年3月.pdf",
+   "title": "2026年3月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/019/",
+   "size": 6395,
+   "cover": "/images/covers/gesp-1-6-solutions-019.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 20,
+   "rel": "GESP-4级/2026年6月.pdf",
+   "title": "2026年6月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/020/",
+   "size": 7898,
+   "cover": "/images/covers/gesp-1-6-solutions-020.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 21,
+   "rel": "GESP-5级/2025年6月.pdf",
+   "title": "2025年6月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/021/",
+   "size": 9394,
+   "cover": "/images/covers/gesp-1-6-solutions-021.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 22,
+   "rel": "GESP-5级/2025年9月.pdf",
+   "title": "2025年9月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/022/",
+   "size": 7177,
+   "cover": "/images/covers/gesp-1-6-solutions-022.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 23,
+   "rel": "GESP-5级/2025年12月.pdf",
+   "title": "2025年12月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/023/",
+   "size": 8360,
+   "cover": "/images/covers/gesp-1-6-solutions-023.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 24,
+   "rel": "GESP-5级/2026年3月.pdf",
+   "title": "2026年3月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/024/",
+   "size": 5077,
+   "cover": "/images/covers/gesp-1-6-solutions-024.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 25,
+   "rel": "GESP-5级/2026年6月.pdf",
+   "title": "2026年6月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/025/",
+   "size": 5425,
+   "cover": "/images/covers/gesp-1-6-solutions-025.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 26,
+   "rel": "GESP-6级/2025年6月.pdf",
+   "title": "2025年6月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/026/",
+   "size": 9381,
+   "cover": "/images/covers/gesp-1-6-solutions-026.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 27,
+   "rel": "GESP-6级/2025年9月.pdf",
+   "title": "2025年9月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/027/",
+   "size": 8870,
+   "cover": "/images/covers/gesp-1-6-solutions-027.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 28,
+   "rel": "GESP-6级/2025年12月.pdf",
+   "title": "2025年12月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/028/",
+   "size": 7045,
+   "cover": "/images/covers/gesp-1-6-solutions-028.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 29,
+   "rel": "GESP-6级/2026年3月.pdf",
+   "title": "2026年3月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/029/",
+   "size": 9428,
+   "cover": "/images/covers/gesp-1-6-solutions-029.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题真题解析",
+   "slug": "gesp-1-6-solutions",
+   "seq": 30,
+   "rel": "GESP-6级/2026年6月.pdf",
+   "title": "2026年6月",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题真题解析"
+   ],
+   "permalink": "/course/gesp-1-6-solutions/030/",
+   "size": 8092,
+   "cover": "/images/covers/gesp-1-6-solutions-030.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 1,
+   "rel": "GESP-1级/编程题知识点整理.pdf",
+   "title": "编程题知识点整理",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/001/",
+   "size": 9912,
+   "cover": "/images/covers/gesp-1-6-knowledge-001.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 2,
+   "rel": "GESP-2级/（1）数据类型转换.pdf",
+   "title": "（1）数据类型转换",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/002/",
+   "size": 8094,
+   "cover": "/images/covers/gesp-1-6-knowledge-002.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 3,
+   "rel": "GESP-2级/（2）多层分支-循环结构.pdf",
+   "title": "（2）多层分支-循环结构",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/003/",
+   "size": 8749,
+   "cover": "/images/covers/gesp-1-6-knowledge-003.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 4,
+   "rel": "GESP-2级/（3）常用数学函数.pdf",
+   "title": "（3）常用数学函数",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/004/",
+   "size": 7818,
+   "cover": "/images/covers/gesp-1-6-knowledge-004.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 5,
+   "rel": "GESP-3级/（1）原反补码.pdf",
+   "title": "（1）原反补码",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/005/",
+   "size": 10438,
+   "cover": "/images/covers/gesp-1-6-knowledge-005.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 6,
+   "rel": "GESP-3级/（2）进制转换.pdf",
+   "title": "（2）进制转换",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/006/",
+   "size": 10275,
+   "cover": "/images/covers/gesp-1-6-knowledge-006.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 7,
+   "rel": "GESP-3级/（3）位运算.pdf",
+   "title": "（3）位运算",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/007/",
+   "size": 7980,
+   "cover": "/images/covers/gesp-1-6-knowledge-007.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 8,
+   "rel": "GESP-3级/（4）字符串基本操作.pdf",
+   "title": "（4）字符串基本操作",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/008/",
+   "size": 13110,
+   "cover": "/images/covers/gesp-1-6-knowledge-008.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 9,
+   "rel": "GESP-3级/（5）枚举、模拟.pdf",
+   "title": "（5）枚举、模拟",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/009/",
+   "size": 11507,
+   "cover": "/images/covers/gesp-1-6-knowledge-009.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 10,
+   "rel": "GESP-4级/GESP四级题目分类整理与题解.pdf",
+   "title": "GESP四级题目分类整理与题解",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/010/",
+   "size": 51150,
+   "cover": "/images/covers/gesp-1-6-knowledge-010.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 11,
+   "rel": "GESP-4级/文件读写和重定向 + 异常处理机制（try-catch）.pdf",
+   "title": "文件读写和重定向 + 异常处理机制（try-catch）",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/011/",
+   "size": 15827,
+   "cover": "/images/covers/gesp-1-6-knowledge-011.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 12,
+   "rel": "GESP-4级/（1）STL库的简单应用.pdf",
+   "title": "（1）STL库的简单应用",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/012/",
+   "size": 1002,
+   "cover": "/images/covers/gesp-1-6-knowledge-012.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 13,
+   "rel": "GESP-4级/（2）Sort 结构体自定义排序.pdf",
+   "title": "（2）Sort 结构体自定义排序",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/013/",
+   "size": 14866,
+   "cover": "/images/covers/gesp-1-6-knowledge-013.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 14,
+   "rel": "GESP-4级/（3）二维数组与矩阵.pdf",
+   "title": "（3）二维数组与矩阵",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/014/",
+   "size": 7585,
+   "cover": "/images/covers/gesp-1-6-knowledge-014.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 15,
+   "rel": "GESP-4级/（4）双指针算法.pdf",
+   "title": "（4）双指针算法",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/015/",
+   "size": 8045,
+   "cover": "/images/covers/gesp-1-6-knowledge-015.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 16,
+   "rel": "GESP-4级/（5）简单排序算法.pdf",
+   "title": "（5）简单排序算法",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/016/",
+   "size": 12478,
+   "cover": "/images/covers/gesp-1-6-knowledge-016.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 17,
+   "rel": "GESP-4级/（6）递推算法.pdf",
+   "title": "（6）递推算法",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/017/",
+   "size": 9687,
+   "cover": "/images/covers/gesp-1-6-knowledge-017.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 18,
+   "rel": "GESP-4级/（7）贪心算法.pdf",
+   "title": "（7）贪心算法",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/018/",
+   "size": 13645,
+   "cover": "/images/covers/gesp-1-6-knowledge-018.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 19,
+   "rel": "GESP-5级/GESP五级题目分类整理与题解.pdf",
+   "title": "GESP五级题目分类整理与题解",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/019/",
+   "size": 45623,
+   "cover": "/images/covers/gesp-1-6-knowledge-019.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 20,
+   "rel": "GESP-5级/（1）质数.pdf",
+   "title": "（1）质数",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/020/",
+   "size": 1023,
+   "cover": "/images/covers/gesp-1-6-knowledge-020.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 21,
+   "rel": "GESP-5级/（2）约数.pdf",
+   "title": "（2）约数",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/021/",
+   "size": 697,
+   "cover": "/images/covers/gesp-1-6-knowledge-021.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 22,
+   "rel": "GESP-5级/（3）高精度.pdf",
+   "title": "（3）高精度",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/022/",
+   "size": 12448,
+   "cover": "/images/covers/gesp-1-6-knowledge-022.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 23,
+   "rel": "GESP-5级/（4）整数、小数二分、二分答案.pdf",
+   "title": "（4）整数、小数二分、二分答案",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/023/",
+   "size": 1047,
+   "cover": "/images/covers/gesp-1-6-knowledge-023.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 24,
+   "rel": "GESP-5级/（5）递归.pdf",
+   "title": "（5）递归",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/024/",
+   "size": 892,
+   "cover": "/images/covers/gesp-1-6-knowledge-024.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 25,
+   "rel": "GESP-5级/（6）分治排序算法.pdf",
+   "title": "（6）分治排序算法",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/025/",
+   "size": 863,
+   "cover": "/images/covers/gesp-1-6-knowledge-025.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 26,
+   "rel": "GESP-5级/（7）贪心.pdf",
+   "title": "（7）贪心",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/026/",
+   "size": 1089,
+   "cover": "/images/covers/gesp-1-6-knowledge-026.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 27,
+   "rel": "GESP-5级/（8）时间复杂度.pdf",
+   "title": "（8）时间复杂度",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/027/",
+   "size": 919,
+   "cover": "/images/covers/gesp-1-6-knowledge-027.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 28,
+   "rel": "GESP-6级/GESP 六级题目分类整理与题解.pdf",
+   "title": "GESP 六级题目分类整理与题解",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/028/",
+   "size": 52219,
+   "cover": "/images/covers/gesp-1-6-knowledge-028.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 29,
+   "rel": "GESP-6级/（1）栈、队列.pdf",
+   "title": "（1）栈、队列",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/029/",
+   "size": 13294,
+   "cover": "/images/covers/gesp-1-6-knowledge-029.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 30,
+   "rel": "GESP-6级/（2）树的定义、存储和遍历.pdf",
+   "title": "（2）树的定义、存储和遍历",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/030/",
+   "size": 21639,
+   "cover": "/images/covers/gesp-1-6-knowledge-030.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 31,
+   "rel": "GESP-6级/（3）DFS（深度优先搜索）.pdf",
+   "title": "（3）DFS（深度优先搜索）",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/031/",
+   "size": 23522,
+   "cover": "/images/covers/gesp-1-6-knowledge-031.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 32,
+   "rel": "GESP-6级/（4）BFS（广度优先算法）.pdf",
+   "title": "（4）BFS（广度优先算法）",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/032/",
+   "size": 18631,
+   "cover": "/images/covers/gesp-1-6-knowledge-032.jpg"
+  },
+  {
+   "top": "GESP1~6级编程题知识点大全",
+   "slug": "gesp-1-6-knowledge",
+   "seq": 33,
+   "rel": "GESP-6级/（5）动态规划（DP）.pdf",
+   "title": "（5）动态规划（DP）",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "编程题知识点"
+   ],
+   "permalink": "/course/gesp-1-6-knowledge/033/",
+   "size": 18839,
+   "cover": "/images/covers/gesp-1-6-knowledge-033.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 1,
+   "rel": "GESP-1级/【GESP】C++一级练习题答案及解析（判断题）.pdf",
+   "title": "【GESP】C++一级练习题答案及解析（判断题）",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/001/",
+   "size": 11666,
+   "cover": "/images/covers/gesp-1-8-objective-001.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 2,
+   "rel": "GESP-1级/【GESP】C++一级练习题答案及解析（单选题）.pdf",
+   "title": "【GESP】C++一级练习题答案及解析（单选题）",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/002/",
+   "size": 23045,
+   "cover": "/images/covers/gesp-1-8-objective-002.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 3,
+   "rel": "GESP-1级/【GESP】C++一级练习题（判断题）.pdf",
+   "title": "【GESP】C++一级练习题（判断题）",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/003/",
+   "size": 4058,
+   "cover": "/images/covers/gesp-1-8-objective-003.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 4,
+   "rel": "GESP-1级/【GESP】C++一级练习题（单选题）.pdf",
+   "title": "【GESP】C++一级练习题（单选题）",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/004/",
+   "size": 7774,
+   "cover": "/images/covers/gesp-1-8-objective-004.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 5,
+   "rel": "GESP-1级/【GESP】C++一级考试大纲知识点梳理计算机基础和操作系统.pdf",
+   "title": "【GESP】C++一级考试大纲知识点梳理计算机基础和操作系统",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/005/",
+   "size": 6871,
+   "cover": "/images/covers/gesp-1-8-objective-005.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 6,
+   "rel": "GESP-2级/【GESP】C++二级考试大纲知识点梳理（1）计算机存储的基本概念及分类.pdf",
+   "title": "【GESP】C++二级考试大纲知识点梳理（1）计算机存储的基本概念及分类",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/006/",
+   "size": 11087,
+   "cover": "/images/covers/gesp-1-8-objective-006.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 7,
+   "rel": "GESP-2级/【GESP】C++二级考试大纲知识点梳理（2）计算机网络的基本概念及分类.pdf",
+   "title": "【GESP】C++二级考试大纲知识点梳理（2）计算机网络的基本概念及分类",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/007/",
+   "size": 23704,
+   "cover": "/images/covers/gesp-1-8-objective-007.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 8,
+   "rel": "GESP-2级/【GESP】C++二级考试大纲知识点梳理（3）计算机程序设计语言相关知识.pdf",
+   "title": "【GESP】C++二级考试大纲知识点梳理（3）计算机程序设计语言相关知识",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/008/",
+   "size": 10307,
+   "cover": "/images/covers/gesp-1-8-objective-008.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 9,
+   "rel": "GESP-2级/【GESP】C++二级考试大纲知识点梳理（4）流程图.pdf",
+   "title": "【GESP】C++二级考试大纲知识点梳理（4）流程图",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/009/",
+   "size": 6270,
+   "cover": "/images/covers/gesp-1-8-objective-009.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 10,
+   "rel": "GESP-3级/【GESP】C++三级考试大纲知识点梳理 (7) (8) 枚举算法、模拟算法.pdf",
+   "title": "【GESP】C++三级考试大纲知识点梳理 (7) (8) 枚举算法、模拟算法",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/010/",
+   "size": 6603,
+   "cover": "/images/covers/gesp-1-8-objective-010.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 11,
+   "rel": "GESP-3级/【GESP】C++三级考试大纲知识点梳理（1）二进制数据编码.pdf",
+   "title": "【GESP】C++三级考试大纲知识点梳理（1）二进制数据编码",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/011/",
+   "size": 8110,
+   "cover": "/images/covers/gesp-1-8-objective-011.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 12,
+   "rel": "GESP-3级/【GESP】C++三级考试大纲知识点梳理（2）数据的进制转换.pdf",
+   "title": "【GESP】C++三级考试大纲知识点梳理（2）数据的进制转换",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/012/",
+   "size": 5985,
+   "cover": "/images/covers/gesp-1-8-objective-012.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 13,
+   "rel": "GESP-3级/【GESP】C++三级考试大纲知识点梳理（3）位运算.pdf",
+   "title": "【GESP】C++三级考试大纲知识点梳理（3）位运算",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/013/",
+   "size": 11525,
+   "cover": "/images/covers/gesp-1-8-objective-013.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 14,
+   "rel": "GESP-3级/【GESP】C++三级考试大纲知识点梳理（4）算法.pdf",
+   "title": "【GESP】C++三级考试大纲知识点梳理（4）算法",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/014/",
+   "size": 6402,
+   "cover": "/images/covers/gesp-1-8-objective-014.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 15,
+   "rel": "GESP-3级/【GESP】C++三级考试大纲知识点梳理（5）一维数组.pdf",
+   "title": "【GESP】C++三级考试大纲知识点梳理（5）一维数组",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/015/",
+   "size": 5504,
+   "cover": "/images/covers/gesp-1-8-objective-015.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 16,
+   "rel": "GESP-3级/【GESP】C++三级考试大纲知识点梳理（6）字符串.pdf",
+   "title": "【GESP】C++三级考试大纲知识点梳理（6）字符串",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/016/",
+   "size": 5860,
+   "cover": "/images/covers/gesp-1-8-objective-016.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 17,
+   "rel": "GESP-4级/【GESP】C++四级考试大纲知识点梳理（1）指针.pdf",
+   "title": "【GESP】C++四级考试大纲知识点梳理（1）指针",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/017/",
+   "size": 13450,
+   "cover": "/images/covers/gesp-1-8-objective-017.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 18,
+   "rel": "GESP-4级/【GESP】C++四级考试大纲知识点梳理（2）结构体和二维数组.pdf",
+   "title": "【GESP】C++四级考试大纲知识点梳理（2）结构体和二维数组",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/018/",
+   "size": 29409,
+   "cover": "/images/covers/gesp-1-8-objective-018.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 19,
+   "rel": "GESP-4级/【GESP】C++四级考试大纲知识点梳理（3）模块化和函数.pdf",
+   "title": "【GESP】C++四级考试大纲知识点梳理（3）模块化和函数",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/019/",
+   "size": 6612,
+   "cover": "/images/covers/gesp-1-8-objective-019.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 20,
+   "rel": "GESP-4级/【GESP】C++四级考试大纲知识点梳理（4）变量和作用域.pdf",
+   "title": "【GESP】C++四级考试大纲知识点梳理（4）变量和作用域",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/020/",
+   "size": 8749,
+   "cover": "/images/covers/gesp-1-8-objective-020.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 21,
+   "rel": "GESP-4级/【GESP】C++四级考试大纲知识点梳理（5）值传递.pdf",
+   "title": "【GESP】C++四级考试大纲知识点梳理（5）值传递",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/021/",
+   "size": 5841,
+   "cover": "/images/covers/gesp-1-8-objective-021.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 22,
+   "rel": "GESP-4级/【GESP】C++四级考试大纲知识点梳理（6）递推算法.pdf",
+   "title": "【GESP】C++四级考试大纲知识点梳理（6）递推算法",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/022/",
+   "size": 5456,
+   "cover": "/images/covers/gesp-1-8-objective-022.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 23,
+   "rel": "GESP-4级/【GESP】C++四级考试大纲知识点梳理（7）排序算法基本概念.pdf",
+   "title": "【GESP】C++四级考试大纲知识点梳理（7）排序算法基本概念",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/023/",
+   "size": 7088,
+   "cover": "/images/covers/gesp-1-8-objective-023.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 24,
+   "rel": "GESP-4级/【GESP】C++四级考试大纲知识点梳理（8）冒泡、插入、选择排序.pdf",
+   "title": "【GESP】C++四级考试大纲知识点梳理（8）冒泡、插入、选择排序",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/024/",
+   "size": 14210,
+   "cover": "/images/covers/gesp-1-8-objective-024.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 25,
+   "rel": "GESP-4级/【GESP】C++四级考试大纲知识点梳理（9）简单算法复杂度的估算.pdf",
+   "title": "【GESP】C++四级考试大纲知识点梳理（9）简单算法复杂度的估算",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/025/",
+   "size": 9483,
+   "cover": "/images/covers/gesp-1-8-objective-025.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 26,
+   "rel": "GESP-4级/【GESP】C++四级考试大纲知识点梳理（10）文件读写和重定向.pdf",
+   "title": "【GESP】C++四级考试大纲知识点梳理（10）文件读写和重定向",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/026/",
+   "size": 13208,
+   "cover": "/images/covers/gesp-1-8-objective-026.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 27,
+   "rel": "GESP-4级/【GESP】C++四级考试大纲知识点梳理（11）异常处理机制.pdf",
+   "title": "【GESP】C++四级考试大纲知识点梳理（11）异常处理机制",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/027/",
+   "size": 9767,
+   "cover": "/images/covers/gesp-1-8-objective-027.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 28,
+   "rel": "GESP-5级/【GESP】C++五级考试大纲知识点梳理（1）初等数论.pdf",
+   "title": "【GESP】C++五级考试大纲知识点梳理（1）初等数论",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/028/",
+   "size": 8058,
+   "cover": "/images/covers/gesp-1-8-objective-028.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 29,
+   "rel": "GESP-5级/【GESP】C++五级考试大纲知识点梳理（2）模拟高精度计算.pdf",
+   "title": "【GESP】C++五级考试大纲知识点梳理（2）模拟高精度计算",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/029/",
+   "size": 23065,
+   "cover": "/images/covers/gesp-1-8-objective-029.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 30,
+   "rel": "GESP-5级/【GESP】C++五级考试大纲知识点梳理（3-1）链表-单链表.pdf",
+   "title": "【GESP】C++五级考试大纲知识点梳理（3-1）链表-单链表",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/030/",
+   "size": 14011,
+   "cover": "/images/covers/gesp-1-8-objective-030.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 31,
+   "rel": "GESP-5级/【GESP】C++五级考试大纲知识点梳理（3-2）链表-双向链表.pdf",
+   "title": "【GESP】C++五级考试大纲知识点梳理（3-2）链表-双向链表",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/031/",
+   "size": 15829,
+   "cover": "/images/covers/gesp-1-8-objective-031.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 32,
+   "rel": "GESP-5级/【GESP】C++五级考试大纲知识点梳理（3-3）链表-单向循环链表.pdf",
+   "title": "【GESP】C++五级考试大纲知识点梳理（3-3）链表-单向循环链表",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/032/",
+   "size": 15165,
+   "cover": "/images/covers/gesp-1-8-objective-032.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 33,
+   "rel": "GESP-5级/【GESP】C++五级考试大纲知识点梳理（3-4）链表-双向循环链表.pdf",
+   "title": "【GESP】C++五级考试大纲知识点梳理（3-4）链表-双向循环链表",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/033/",
+   "size": 1686,
+   "cover": "/images/covers/gesp-1-8-objective-033.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 34,
+   "rel": "GESP-5级/【GESP】C++五级考试大纲知识点梳理（4）辗转相除法、素数表和唯一分解定理.pdf",
+   "title": "【GESP】C++五级考试大纲知识点梳理（4）辗转相除法、素数表和唯一分解定理",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/034/",
+   "size": 14918,
+   "cover": "/images/covers/gesp-1-8-objective-034.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 35,
+   "rel": "GESP-5级/【GESP】C++五级考试大纲知识点梳理（5）算法复杂度估算（多项式、对数）.pdf",
+   "title": "【GESP】C++五级考试大纲知识点梳理（5）算法复杂度估算（多项式、对数）",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/035/",
+   "size": 5468,
+   "cover": "/images/covers/gesp-1-8-objective-035.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 36,
+   "rel": "GESP-5级/【GESP】C++五级考试大纲知识点梳理（6）二分查找和二分答案.pdf",
+   "title": "【GESP】C++五级考试大纲知识点梳理（6）二分查找和二分答案",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/036/",
+   "size": 10624,
+   "cover": "/images/covers/gesp-1-8-objective-036.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 37,
+   "rel": "GESP-6级/【GESP】C++六级考试大纲知识点梳理（1）树的概念与遍历.pdf",
+   "title": "【GESP】C++六级考试大纲知识点梳理（1）树的概念与遍历",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/037/",
+   "size": 12418,
+   "cover": "/images/covers/gesp-1-8-objective-037.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 38,
+   "rel": "GESP-6级/【GESP】C++六级考试大纲知识点梳理（2）哈夫曼树、完全二叉树与二叉排序树.pdf",
+   "title": "【GESP】C++六级考试大纲知识点梳理（2）哈夫曼树、完全二叉树与二叉排序树",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/038/",
+   "size": 10337,
+   "cover": "/images/covers/gesp-1-8-objective-038.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 39,
+   "rel": "GESP-6级/【GESP】C++六级考试大纲知识点梳理（3）哈夫曼编码与格雷码.pdf",
+   "title": "【GESP】C++六级考试大纲知识点梳理（3）哈夫曼编码与格雷码",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/039/",
+   "size": 13970,
+   "cover": "/images/covers/gesp-1-8-objective-039.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 40,
+   "rel": "GESP-6级/【GESP】C++六级考试大纲知识点梳理（4）搜索算法.pdf",
+   "title": "【GESP】C++六级考试大纲知识点梳理（4）搜索算法",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/040/",
+   "size": 10354,
+   "cover": "/images/covers/gesp-1-8-objective-040.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 41,
+   "rel": "GESP-6级/【GESP】C++六级考试大纲知识点梳理（5）动态规划与背包问题.pdf",
+   "title": "【GESP】C++六级考试大纲知识点梳理（5）动态规划与背包问题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/041/",
+   "size": 12163,
+   "cover": "/images/covers/gesp-1-8-objective-041.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 42,
+   "rel": "GESP-6级/【GESP】C++六级考试大纲知识点梳理（6）面向对象编程(OOP)基础.pdf",
+   "title": "【GESP】C++六级考试大纲知识点梳理（6）面向对象编程(OOP)基础",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/042/",
+   "size": 16189,
+   "cover": "/images/covers/gesp-1-8-objective-042.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 43,
+   "rel": "GESP-6级/【GESP】C++六级考试大纲知识点梳理（7）栈与队列.pdf",
+   "title": "【GESP】C++六级考试大纲知识点梳理（7）栈与队列",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/043/",
+   "size": 12741,
+   "cover": "/images/covers/gesp-1-8-objective-043.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 44,
+   "rel": "GESP-7级/【GESP】C++七级考试大纲知识点梳理（1）数学库常用函数.pdf",
+   "title": "【GESP】C++七级考试大纲知识点梳理（1）数学库常用函数",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/044/",
+   "size": 6210,
+   "cover": "/images/covers/gesp-1-8-objective-044.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 45,
+   "rel": "GESP-7级/【GESP】C++七级考试大纲知识点梳理（2）复杂动态规划.pdf",
+   "title": "【GESP】C++七级考试大纲知识点梳理（2）复杂动态规划",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/045/",
+   "size": 12857,
+   "cover": "/images/covers/gesp-1-8-objective-045.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 46,
+   "rel": "GESP-7级/【GESP】C++七级考试大纲知识点梳理（3）图论基础与遍历算法.pdf",
+   "title": "【GESP】C++七级考试大纲知识点梳理（3）图论基础与遍历算法",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/046/",
+   "size": 10673,
+   "cover": "/images/covers/gesp-1-8-objective-046.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 47,
+   "rel": "GESP-7级/【GESP】C++七级考试大纲知识点梳理（4）哈希表：概念、实现与应用.pdf",
+   "title": "【GESP】C++七级考试大纲知识点梳理（4）哈希表：概念、实现与应用",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/047/",
+   "size": 9752,
+   "cover": "/images/covers/gesp-1-8-objective-047.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 48,
+   "rel": "GESP-8级/【GESP】C++八级考试大纲知识点梳理（1）计数原理：加法与乘法.pdf",
+   "title": "【GESP】C++八级考试大纲知识点梳理（1）计数原理：加法与乘法",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/048/",
+   "size": 7330,
+   "cover": "/images/covers/gesp-1-8-objective-048.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 49,
+   "rel": "GESP-8级/【GESP】C++八级考试大纲知识点梳理（2）排列与组合.pdf",
+   "title": "【GESP】C++八级考试大纲知识点梳理（2）排列与组合",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/049/",
+   "size": 9327,
+   "cover": "/images/covers/gesp-1-8-objective-049.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 50,
+   "rel": "GESP-8级/【GESP】C++八级考试大纲知识点梳理（3）杨辉三角与组合数.pdf",
+   "title": "【GESP】C++八级考试大纲知识点梳理（3）杨辉三角与组合数",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/050/",
+   "size": 12628,
+   "cover": "/images/covers/gesp-1-8-objective-050.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 51,
+   "rel": "GESP-8级/【GESP】C++八级考试大纲知识点梳理（4）倍增法.pdf",
+   "title": "【GESP】C++八级考试大纲知识点梳理（4）倍增法",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/051/",
+   "size": 6544,
+   "cover": "/images/covers/gesp-1-8-objective-051.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 52,
+   "rel": "GESP-8级/【GESP】C++八级考试大纲知识点梳理（5）代数与平面几何.pdf",
+   "title": "【GESP】C++八级考试大纲知识点梳理（5）代数与平面几何",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/052/",
+   "size": 6181,
+   "cover": "/images/covers/gesp-1-8-objective-052.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 53,
+   "rel": "GESP-8级/【GESP】C++八级考试大纲知识点梳理（6）图论算法：最小生成树与最短路.pdf",
+   "title": "【GESP】C++八级考试大纲知识点梳理（6）图论算法：最小生成树与最短路",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/053/",
+   "size": 18033,
+   "cover": "/images/covers/gesp-1-8-objective-053.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 54,
+   "rel": "GESP-8级/【GESP】C++八级考试大纲知识点梳理（7）算法的时间和空间效率分析.pdf",
+   "title": "【GESP】C++八级考试大纲知识点梳理（7）算法的时间和空间效率分析",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/054/",
+   "size": 16509,
+   "cover": "/images/covers/gesp-1-8-objective-054.jpg"
+  },
+  {
+   "top": "GESP1~8级客观题知识点大全",
+   "slug": "gesp-1-8-objective",
+   "seq": 55,
+   "rel": "GESP-8级/【GESP】C++八级考试大纲知识点梳理（8）算法优化技巧.pdf",
+   "title": "【GESP】C++八级考试大纲知识点梳理（8）算法优化技巧",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "客观题知识点"
+   ],
+   "permalink": "/course/gesp-1-8-objective/055/",
+   "size": 10274,
+   "cover": "/images/covers/gesp-1-8-objective-055.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 1,
+   "rel": "GESP-1级真题/GESP 2023年3月认证 C++ 1级真题.pdf",
+   "title": "GESP 2023年3月认证 C++ 1级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/001/",
+   "size": 6153,
+   "cover": "/images/covers/gesp-past-papers-001.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 2,
+   "rel": "GESP-1级真题/GESP 2023年6月认证 C++ 1级真题.pdf",
+   "title": "GESP 2023年6月认证 C++ 1级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/002/",
+   "size": 5745,
+   "cover": "/images/covers/gesp-past-papers-002.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 3,
+   "rel": "GESP-1级真题/GESP 2023年9月认证 C++ 1级真题.pdf",
+   "title": "GESP 2023年9月认证 C++ 1级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/003/",
+   "size": 6793,
+   "cover": "/images/covers/gesp-past-papers-003.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 4,
+   "rel": "GESP-1级真题/GESP 2023年12月认证 C++ 1级真题.pdf",
+   "title": "GESP 2023年12月认证 C++ 1级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/004/",
+   "size": 6690,
+   "cover": "/images/covers/gesp-past-papers-004.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 5,
+   "rel": "GESP-1级真题/GESP 2024年3月认证 C++ 1级真题.pdf",
+   "title": "GESP 2024年3月认证 C++ 1级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/005/",
+   "size": 6760,
+   "cover": "/images/covers/gesp-past-papers-005.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 6,
+   "rel": "GESP-1级真题/GESP 2024年6月认证 C++ 1级真题.pdf",
+   "title": "GESP 2024年6月认证 C++ 1级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/006/",
+   "size": 7756,
+   "cover": "/images/covers/gesp-past-papers-006.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 7,
+   "rel": "GESP-1级真题/GESP 2024年9月认证 C++ 1级真题.pdf",
+   "title": "GESP 2024年9月认证 C++ 1级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/007/",
+   "size": 8734,
+   "cover": "/images/covers/gesp-past-papers-007.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 8,
+   "rel": "GESP-1级真题/GESP 2024年12月认证 C++ 1级真题.pdf",
+   "title": "GESP 2024年12月认证 C++ 1级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/008/",
+   "size": 8406,
+   "cover": "/images/covers/gesp-past-papers-008.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 9,
+   "rel": "GESP-1级真题/GESP 2025年3月认证 C++ 1级试题.pdf",
+   "title": "GESP 2025年3月认证 C++ 1级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/009/",
+   "size": 7896,
+   "cover": "/images/covers/gesp-past-papers-009.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 10,
+   "rel": "GESP-1级真题/GESP 2025年6月认证 C++ 1级试题.pdf",
+   "title": "GESP 2025年6月认证 C++ 1级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/010/",
+   "size": 8385,
+   "cover": "/images/covers/gesp-past-papers-010.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 11,
+   "rel": "GESP-1级真题/GESP 2025年9月认证 C++ 1级试题.pdf",
+   "title": "GESP 2025年9月认证 C++ 1级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/011/",
+   "size": 10243,
+   "cover": "/images/covers/gesp-past-papers-011.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 12,
+   "rel": "GESP-1级真题/GESP 2025年12月认证 C++ 1级试题.pdf",
+   "title": "GESP 2025年12月认证 C++ 1级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/012/",
+   "size": 12275,
+   "cover": "/images/covers/gesp-past-papers-012.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 13,
+   "rel": "GESP-1级真题/GESP 2026年3月认证 C++ 1级试题.pdf",
+   "title": "GESP 2026年3月认证 C++ 1级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/013/",
+   "size": 12488,
+   "cover": "/images/covers/gesp-past-papers-013.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 14,
+   "rel": "GESP-2级真题/GESP 2023年3月认证 C++ 2级真题.pdf",
+   "title": "GESP 2023年3月认证 C++ 2级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/014/",
+   "size": 6922,
+   "cover": "/images/covers/gesp-past-papers-014.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 15,
+   "rel": "GESP-2级真题/GESP 2023年6月认证 C++ 2级真题.pdf",
+   "title": "GESP 2023年6月认证 C++ 2级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/015/",
+   "size": 8037,
+   "cover": "/images/covers/gesp-past-papers-015.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 16,
+   "rel": "GESP-2级真题/GESP 2023年9月认证 C++ 2级真题.pdf",
+   "title": "GESP 2023年9月认证 C++ 2级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/016/",
+   "size": 7805,
+   "cover": "/images/covers/gesp-past-papers-016.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 17,
+   "rel": "GESP-2级真题/GESP 2023年12月认证 C++ 2级真题.pdf",
+   "title": "GESP 2023年12月认证 C++ 2级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/017/",
+   "size": 9159,
+   "cover": "/images/covers/gesp-past-papers-017.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 18,
+   "rel": "GESP-2级真题/GESP 2024年3月认证 C++ 2级真题.pdf",
+   "title": "GESP 2024年3月认证 C++ 2级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/018/",
+   "size": 9092,
+   "cover": "/images/covers/gesp-past-papers-018.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 19,
+   "rel": "GESP-2级真题/GESP 2024年6月认证 C++ 2级真题.pdf",
+   "title": "GESP 2024年6月认证 C++ 2级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/019/",
+   "size": 9392,
+   "cover": "/images/covers/gesp-past-papers-019.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 20,
+   "rel": "GESP-2级真题/GESP 2024年9月认证 C++ 2级真题.pdf",
+   "title": "GESP 2024年9月认证 C++ 2级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/020/",
+   "size": 9065,
+   "cover": "/images/covers/gesp-past-papers-020.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 21,
+   "rel": "GESP-2级真题/GESP 2024年12月认证 C++ 2级真题.pdf",
+   "title": "GESP 2024年12月认证 C++ 2级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/021/",
+   "size": 9645,
+   "cover": "/images/covers/gesp-past-papers-021.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 22,
+   "rel": "GESP-2级真题/GESP 2025年3月认证 C++ 2级试题.pdf",
+   "title": "GESP 2025年3月认证 C++ 2级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/022/",
+   "size": 11062,
+   "cover": "/images/covers/gesp-past-papers-022.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 23,
+   "rel": "GESP-2级真题/GESP 2025年6月认证 C++ 2级试题.pdf",
+   "title": "GESP 2025年6月认证 C++ 2级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/023/",
+   "size": 10091,
+   "cover": "/images/covers/gesp-past-papers-023.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 24,
+   "rel": "GESP-2级真题/GESP 2025年9月认证 C++ 2级试题.pdf",
+   "title": "GESP 2025年9月认证 C++ 2级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/024/",
+   "size": 11710,
+   "cover": "/images/covers/gesp-past-papers-024.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 25,
+   "rel": "GESP-2级真题/GESP 2025年12月认证 C++ 2级试题.pdf",
+   "title": "GESP 2025年12月认证 C++ 2级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/025/",
+   "size": 13348,
+   "cover": "/images/covers/gesp-past-papers-025.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 26,
+   "rel": "GESP-2级真题/GESP 2026年3月认证 C++ 2级试题.pdf",
+   "title": "GESP 2026年3月认证 C++ 2级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/026/",
+   "size": 11823,
+   "cover": "/images/covers/gesp-past-papers-026.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 27,
+   "rel": "GESP-3级真题/GESP 2023年6月认证 C++ 3级真题.pdf",
+   "title": "GESP 2023年6月认证 C++ 3级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/027/",
+   "size": 8833,
+   "cover": "/images/covers/gesp-past-papers-027.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 28,
+   "rel": "GESP-3级真题/GESP 2023年9月认证 C++ 3级真题.pdf",
+   "title": "GESP 2023年9月认证 C++ 3级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/028/",
+   "size": 8620,
+   "cover": "/images/covers/gesp-past-papers-028.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 29,
+   "rel": "GESP-3级真题/GESP 2023年12月认证 C++ 3级真题.pdf",
+   "title": "GESP 2023年12月认证 C++ 3级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/029/",
+   "size": 9400,
+   "cover": "/images/covers/gesp-past-papers-029.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 30,
+   "rel": "GESP-3级真题/GESP 2024年3月认证 C++ 3级真题.pdf",
+   "title": "GESP 2024年3月认证 C++ 3级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/030/",
+   "size": 7880,
+   "cover": "/images/covers/gesp-past-papers-030.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 31,
+   "rel": "GESP-3级真题/GESP 2024年6月认证 C++ 3级真题.pdf",
+   "title": "GESP 2024年6月认证 C++ 3级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/031/",
+   "size": 10315,
+   "cover": "/images/covers/gesp-past-papers-031.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 32,
+   "rel": "GESP-3级真题/GESP 2024年9月认证 C++ 3级真题.pdf",
+   "title": "GESP 2024年9月认证 C++ 3级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/032/",
+   "size": 7645,
+   "cover": "/images/covers/gesp-past-papers-032.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 33,
+   "rel": "GESP-3级真题/GESP 2024年12月认证 C++ 3级真题.pdf",
+   "title": "GESP 2024年12月认证 C++ 3级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/033/",
+   "size": 10023,
+   "cover": "/images/covers/gesp-past-papers-033.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 34,
+   "rel": "GESP-3级真题/GESP 2025年3月认证 C++ 3级试题.pdf",
+   "title": "GESP 2025年3月认证 C++ 3级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/034/",
+   "size": 10356,
+   "cover": "/images/covers/gesp-past-papers-034.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 35,
+   "rel": "GESP-3级真题/GESP 2025年6月认证 C++ 3级试题.pdf",
+   "title": "GESP 2025年6月认证 C++ 3级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/035/",
+   "size": 6970,
+   "cover": "/images/covers/gesp-past-papers-035.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 36,
+   "rel": "GESP-3级真题/GESP 2025年9月认证 C++ 3级试题.pdf",
+   "title": "GESP 2025年9月认证 C++ 3级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/036/",
+   "size": 9986,
+   "cover": "/images/covers/gesp-past-papers-036.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 37,
+   "rel": "GESP-3级真题/GESP 2025年12月认证 C++ 3级试题.pdf",
+   "title": "GESP 2025年12月认证 C++ 3级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/037/",
+   "size": 10163,
+   "cover": "/images/covers/gesp-past-papers-037.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 38,
+   "rel": "GESP-3级真题/GESP 2026年3月认证 C++ 3级试题.pdf",
+   "title": "GESP 2026年3月认证 C++ 3级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/038/",
+   "size": 9388,
+   "cover": "/images/covers/gesp-past-papers-038.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 39,
+   "rel": "GESP-4级真题/GESP 2023年6月认证 C++ 4级真题.pdf",
+   "title": "GESP 2023年6月认证 C++ 4级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/039/",
+   "size": 11769,
+   "cover": "/images/covers/gesp-past-papers-039.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 40,
+   "rel": "GESP-4级真题/GESP 2023年9月认证 C++ 4级真题.pdf",
+   "title": "GESP 2023年9月认证 C++ 4级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/040/",
+   "size": 10069,
+   "cover": "/images/covers/gesp-past-papers-040.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 41,
+   "rel": "GESP-4级真题/GESP 2023年12月认证 C++ 4级真题.pdf",
+   "title": "GESP 2023年12月认证 C++ 4级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/041/",
+   "size": 10198,
+   "cover": "/images/covers/gesp-past-papers-041.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 42,
+   "rel": "GESP-4级真题/GESP 2024年3月认证 C++ 4级真题.pdf",
+   "title": "GESP 2024年3月认证 C++ 4级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/042/",
+   "size": 8494,
+   "cover": "/images/covers/gesp-past-papers-042.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 43,
+   "rel": "GESP-4级真题/GESP 2024年6月认证 C++ 4级真题.pdf",
+   "title": "GESP 2024年6月认证 C++ 4级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/043/",
+   "size": 8839,
+   "cover": "/images/covers/gesp-past-papers-043.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 44,
+   "rel": "GESP-4级真题/GESP 2024年9月认证 C++ 4级真题.pdf",
+   "title": "GESP 2024年9月认证 C++ 4级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/044/",
+   "size": 10841,
+   "cover": "/images/covers/gesp-past-papers-044.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 45,
+   "rel": "GESP-4级真题/GESP 2024年12月认证 C++ 4级真题.pdf",
+   "title": "GESP 2024年12月认证 C++ 4级真题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/045/",
+   "size": 10972,
+   "cover": "/images/covers/gesp-past-papers-045.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 46,
+   "rel": "GESP-4级真题/GESP 2025年3月认证 C++ 4级试题.pdf",
+   "title": "GESP 2025年3月认证 C++ 4级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/046/",
+   "size": 10528,
+   "cover": "/images/covers/gesp-past-papers-046.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 47,
+   "rel": "GESP-4级真题/GESP 2025年6月认证 C++ 4级试题.pdf",
+   "title": "GESP 2025年6月认证 C++ 4级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/047/",
+   "size": 10955,
+   "cover": "/images/covers/gesp-past-papers-047.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 48,
+   "rel": "GESP-4级真题/GESP 2025年9月认证 C++ 4级试题.pdf",
+   "title": "GESP 2025年9月认证 C++ 4级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/048/",
+   "size": 10566,
+   "cover": "/images/covers/gesp-past-papers-048.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 49,
+   "rel": "GESP-4级真题/GESP 2025年12月认证 C++ 4级试题.pdf",
+   "title": "GESP 2025年12月认证 C++ 4级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/049/",
+   "size": 13128,
+   "cover": "/images/covers/gesp-past-papers-049.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 50,
+   "rel": "GESP-4级真题/GESP 2026年3月认证 C++ 4级试题.pdf",
+   "title": "GESP 2026年3月认证 C++ 4级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/050/",
+   "size": 11045,
+   "cover": "/images/covers/gesp-past-papers-050.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 51,
+   "rel": "GESP-4级真题/GESP 2026年6月认证 C++ 4级试题.pdf",
+   "title": "GESP 2026年6月认证 C++ 4级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/051/",
+   "size": 11938,
+   "cover": "/images/covers/gesp-past-papers-051.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 52,
+   "rel": "GESP-5级真题/GESP 2023年9月认证 C++ 5级试题.pdf",
+   "title": "GESP 2023年9月认证 C++ 5级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/052/",
+   "size": 10012,
+   "cover": "/images/covers/gesp-past-papers-052.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 53,
+   "rel": "GESP-5级真题/GESP 2023年12月认证 C++ 5级试题.pdf",
+   "title": "GESP 2023年12月认证 C++ 5级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/053/",
+   "size": 12490,
+   "cover": "/images/covers/gesp-past-papers-053.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 54,
+   "rel": "GESP-5级真题/GESP 2024年3月认证 C++ 5级试题.pdf",
+   "title": "GESP 2024年3月认证 C++ 5级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/054/",
+   "size": 10827,
+   "cover": "/images/covers/gesp-past-papers-054.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 55,
+   "rel": "GESP-5级真题/GESP 2024年6月认证 C++ 5级试题.pdf",
+   "title": "GESP 2024年6月认证 C++ 5级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/055/",
+   "size": 12179,
+   "cover": "/images/covers/gesp-past-papers-055.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 56,
+   "rel": "GESP-5级真题/GESP 2024年9月认证 C++ 5级试题.pdf",
+   "title": "GESP 2024年9月认证 C++ 5级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/056/",
+   "size": 13056,
+   "cover": "/images/covers/gesp-past-papers-056.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 57,
+   "rel": "GESP-5级真题/GESP 2024年12月认证 C++ 5级试题.pdf",
+   "title": "GESP 2024年12月认证 C++ 5级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/057/",
+   "size": 15844,
+   "cover": "/images/covers/gesp-past-papers-057.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 58,
+   "rel": "GESP-5级真题/GESP 2025年3月认证 C++ 5级试题.pdf",
+   "title": "GESP 2025年3月认证 C++ 5级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/058/",
+   "size": 12267,
+   "cover": "/images/covers/gesp-past-papers-058.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 59,
+   "rel": "GESP-5级真题/GESP 2025年6月认证 C++ 5级试题.pdf",
+   "title": "GESP 2025年6月认证 C++ 5级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/059/",
+   "size": 20685,
+   "cover": "/images/covers/gesp-past-papers-059.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 60,
+   "rel": "GESP-5级真题/GESP 2025年9月认证 C++ 5级试题.pdf",
+   "title": "GESP 2025年9月认证 C++ 5级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/060/",
+   "size": 16030,
+   "cover": "/images/covers/gesp-past-papers-060.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 61,
+   "rel": "GESP-5级真题/GESP 2025年12月认证 C++ 5级试题.pdf",
+   "title": "GESP 2025年12月认证 C++ 5级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/061/",
+   "size": 17159,
+   "cover": "/images/covers/gesp-past-papers-061.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 62,
+   "rel": "GESP-5级真题/GESP 2026年3月认证 C++ 5级试题.pdf",
+   "title": "GESP 2026年3月认证 C++ 5级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/062/",
+   "size": 14041,
+   "cover": "/images/covers/gesp-past-papers-062.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 63,
+   "rel": "GESP-6级真题/GESP 2023年9月认证 C++ 6级试题.pdf",
+   "title": "GESP 2023年9月认证 C++ 6级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/063/",
+   "size": 11469,
+   "cover": "/images/covers/gesp-past-papers-063.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 64,
+   "rel": "GESP-6级真题/GESP 2023年12月认证 C++ 6级试题.pdf",
+   "title": "GESP 2023年12月认证 C++ 6级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/064/",
+   "size": 12551,
+   "cover": "/images/covers/gesp-past-papers-064.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 65,
+   "rel": "GESP-6级真题/GESP 2024年3月认证 C++ 6级试题.pdf",
+   "title": "GESP 2024年3月认证 C++ 6级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/065/",
+   "size": 10027,
+   "cover": "/images/covers/gesp-past-papers-065.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 66,
+   "rel": "GESP-6级真题/GESP 2024年6月认证 C++ 6级试题.pdf",
+   "title": "GESP 2024年6月认证 C++ 6级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/066/",
+   "size": 12891,
+   "cover": "/images/covers/gesp-past-papers-066.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 67,
+   "rel": "GESP-6级真题/GESP 2024年9月认证 C++ 6级试题.pdf",
+   "title": "GESP 2024年9月认证 C++ 6级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/067/",
+   "size": 14820,
+   "cover": "/images/covers/gesp-past-papers-067.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 68,
+   "rel": "GESP-6级真题/GESP 2024年12月认证 C++ 6级试题.pdf",
+   "title": "GESP 2024年12月认证 C++ 6级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/068/",
+   "size": 13102,
+   "cover": "/images/covers/gesp-past-papers-068.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 69,
+   "rel": "GESP-6级真题/GESP 2025年3月认证 C++ 6级试题.pdf",
+   "title": "GESP 2025年3月认证 C++ 6级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/069/",
+   "size": 14380,
+   "cover": "/images/covers/gesp-past-papers-069.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 70,
+   "rel": "GESP-6级真题/GESP 2025年6月认证 C++ 6级试题.pdf",
+   "title": "GESP 2025年6月认证 C++ 6级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/070/",
+   "size": 12243,
+   "cover": "/images/covers/gesp-past-papers-070.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 71,
+   "rel": "GESP-6级真题/GESP 2025年9月认证 C++ 6级试题.pdf",
+   "title": "GESP 2025年9月认证 C++ 6级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/071/",
+   "size": 15017,
+   "cover": "/images/covers/gesp-past-papers-071.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 72,
+   "rel": "GESP-6级真题/GESP 2025年12月认证 C++ 6级试题.pdf",
+   "title": "GESP 2025年12月认证 C++ 6级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/072/",
+   "size": 16175,
+   "cover": "/images/covers/gesp-past-papers-072.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 73,
+   "rel": "GESP-6级真题/GESP 2026年3月认证 C++ 6级试题.pdf",
+   "title": "GESP 2026年3月认证 C++ 6级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/073/",
+   "size": 14849,
+   "cover": "/images/covers/gesp-past-papers-073.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 74,
+   "rel": "GESP-7级真题/GESP 2023年12月认证 C++ 7级试题.pdf",
+   "title": "GESP 2023年12月认证 C++ 7级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/074/",
+   "size": 12344,
+   "cover": "/images/covers/gesp-past-papers-074.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 75,
+   "rel": "GESP-7级真题/GESP 2024年3月认证 C++ 7级试题.pdf",
+   "title": "GESP 2024年3月认证 C++ 7级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/075/",
+   "size": 12518,
+   "cover": "/images/covers/gesp-past-papers-075.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 76,
+   "rel": "GESP-7级真题/GESP 2024年6月认证 C++ 7级试题.pdf",
+   "title": "GESP 2024年6月认证 C++ 7级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/076/",
+   "size": 9597,
+   "cover": "/images/covers/gesp-past-papers-076.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 77,
+   "rel": "GESP-7级真题/GESP 2024年9月认证 C++ 7级试题.pdf",
+   "title": "GESP 2024年9月认证 C++ 7级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/077/",
+   "size": 10094,
+   "cover": "/images/covers/gesp-past-papers-077.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 78,
+   "rel": "GESP-7级真题/GESP 2024年12月认证 C++ 7级试题.pdf",
+   "title": "GESP 2024年12月认证 C++ 7级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/078/",
+   "size": 10333,
+   "cover": "/images/covers/gesp-past-papers-078.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 79,
+   "rel": "GESP-7级真题/GESP 2025年3月认证 C++ 7级试题.pdf",
+   "title": "GESP 2025年3月认证 C++ 7级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/079/",
+   "size": 15096,
+   "cover": "/images/covers/gesp-past-papers-079.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 80,
+   "rel": "GESP-7级真题/GESP 2025年6月认证 C++ 7级试题.pdf",
+   "title": "GESP 2025年6月认证 C++ 7级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/080/",
+   "size": 9807,
+   "cover": "/images/covers/gesp-past-papers-080.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 81,
+   "rel": "GESP-7级真题/GESP 2025年9月认证 C++ 7级试题.pdf",
+   "title": "GESP 2025年9月认证 C++ 7级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/081/",
+   "size": 10045,
+   "cover": "/images/covers/gesp-past-papers-081.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 82,
+   "rel": "GESP-7级真题/GESP 2025年12月认证 C++ 7级试题.pdf",
+   "title": "GESP 2025年12月认证 C++ 7级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/082/",
+   "size": 11006,
+   "cover": "/images/covers/gesp-past-papers-082.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 83,
+   "rel": "GESP-7级真题/GESP 2026年3月认证 C++ 7级试题.pdf",
+   "title": "GESP 2026年3月认证 C++ 7级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/083/",
+   "size": 13822,
+   "cover": "/images/covers/gesp-past-papers-083.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 84,
+   "rel": "GESP-8级真题/GESP 2023年12月认证 C++ 8级试题.pdf",
+   "title": "GESP 2023年12月认证 C++ 8级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/084/",
+   "size": 12482,
+   "cover": "/images/covers/gesp-past-papers-084.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 85,
+   "rel": "GESP-8级真题/GESP 2024年3月认证 C++ 8级试题.pdf",
+   "title": "GESP 2024年3月认证 C++ 8级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/085/",
+   "size": 10983,
+   "cover": "/images/covers/gesp-past-papers-085.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 86,
+   "rel": "GESP-8级真题/GESP 2024年6月认证 C++ 8级试题.pdf",
+   "title": "GESP 2024年6月认证 C++ 8级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/086/",
+   "size": 10659,
+   "cover": "/images/covers/gesp-past-papers-086.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 87,
+   "rel": "GESP-8级真题/GESP 2024年9月认证 C++ 8级试题.pdf",
+   "title": "GESP 2024年9月认证 C++ 8级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/087/",
+   "size": 13631,
+   "cover": "/images/covers/gesp-past-papers-087.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 88,
+   "rel": "GESP-8级真题/GESP 2024年12月认证 C++ 8级试题.pdf",
+   "title": "GESP 2024年12月认证 C++ 8级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/088/",
+   "size": 12184,
+   "cover": "/images/covers/gesp-past-papers-088.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 89,
+   "rel": "GESP-8级真题/GESP 2025年3月认证 C++ 8级试题.pdf",
+   "title": "GESP 2025年3月认证 C++ 8级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/089/",
+   "size": 13463,
+   "cover": "/images/covers/gesp-past-papers-089.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 90,
+   "rel": "GESP-8级真题/GESP 2025年6月认证 C++ 8级试题.pdf",
+   "title": "GESP 2025年6月认证 C++ 8级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/090/",
+   "size": 12932,
+   "cover": "/images/covers/gesp-past-papers-090.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 91,
+   "rel": "GESP-8级真题/GESP 2025年9月认证 C++ 8级试题.pdf",
+   "title": "GESP 2025年9月认证 C++ 8级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/091/",
+   "size": 13919,
+   "cover": "/images/covers/gesp-past-papers-091.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 92,
+   "rel": "GESP-8级真题/GESP 2025年12月认证 C++ 8级试题.pdf",
+   "title": "GESP 2025年12月认证 C++ 8级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/092/",
+   "size": 12768,
+   "cover": "/images/covers/gesp-past-papers-092.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 93,
+   "rel": "GESP-8级真题/GESP 2026年3月认证 C++ 8级试题.pdf",
+   "title": "GESP 2026年3月认证 C++ 8级试题",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/093/",
+   "size": 13331,
+   "cover": "/images/covers/gesp-past-papers-093.jpg"
+  },
+  {
+   "top": "GESP往期真题",
+   "slug": "gesp-past-papers",
+   "seq": 94,
+   "rel": "GESP-认证大纲.pdf",
+   "title": "GESP-认证大纲",
+   "kind": "pdf",
+   "cats": [
+    "GESP 备考",
+    "往期真题"
+   ],
+   "permalink": "/course/gesp-past-papers/094/",
+   "size": 32610,
+   "cover": "/images/covers/gesp-past-papers-094.jpg"
+  },
+  {
+   "top": "蓝桥等级考前置知识",
+   "slug": "lanqiao-preliminary",
+   "seq": 1,
+   "rel": "（1）计算机发展史.pdf",
+   "title": "（1）计算机发展史",
+   "kind": "pdf",
+   "cats": [
+    "蓝桥杯与白名单赛事",
+    "蓝桥等级考"
+   ],
+   "permalink": "/course/lanqiao-preliminary/001/",
+   "size": 503,
+   "cover": "/images/covers/lanqiao-preliminary-001.jpg"
+  },
+  {
+   "top": "蓝桥等级考前置知识",
+   "slug": "lanqiao-preliminary",
+   "seq": 2,
+   "rel": "（2）计算机硬件（电脑的身体）.pdf",
+   "title": "（2）计算机硬件（电脑的身体）",
+   "kind": "pdf",
+   "cats": [
+    "蓝桥杯与白名单赛事",
+    "蓝桥等级考"
+   ],
+   "permalink": "/course/lanqiao-preliminary/002/",
+   "size": 557,
+   "cover": "/images/covers/lanqiao-preliminary-002.jpg"
+  },
+  {
+   "top": "蓝桥等级考前置知识",
+   "slug": "lanqiao-preliminary",
+   "seq": 3,
+   "rel": "（3）计算机软件（电脑的灵魂）.pdf",
+   "title": "（3）计算机软件（电脑的灵魂）",
+   "kind": "pdf",
+   "cats": [
+    "蓝桥杯与白名单赛事",
+    "蓝桥等级考"
+   ],
+   "permalink": "/course/lanqiao-preliminary/003/",
+   "size": 557,
+   "cover": "/images/covers/lanqiao-preliminary-003.jpg"
+  },
+  {
+   "top": "蓝桥等级考前置知识",
+   "slug": "lanqiao-preliminary",
+   "seq": 4,
+   "rel": "（4）存储单位（电脑记忆）.pdf",
+   "title": "（4）存储单位（电脑记忆）",
+   "kind": "pdf",
+   "cats": [
+    "蓝桥杯与白名单赛事",
+    "蓝桥等级考"
+   ],
+   "permalink": "/course/lanqiao-preliminary/004/",
+   "size": 539,
+   "cover": "/images/covers/lanqiao-preliminary-004.jpg"
+  },
+  {
+   "top": "蓝桥等级考前置知识",
+   "slug": "lanqiao-preliminary",
+   "seq": 5,
+   "rel": "（5）文件管理.pdf",
+   "title": "（5）文件管理",
+   "kind": "pdf",
+   "cats": [
+    "蓝桥杯与白名单赛事",
+    "蓝桥等级考"
+   ],
+   "permalink": "/course/lanqiao-preliminary/005/",
+   "size": 485,
+   "cover": "/images/covers/lanqiao-preliminary-005.jpg"
+  },
+  {
+   "top": "蓝桥等级考前置知识",
+   "slug": "lanqiao-preliminary",
+   "seq": 6,
+   "rel": "（6）进制与转换（数字的不同表示法）.pdf",
+   "title": "（6）进制与转换（数字的不同表示法）",
+   "kind": "pdf",
+   "cats": [
+    "蓝桥杯与白名单赛事",
+    "蓝桥等级考"
+   ],
+   "permalink": "/course/lanqiao-preliminary/006/",
+   "size": 584,
+   "cover": "/images/covers/lanqiao-preliminary-006.jpg"
+  },
+  {
+   "top": "蓝桥等级考前置知识",
+   "slug": "lanqiao-preliminary",
+   "seq": 7,
+   "rel": "（7）信息编码（让电脑认识字）.pdf",
+   "title": "（7）信息编码（让电脑认识字）",
+   "kind": "pdf",
+   "cats": [
+    "蓝桥杯与白名单赛事",
+    "蓝桥等级考"
+   ],
+   "permalink": "/course/lanqiao-preliminary/007/",
+   "size": 557,
+   "cover": "/images/covers/lanqiao-preliminary-007.jpg"
+  },
+  {
+   "top": "蓝桥等级考前置知识",
+   "slug": "lanqiao-preliminary",
+   "seq": 8,
+   "rel": "（8）计算机网络.pdf",
+   "title": "（8）计算机网络",
+   "kind": "pdf",
+   "cats": [
+    "蓝桥杯与白名单赛事",
+    "蓝桥等级考"
+   ],
+   "permalink": "/course/lanqiao-preliminary/008/",
+   "size": 428,
+   "cover": "/images/covers/lanqiao-preliminary-008.jpg"
+  },
+  {
+   "top": "蓝桥等级考前置知识",
+   "slug": "lanqiao-preliminary",
+   "seq": 9,
+   "rel": "（9）信息安全.pdf",
+   "title": "（9）信息安全",
+   "kind": "pdf",
+   "cats": [
+    "蓝桥杯与白名单赛事",
+    "蓝桥等级考"
+   ],
+   "permalink": "/course/lanqiao-preliminary/009/",
+   "size": 485,
+   "cover": "/images/covers/lanqiao-preliminary-009.jpg"
+  },
+  {
+   "top": "蓝桥等级考前置知识",
+   "slug": "lanqiao-preliminary",
+   "seq": 10,
+   "rel": "（10）参考答案与简析.pdf",
+   "title": "（10）参考答案与简析",
+   "kind": "pdf",
+   "cats": [
+    "蓝桥杯与白名单赛事",
+    "蓝桥等级考"
+   ],
+   "permalink": "/course/lanqiao-preliminary/010/",
+   "size": 515,
+   "cover": "/images/covers/lanqiao-preliminary-010.jpg"
+  },
+  {
+   "top": "全国青少年信息素养大赛（CIE）",
+   "slug": "cie",
+   "seq": 1,
+   "rel": "复赛/真题训练.pdf",
+   "title": "真题训练",
+   "kind": "pdf",
+   "cats": [
+    "蓝桥杯与白名单赛事",
+    "信息素养大赛"
+   ],
+   "permalink": "/course/cie/001/",
+   "size": 772,
+   "cover": "/images/covers/cie-001.jpg"
+  },
+  {
+   "top": "全国青少年信息素养大赛（CIE）",
+   "slug": "cie",
+   "seq": 2,
+   "rel": "复赛/知识点大纲.pdf",
+   "title": "知识点大纲",
+   "kind": "pdf",
+   "cats": [
+    "蓝桥杯与白名单赛事",
+    "信息素养大赛"
+   ],
+   "permalink": "/course/cie/002/",
+   "size": 581,
+   "cover": "/images/covers/cie-002.jpg"
+  }
+ ]
+}

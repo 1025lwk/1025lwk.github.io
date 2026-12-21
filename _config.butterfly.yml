@@ -1,18 +1,19 @@
-# Main menu navigation (Œ§º½Ä¿ä›)
-# see https://butterfly.js.org/posts/4aa8abbe/#Œ§º½²Ë†Î
+# Main menu navigation (å°èˆªç›®éŒ„)
+# see https://butterfly.js.org/posts/4aa8abbe/#å°èˆªèœå–®
 # --------------------------------------
 
 menu:
-  Home: / || fas fa-home
-  Archives: /archives/ || fas fa-archive
+  é¦–é¡µ: / || fas fa-home
+  å½’æ¡£: /archives/ || fas fa-archive
   # Tags: /tags/ || fas fa-tags
-  Categories: /categories/ || fas fa-folder-open
-  List||fas fa-list||hide:
-    Gallery: /gallery/ || fas fa-images
-    Music: /music/ || fas fa-music
-    Movie: /movie/ || fas fa-video
+  åˆ†ç±»: /categories/ || fas fa-folder-open
+  åˆ—è¡¨||fas fa-list||hide:
+    ç›¸å†Œ: /pictures/ || fas fa-images
+    éŸ³ä¹: /music/ || fas fa-music
+    å½±è§†: /movie/ || fas fa-video
   # Link: /link/ || fas fa-link
-  About: /about/ || fas fa-heart
+  å­¦ä¹ å¯¼èˆª: /guide/ || fas fa-book-open
+  å…³äº: /about/ || fas fa-heart
 
 
 nav:
@@ -20,7 +21,7 @@ nav:
   display_title: true
   fixed: false # fixed navigation bar
 
-# Code Blocks (´ú´aÏàêP)
+# Code Blocks (ä»£ç¢¼ç›¸é—œ)
 # --------------------------------------
 
 highlight_theme: darker #  darker / pale night / light / ocean / mac / mac light / false
@@ -31,14 +32,14 @@ highlight_height_limit: false # unit: px
 code_word_wrap: false
 
 # copy settings
-copyright: Add the copyright information after copied content (Ñ}ÑuµÄƒÈÈİááÃæ¼ÓÉÏ°æ™àĞÅÏ¢)
+copyright: Add the copyright information after copied content (è¤‡è£½çš„å…§å®¹å¾Œé¢åŠ ä¸Šç‰ˆæ¬Šä¿¡æ¯)
 copy:
   enable: true
   copyright:
     enable: true
     limit_count: 50
 
-# social settings (Éç½»ˆD˜ËÔOÖÃ)
+# social settings (ç¤¾äº¤åœ–æ¨™è¨­ç½®)
 # formal:
   # icon: link 
 social:
@@ -46,8 +47,8 @@ social:
   fa-solid fa-font: https://atcoder.jp/users/1025hl || MyAtcoder
   fa-solid fa-poo: https://www.luogu.com.cn/training/169412 || Practice
   
-# search (ËÑË÷)
-# see https://butterfly.js.org/posts/ceeb73f/#ËÑË÷Ïµ½y
+# search (æœç´¢)
+# see https://butterfly.js.org/posts/ceeb73f/#æœç´¢ç³»çµ±
 # --------------------------------------
 
 
@@ -60,15 +61,15 @@ algolia_search:
 # Local search
 local_search:
   enable: true
-  preload: true
+  preload: false
   CDN:
 
-# Math (”µŒW)
+# Math (æ•¸å­¸)
 # --------------------------------------
 # About the per_page
-# if you set it to true, it will load mathjax/katex script in each page (true ±íÊ¾Ã¿Ò»í“¶¼¼Óİdjs)
+# if you set it to true, it will load mathjax/katex script in each page (true è¡¨ç¤ºæ¯ä¸€é éƒ½åŠ è¼‰js)
 # if you set it to false, it will load mathjax/katex script according to your setting (add the 'mathjax: true' in page's front-matter)
-# (false ĞèÒª•r¼Óİd£¬íšÔÚÊ¹ÓÃµÄ Markdown Front-matter ¼ÓÉÏ mathjax: true)
+# (false éœ€è¦æ™‚åŠ è¼‰ï¼Œé ˆåœ¨ä½¿ç”¨çš„ Markdown Front-matter åŠ ä¸Š mathjax: true)
 
 # MathJax
 mathjax:
@@ -81,13 +82,13 @@ katex:
   per_page: false
   hide_scrollbar: true
 
-# Image (ˆDÆ¬ÔOÖÃ)
+# Image (åœ–ç‰‡è¨­ç½®)
 # --------------------------------------
 
-# Favicon£¨¾WÕ¾ˆD˜Ë£©
+# Faviconï¼ˆç¶²ç«™åœ–æ¨™ï¼‰
 favicon: https://www.logosc.cn/oss/icons/2022/05/27/nOPDe9rUUvMC63B.png
 
-# Avatar (î^Ïñ)
+# Avatar (é ­åƒ)
 avatar:
   img: https://pic1.zhimg.com/50/v2-530bac941983a6aae866ab34b6290be2_720w.jpg?source=1940ef5c
   effect: false
@@ -105,7 +106,7 @@ default_top_img: https://pic1.zhimg.com/v2-b44931ea513e5f7b3b06f2703f79653c_r.jp
 archive_img: https://pic1.zhimg.com/v2-b44931ea513e5f7b3b06f2703f79653c_r.jpg?source=1940ef5c
 
 # If the banner of tag page not setting, it will show the top_img
-# note: tag page, not tags page (×Ó˜Ë»`í“ÃæµÄ top_img)
+# note: tag page, not tags page (å­æ¨™ç±¤é é¢çš„ top_img)
 tag_img: https://pic1.zhimg.com/v2-b44931ea513e5f7b3b06f2703f79653c_r.jpg?source=1940ef5c
 
 # The banner image of tag page
@@ -114,7 +115,7 @@ tag_img: https://pic1.zhimg.com/v2-b44931ea513e5f7b3b06f2703f79653c_r.jpg?source
 tag_per_img: https://pic1.zhimg.com/v2-b44931ea513e5f7b3b06f2703f79653c_r.jpg?source=1940ef5c
 
 # If the banner of category page not setting, it will show the top_img
-# note: category page, not categories page (×Ó·Öîí“ÃæµÄ top_img)
+# note: category page, not categories page (å­åˆ†é¡é é¢çš„ top_img)
 category_img: https://pic1.zhimg.com/v2-b44931ea513e5f7b3b06f2703f79653c_r.jpg?source=1940ef5c
 
 # The banner image of category page
@@ -123,20 +124,20 @@ category_img: https://pic1.zhimg.com/v2-b44931ea513e5f7b3b06f2703f79653c_r.jpg?s
 category_per_img: https://pic1.zhimg.com/v2-b44931ea513e5f7b3b06f2703f79653c_r.jpg?source=1940ef5c
 
 cover:
-  # display the cover or not (ÊÇ·ñï@Ê¾ÎÄÕÂ·âÃæ)
+  # display the cover or not (æ˜¯å¦é¡¯ç¤ºæ–‡ç« å°é¢)
   index_enable: true
   aside_enable: true
   archives_enable: true
-  # the position of cover in home page (·âÃæï@Ê¾µÄÎ»ÖÃ)
+  # the position of cover in home page (å°é¢é¡¯ç¤ºçš„ä½ç½®)
   # left/right/both
   position: both
-  # When cover is not set, the default cover is displayed (®”›]ÓĞÔOÖÃcover•r£¬Ä¬ÕJµÄ·âÃæï@Ê¾)
+  # When cover is not set, the default cover is displayed (ç•¶æ²’æœ‰è¨­ç½®coveræ™‚ï¼Œé»˜èªçš„å°é¢é¡¯ç¤º)
   default_cover:
-    - https://tse2-mm.cn.bing.net/th/id/OIP-C.2oEK87SAE06A7EYuDqjHswHaDe?w=330&h=163&c=7&r=0&o=5&dpr=1.4&pid=1.7
-    - https://tse1-mm.cn.bing.net/th/id/OIP-C.MFXfj-kEFh8zKZRt_5azpQHaEK?w=303&h=180&c=7&r=0&o=5&dpr=1.4&pid=1.7
+    - /images/site/default-cover-1.jpg
+    - /images/site/default-cover-2.jpg
 
 
-# Replace Broken Images (Ìæ“QŸo·¨ï@Ê¾µÄˆDÆ¬)
+# Replace Broken Images (æ›¿æ›ç„¡æ³•é¡¯ç¤ºçš„åœ–ç‰‡)
 error_img:
   flink: /img/friend_404.gif
   post_page: /img/404.jpg
@@ -145,24 +146,24 @@ error_img:
 error_404:
   enable: true
   subtitle: 'Page Not Found'
-  background: https://i.loli.net/2020/05/19/aKOcLiyPl2JQdFD.png
+  background: /images/site/404-bg.jpg
 
 post_meta:
   page: # Home Page
-    date_type: both # created or updated or both Ö÷í“ÎÄÕÂÈÕÆÚÊÇ„“½¨ÈÕ»òÕß¸üĞÂÈÕ»ò¶¼ï@Ê¾
-    date_format: date # date/relative ï@Ê¾ÈÕÆÚß€ÊÇÏàŒ¦ÈÕÆÚ
-    categories: true # true or false Ö÷í“ÊÇ·ñï@Ê¾·Öî
-    tags: true # true or false Ö÷í“ÊÇ·ñï@Ê¾˜Ë»`
-    label: true # true or false ï@Ê¾ÃèÊöĞÔÎÄ×Ö
+    date_type: both # created or updated or both ä¸»é æ–‡ç« æ—¥æœŸæ˜¯å‰µå»ºæ—¥æˆ–è€…æ›´æ–°æ—¥æˆ–éƒ½é¡¯ç¤º
+    date_format: date # date/relative é¡¯ç¤ºæ—¥æœŸé‚„æ˜¯ç›¸å°æ—¥æœŸ
+    categories: true # true or false ä¸»é æ˜¯å¦é¡¯ç¤ºåˆ†é¡
+    tags: true # true or false ä¸»é æ˜¯å¦é¡¯ç¤ºæ¨™ç±¤
+    label: true # true or false é¡¯ç¤ºæè¿°æ€§æ–‡å­—
   post:
-    date_type: both # created or updated or both ÎÄÕÂí“ÈÕÆÚÊÇ„“½¨ÈÕ»òÕß¸üĞÂÈÕ»ò¶¼ï@Ê¾
-    date_format: date # date/relative ï@Ê¾ÈÕÆÚß€ÊÇÏàŒ¦ÈÕÆÚ
-    categories: true # true or false ÎÄÕÂí“ÊÇ·ñï@Ê¾·Öî
-    tags: true # true or false ÎÄÕÂí“ÊÇ·ñï@Ê¾˜Ë»`
-    label: true # true or false ï@Ê¾ÃèÊöĞÔÎÄ×Ö
+    date_type: both # created or updated or both æ–‡ç« é æ—¥æœŸæ˜¯å‰µå»ºæ—¥æˆ–è€…æ›´æ–°æ—¥æˆ–éƒ½é¡¯ç¤º
+    date_format: date # date/relative é¡¯ç¤ºæ—¥æœŸé‚„æ˜¯ç›¸å°æ—¥æœŸ
+    categories: true # true or false æ–‡ç« é æ˜¯å¦é¡¯ç¤ºåˆ†é¡
+    tags: true # true or false æ–‡ç« é æ˜¯å¦é¡¯ç¤ºæ¨™ç±¤
+    label: true # true or false é¡¯ç¤ºæè¿°æ€§æ–‡å­—
 
-# wordcount (×Ö”µ½yÓ‹)
-# see https://butterfly.js.org/posts/ceeb73f/#×Ö”µ½yÓ‹
+# wordcount (å­—æ•¸çµ±è¨ˆ)
+# see https://butterfly.js.org/posts/ceeb73f/#å­—æ•¸çµ±è¨ˆ
 wordcount:
   enable: true
   post_wordcount: true
@@ -189,11 +190,11 @@ anchor:
 # Post
 # --------------------------------------
 
-# toc (Ä¿ä›)
+# toc (ç›®éŒ„)
 toc:
   post: true
   page: true
-  number: true
+  number: false  # headings already carry their own numbers
   expand: false
   style_simple: false # for post
   scroll_percent: true
@@ -228,19 +229,19 @@ post_edit:
 related_post:
   enable: true
   limit: 6 # Number of posts displayed
-  date_type: created # or created or updated ÎÄÕÂÈÕÆÚï@Ê¾„“½¨ÈÕ»òÕß¸üĞÂÈÕ
+  date_type: created # or created or updated æ–‡ç« æ—¥æœŸé¡¯ç¤ºå‰µå»ºæ—¥æˆ–è€…æ›´æ–°æ—¥
 
-# figcaption (ˆDÆ¬ÃèÊöÎÄ×Ö)
+# figcaption (åœ–ç‰‡æè¿°æ–‡å­—)
 photofigcaption: true
 
-# post_pagination (·Öí“)
+# post_pagination (åˆ†é )
 # value: 1 || 2 || false
 # 1: The 'next post' will link to old post
 # 2: The 'next post' will link to new post
 # false: disable pagination
 post_pagination: false
 
-# Displays outdated notice for a post (ÎÄÕÂß^ÆÚÌáĞÑ)
+# Displays outdated notice for a post (æ–‡ç« éæœŸæé†’)
 noticeOutdate:
   enable: false
   style: flat # style: simple/flat
@@ -249,7 +250,7 @@ noticeOutdate:
   message_prev: It has been
   message_next: days since the last update, the content of the article may be outdated.
 
-# Share System (·ÖÏí¹¦ÄÜ)
+# Share System (åˆ†äº«åŠŸèƒ½)
 # --------------------------------------
 
 # AddThis
@@ -275,13 +276,13 @@ addtoany:
 
 comments:
   # Up to two comments system, the first will be shown as default
-  # Choose: Disqus/Disqusjs/Livere/Gitalk/Valine/Waline/Utterances/Facebook Comments/Twikoo/Giscus/Remark42/Artalk
+  # Choose: Disqus/Disqusjs/Livere/Gitalk/Valine/Waline/Utterances/Facebook Comments/Twikoo
   use: Valine,Disqus
   text: true # Display the comment name next to the button
   # lazyload: The comment system will be load when comment element enters the browser's viewport.
   # If you set it to true, the comment count will be invalid
   lazyload: true
-  count: true # Display comment count in post's top_img
+  count: true # Display comment count in top_img
   card_post_count: true # Display comment count in Home Page
 
 # disqus
@@ -291,14 +292,14 @@ disqus:
   apikey: # For newest comments widget
 
 # Alternative Disqus - Render comments with Disqus API
-# DisqusJS ÔuÕ“Ïµ½y£¬¿ÉÒÔŒ¬FÔÚ¾WÂ·Œ²éµØ…^İdÈë Disqus ÔuÕ“ÁĞ±í£¬¼æÈİÔ­°æ
+# DisqusJS è©•è«–ç³»çµ±ï¼Œå¯ä»¥å¯¦ç¾åœ¨ç¶²è·¯å¯©æŸ¥åœ°å€è¼‰å…¥ Disqus è©•è«–åˆ—è¡¨ï¼Œå…¼å®¹åŸç‰ˆ
 # https://github.com/SukkaW/DisqusJS
 disqusjs:
   shortname:
   apikey:
   option:
 
-# livere (í±ØÁ¦)
+# livere (ä¾†å¿…åŠ›)
 # https://www.livere.com/
 livere:
   uid:
@@ -349,7 +350,7 @@ facebook_comments:
   user_id: # optional
   pageSize: 10 # The number of comments to show
   order_by: social # social/time/reverse_time
-  lang: zh_TW # Language en_US/zh_CN/zh_TW and so on
+  lang: zh_CN # Language en_US/zh_CN/zh_TW and so on
 
 # Twikoo
 # https://github.com/imaegoo/twikoo
@@ -430,7 +431,7 @@ crisp:
 messenger:
   enable: false
   pageID:
-  lang: zh_TW # Language en_US/zh_CN/zh_TW and so on
+  lang: zh_CN # Language en_US/zh_CN/zh_TW and so on
 
 # Footer Settings
 # --------------------------------------
@@ -463,7 +464,7 @@ microsoft_clarity:
 # Advertisement
 # --------------------------------------
 
-# Google Adsense (¹È¸èV¸æ)
+# Google Adsense (è°·æ­Œå»£å‘Š)
 google_adsense:
   enable: false
   auto_ads: true
@@ -471,13 +472,13 @@ google_adsense:
   client:
   enable_page_level_ads: true
 
-# Insert ads manually (ÊÖ„Ó²åÈëV¸æ)
-# ad:
-#   index:
-#   aside:
-#   post:
+# Insert ads manually (æ‰‹å‹•æ’å…¥å»£å‘Š)
+ad:
+  index:
+  aside:
+  post: 
 
-# Verification (Õ¾éLò×C)
+# Verification (ç«™é•·é©—è­‰)
 # --------------------------------------
 
 site_verification:
@@ -486,7 +487,7 @@ site_verification:
   # - name: baidu-site-verification
   #   content: xxxxxxx
 
-# Beautify/Effect (ÃÀ»¯/Ğ§¹û)
+# Beautify/Effect (ç¾åŒ–/æ•ˆæœ)
 # --------------------------------------
 
 # Theme color for customize
@@ -511,36 +512,36 @@ site_verification:
 #   meta_theme_color_dark: "#0d0d0d"
 
 # The top_img settings of home page
-# default: top img - full screen, site info - middle (Ä¬ÕJtop_imgÈ«ÆÁ£¬site_infoÔÚÖĞég)
-# The position of site info, eg: 300px/300em/300rem/10% (Ö÷í“˜Ëî}¾àëxí”²¿¾àëx)
+# default: top img - full screen, site info - middle (é»˜èªtop_imgå…¨å±ï¼Œsite_infoåœ¨ä¸­é–“)
+# The position of site info, eg: 300px/300em/300rem/10% (ä¸»é æ¨™é¡Œè·é›¢é ‚éƒ¨è·é›¢)
 index_site_info_top:
-# The height of top_img, eg: 300px/300em/300rem (Ö÷í“top_img¸ß¶È)
+# The height of top_img, eg: 300px/300em/300rem (ä¸»é top_imgé«˜åº¦)
 index_top_img_height:
 
-# The user interface setting of category and tag page (categoryºÍtagí“µÄUIÔOÖÃ)
-# index - same as Homepage UI (index Öµ´ú±í UIŒ¢ÅcÊ×í“µÄUIÒ»˜Ó)
-# default - same as archives UI Ä¬ÕJ¸úarchivesí“ÃæUIÒ»˜Ó
-category_ui: # Áô¿Õ»ò index
-tag_ui: # Áô¿Õ»ò index
+# The user interface setting of category and tag page (categoryå’Œtagé çš„UIè¨­ç½®)
+# index - same as Homepage UI (index å€¼ä»£è¡¨ UIå°‡èˆ‡é¦–é çš„UIä¸€æ¨£)
+# default - same as archives UI é»˜èªè·Ÿarchivesé é¢UIä¸€æ¨£
+category_ui: # ç•™ç©ºæˆ– index
+tag_ui: # ç•™ç©ºæˆ– index
 
-# Website Background (ÔOÖÃ¾WÕ¾±³¾°)
-# can set it to color or image (¿ÉÔOÖÃˆDÆ¬ »òÕß î†É«)
+# Website Background (è¨­ç½®ç¶²ç«™èƒŒæ™¯)
+# can set it to color or image (å¯è¨­ç½®åœ–ç‰‡ æˆ–è€… é¡”è‰²)
 # The formal of image: url(http://xxxxxx.com/xxx.jpg)
 background: url(https://pic1.zhimg.com/v2-b44931ea513e5f7b3b06f2703f79653c_r.jpg?source=1940ef5c)
 
 # Footer Background
 footer_bg: true
 
-# the position of bottom right button/default unit: px (ÓÒÏÂ½Ç°´âo¾àëxµ×²¿µÄ¾àëx/Ä¬ÕJ†ÎÎ»épx)
+# the position of bottom right button/default unit: px (å³ä¸‹è§’æŒ‰éˆ•è·é›¢åº•éƒ¨çš„è·é›¢/é»˜èªå–®ä½ç‚ºpx)
 rightside-bottom:
 
-# Enter transitions (é_†™¾Wí“ßMÈëĞ§¹û)
+# Enter transitions (é–‹å•“ç¶²é é€²å…¥æ•ˆæœ)
 enter_transitions: true
 
-# Background effects (±³¾°ÌØĞ§)
+# Background effects (èƒŒæ™¯ç‰¹æ•ˆ)
 # --------------------------------------
 
-# canvas_ribbon (ìoÖ¹²Ê§±³¾°)
+# canvas_ribbon (éœæ­¢å½©å¸¶èƒŒæ™¯)
 # See: https://github.com/hustcc/ribbon.js
 canvas_ribbon:
   enable: false
@@ -550,7 +551,7 @@ canvas_ribbon:
   click_to_change: false
   mobile: false
 
-# Fluttering Ribbon („Ó‘B²Ê§)
+# Fluttering Ribbon (å‹•æ…‹å½©å¸¶)
 canvas_fluttering_ribbon:
   enable: true
   mobile: true
@@ -558,56 +559,67 @@ canvas_fluttering_ribbon:
 # canvas_nest
 # https://github.com/hustcc/canvas-nest.js
 canvas_nest:
-  enable: false
+  enable: true
   color: '0,0,255' #color of lines, default: '0,0,0'; RGB values: (R,G,B).(note: use ',' to separate.)
-  opacity: 0.7 # the opacity of line (0~1), default: 0.5.
+  opacity: 0.5 # the opacity of line (0~1), default: 0.5.
   zIndex: -1 # z-index property of the background, default: -1.
   count: 99 # the number of lines, default: 99.
   mobile: false
 
-# Typewriter Effect (´ò×ÖĞ§¹û)
+# Typewriter Effect (æ‰“å­—æ•ˆæœ)
 # https://github.com/disjukr/activate-power-mode
 activate_power_mode:
   enable: true
-  colorful: true # open particle animation (Ã°¹âÌØĞ§)
-  shake: false #  open shake (¶¶„ÓÌØĞ§)
+  colorful: true # open particle animation (å†’å…‰ç‰¹æ•ˆ)
+  shake: false #  open shake (æŠ–å‹•ç‰¹æ•ˆ)
   mobile: true
 
-# Mouse click effects: fireworks (Êó˜Ëüc“ôĞ§¹û: ŸŸ»ğÌØĞ§)
+# Mouse click effects: fireworks (é¼ æ¨™é»æ“Šæ•ˆæœ: ç…™ç«ç‰¹æ•ˆ)
 fireworks:
-  enable: false
+  enable: true
   zIndex: 9999 # -1 or 9999
-  mobile: false
+  mobile: true
 
-# Mouse click effects: Heart symbol (Êó˜Ëüc“ôĞ§¹û: ÛĞÄ)
+# Mouse click effects: Heart symbol (é¼ æ¨™é»æ“Šæ•ˆæœ: æ„›å¿ƒ)
 click_heart:
   enable: false
   mobile: false
 
-# Mouse click effects: words (Êó˜Ëüc“ôĞ§¹û: ÎÄ×Ö)
+# Mouse click effects: words (é¼ æ¨™é»æ“Šæ•ˆæœ: æ–‡å­—)
 ClickShowText:
-  enable: false
+  enable: true
   text:
-    # - I
-    # - LOVE
-    # - YOU
-  fontSize: 15px
+    - Dfs
+    - Bfs
+    - Dijkstra
+    - Spfa
+    - Floyd
+    - Kruskal
+    - Dp
+    - BSGS
+    - A*
+    - RMQ
+    - CDQ
+    - FFT
+    - NNT
+    - Ploya
+  fontSize: 20px
   random: false
-  mobile: false
+  mobile: true
 
-# Default display mode (¾WÕ¾Ä¬ÕJµÄï@Ê¾Ä£Ê½)
+# Default display mode (ç¶²ç«™é»˜èªçš„é¡¯ç¤ºæ¨¡å¼)
 # light (default) / dark
 display_mode: light
 
-# Beautify (ÃÀ»¯í“Ãæï@Ê¾)
+# Beautify (ç¾åŒ–é é¢é¡¯ç¤º)
 beautify:
-  enable: true
+  enable: false  # å»æ‰æ ‡é¢˜å‰çš„é“¾æ¥å›¾æ ‡
   field: site # site/post
   title-prefix-icon: '\f0c1'
   title-prefix-icon-color: '#F47466'
 
 # Global font settings
-# Don't modify the following settings unless you know how they work (·Ç±ØÒª²»ÒªĞŞ¸Ä)
+# Don't modify the following settings unless you know how they work (éå¿…è¦ä¸è¦ä¿®æ”¹)
 font:
   global-font-size:
   code-font-size:
@@ -615,42 +627,42 @@ font:
   code-font-family:
 
 # Font settings for the site title and site subtitle
-# ×óÉÏ½Ç¾WÕ¾Ãû×Ö Ö÷í“¾ÓÖĞ¾WÕ¾Ãû×Ö
+# å·¦ä¸Šè§’ç¶²ç«™åå­— ä¸»é å±…ä¸­ç¶²ç«™åå­—
 blog_title_font:
   font_link: https://fonts.googleapis.com/css?family=Titillium+Web&display=swap
   font-family: Titillium Web, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft JhengHei', 'Microsoft YaHei', sans-serif
 
 
-# The setting of divider icon (Ë®Æ½·Ö¸ô¾€ˆD˜ËÔOÖÃ)
+# The setting of divider icon (æ°´å¹³åˆ†éš”ç·šåœ–æ¨™è¨­ç½®)
 hr_icon:
   enable: true
   icon: # the unicode value of Font Awesome icon, such as '\3423'
   icon-top:
 
-# the subtitle on homepage (Ö÷í“subtitle)
+# the subtitle on homepage (ä¸»é subtitle)
 subtitle:
   enable: true
-  # Typewriter Effect (´ò×ÖĞ§¹û)
+  # Typewriter Effect (æ‰“å­—æ•ˆæœ)
   effect: true
   startDelay: 300 # time before typing starts in milliseconds
   typeSpeed: 150 # type speed in milliseconds
   backSpeed: 50 # backspacing speed in milliseconds
-  # Customize typed.js (ÅäÖÃtyped.js)
+  # Customize typed.js (é…ç½®typed.js)
   # https://github.com/mattboldt/typed.js/#customization
   typed_option:
   loop: true
   source: 1
-  # source: 1  Õ{ÓÃÒ»ÑÔ¾WµÄÒ»¾äÔ’£¨º†ów£© https://hitokoto.cn/
-  # source: 2  Õ{ÓÃÒ»¾ä¾W£¨º†ów£© http://yijuzhan.com/
-  # source: 3  Õ{ÓÃ½ñÈÕÔŠÔ~£¨º†ów£© https://www.jinrishici.com/
-  # subtitle •şÏÈï@Ê¾ source , ÔÙï@Ê¾ sub µÄƒÈÈİ
+  # source: 1  èª¿ç”¨ä¸€è¨€ç¶²çš„ä¸€å¥è©±ï¼ˆç°¡é«”ï¼‰ https://hitokoto.cn/
+  # source: 2  èª¿ç”¨ä¸€å¥ç¶²ï¼ˆç°¡é«”ï¼‰ http://yijuzhan.com/
+  # source: 3  èª¿ç”¨ä»Šæ—¥è©©è©ï¼ˆç°¡é«”ï¼‰ https://www.jinrishici.com/
+  # subtitle æœƒå…ˆé¡¯ç¤º source , å†é¡¯ç¤º sub çš„å…§å®¹
   
-  # Èç¹ûêPé]´ò×ÖĞ§¹û£¬subtitle Ö»•şï@Ê¾ sub µÄµÚÒ»ĞĞÎÄ×Ö
+  # å¦‚æœé—œé–‰æ‰“å­—æ•ˆæœï¼Œsubtitle åªæœƒé¡¯ç¤º sub çš„ç¬¬ä¸€è¡Œæ–‡å­—
   sub:
     - Whatever is worth doing is worth doing well, I'll think of you every step of the way
     - Never put off till tomorrow what you can do today
 
-# Loading Animation (¼Óİd„Ó®‹)
+# Loading Animation (åŠ è¼‰å‹•ç•«)
 preloader:
   enable: true
   # source
@@ -660,7 +672,7 @@ preloader:
   # pace theme (see https://codebyzach.github.io/pace/)
   pace_css_url:
 
-# aside (‚Èß…™Ú)
+# aside (å´é‚Šæ¬„)
 # --------------------------------------
 
 aside:
@@ -683,7 +695,7 @@ aside:
       link: https://codeforces.com/profile/2607563994
   card_announcement:
     enable: true
-    content: Welcome to my blog, here is the world of learning~
+    content: '<b>ğŸ“Œ ä½¿ç”¨æŒ‡å—</b><br>æœ¬ç«™ä¸»çº¿ï¼š<b>C++ è¯­æ³•åŸºç¡€ â†’ C++ ç«èµ›ç®—æ³•ï¼ˆåŸºç¡€ç®—æ³• / æ•°æ®ç»“æ„ï¼‰</b>ï¼›åç»­ä¼šæŒç»­æ›´æ–°ç«èµ›ç®—æ³•æ–¹å‘çš„å†…å®¹ã€‚<br>å¤‡è€ƒèµ„æ–™ï¼šCSP åˆèµ›æ¨¡æ‹Ÿå·ã€GESP å®¢è§‚é¢˜ / ç¼–ç¨‹é¢˜ã€å¤©æ¢¯èµ›å†²åˆºç¯‡ï¼Œéƒ½åœ¨ <a href="/guide/">å­¦ä¹ å¯¼èˆª</a> é‡Œå¯ç›´è¾¾ã€‚<br>ã€ŒC++ ä¿¡å¥¥æ•°å­¦åŸºç¡€ã€å±äºæ‹“å±•å†…å®¹ï¼ŒæŒ‰éœ€æŸ¥é˜…ã€‚æ–‡ç« å…¬å¼è¾ƒå¤šï¼Œå»ºè®®ç”¨ç”µè„‘æµè§ˆï¼›å‘ç°é”™è¯¯æ¬¢è¿ç•™è¨€æŒ‡æ­£ã€‚'
   card_recent_post:
     enable: true
     limit: 5 # if set 0 will show all
@@ -702,7 +714,7 @@ aside:
   card_archives:
     enable: true
     type: monthly # yearly or monthly
-    format: MMMM YYYY # eg: YYYYÄêMMÔÂ
+    format: MMMM YYYY # eg: YYYYå¹´MMæœˆ
     order: -1 # Sort of order. 1, asc for ascending; -1, desc for descending
     limit: 8 # if set 0 will show all
     sort_order: # Don't modify the setting unless you know how it works
@@ -713,13 +725,13 @@ aside:
     sort_order: # Don't modify the setting unless you know how it works
 
 # busuanzi count for PV / UV in site
-# ÔL†–ÈË”µ
+# è¨ªå•äººæ•¸
 busuanzi:
   site_uv: true
   site_pv: true
   page_pv: true
 
-# Time difference between publish date and now (¾Wí“ß\ĞĞ•rég)
+# Time difference between publish date and now (ç¶²é é‹è¡Œæ™‚é–“)
 # Formal: Month/Day/Year Time or Year/Month/Day Time
 runtimeshow:
   enable: true
@@ -727,30 +739,30 @@ runtimeshow:
 
 # Aside widget - Newest Comments
 newest_comments:
-  enable: true
+  enable: false
   sort_order: # Don't modify the setting unless you know how it works
   limit: 6
   storage: 10 # unit: mins, save data to localStorage
   avatar: true
 
-# Bottom right button (ÓÒÏÂ½Ç°´âo)
+# Bottom right button (å³ä¸‹è§’æŒ‰éˆ•)
 # --------------------------------------
 
-# Conversion between Traditional and Simplified Chinese (º†·±ŞD“Q)
+# Conversion between Traditional and Simplified Chinese (ç°¡ç¹è½‰æ›)
 translate:
   enable: false
   # The text of a button
-  default: ·±
-  # the language of website (1 - Traditional Chinese/ 2 - Simplified Chinese£©
+  default: ç¹
+  # the language of website (1 - Traditional Chinese/ 2 - Simplified Chineseï¼‰
   defaultEncoding: 2
   # Time delay
   translateDelay: 0
   # The text of the button when the language is Simplified Chinese
-  msgToTraditionalChinese: '·±'
+  msgToTraditionalChinese: 'ç¹'
   # The text of the button when the language is Traditional Chinese
-  msgToSimplifiedChinese: 'º†'
+  msgToSimplifiedChinese: 'ç°¡'
 
-# Read Mode (é‡×xÄ£Ê½)
+# Read Mode (é–²è®€æ¨¡å¼)
 readmode: true
 
 # dark mode
@@ -758,7 +770,7 @@ darkmode:
   enable: true
   # Toggle Button to switch dark/light mode
   button: true
-  # Switch dark/light mode automatically (×Ô„ÓÇĞ“Q dark modeºÍ light mode)
+  # Switch dark/light mode automatically (è‡ªå‹•åˆ‡æ› dark modeå’Œ light mode)
   # autoChangeMode: 1  Following System Settings, if the system doesn't support dark mode, it will switch dark mode between 6 pm to 6 am
   # autoChangeMode: 2  Switch dark mode between 6 pm to 6 am
   # autoChangeMode: false
@@ -767,17 +779,17 @@ darkmode:
 # show scroll percent in scroll-to-top button
 rightside_scroll_percent: false
 
-# Don't modify the following settings unless you know how they work (·Ç±ØÒªÕˆ²»ÒªĞŞ¸Ä )
+# Don't modify the following settings unless you know how they work (éå¿…è¦è«‹ä¸è¦ä¿®æ”¹ )
 # Choose: readmode,translate,darkmode,hideAside,toc,chat,comment
-# Don't repeat ²»ÒªÖØÑ}
+# Don't repeat ä¸è¦é‡è¤‡
 rightside_item_order:
   enable: false
   hide: # readmode,translate,darkmode,hideAside
   show: # toc,chat,comment
 
-# Lightbox (ˆDÆ¬´óˆD²é¿´Ä£Ê½)
+# Lightbox (åœ–ç‰‡å¤§åœ–æŸ¥çœ‹æ¨¡å¼)
 # --------------------------------------
-# You can only choose one, or neither (Ö»ÄÜßx“ñÒ»‚€ »òÕß ƒÉ‚€¶¼²»ßx)
+# You can only choose one, or neither (åªèƒ½é¸æ“‡ä¸€å€‹ æˆ–è€… å…©å€‹éƒ½ä¸é¸)
 
 # medium-zoom
 # https://github.com/francoischalifour/medium-zoom
@@ -787,17 +799,20 @@ medium_zoom: false
 # http://fancyapps.com/fancybox/3/
 fancybox: true
 
-# Tag Plugins settings (˜Ë»`Íâ’ì)
+# Tag Plugins settings (æ¨™ç±¤å¤–æ›)
 # --------------------------------------
 
 # mermaid
 # see https://github.com/mermaid-js/mermaid
+# Mermaid
+# è¯´æ˜ï¼šæœ¬ç«™æ²¡æœ‰ mermaid å›¾è¡¨ï¼›åŸé…ç½®é‡Œçš„ theme.mermaid.version ç¼ºå¤±ï¼Œ
+# ä¼šåœ¨æ¯ä¸ªé¡µé¢æ³¨å…¥ä¸€æ¡ https://unpkg.com/mermaid@undefined/... çš„å¤±æ•ˆè¯·æ±‚ï¼Œ
+# ç™½ç­‰ä¸€ä¸ªç½‘ç»œè¶…æ—¶ï¼Œå› æ­¤è¿™é‡Œå…³é—­ã€‚ï¼ˆå°†æ¥è¦ç”¨ mermaid æ—¶å†æ‰“å¼€å¹¶é…å¥½ versionï¼‰
 mermaid:
-  enable: true
-  # built-in themes: default/forest/dark/neutral
-  theme:
-    light: default
-    dark: dark
+  enable: false
+  theme: default
+  cdn: 
+
 
 # Note (Bootstrap Callout)
 note:
@@ -829,10 +844,10 @@ aplayerInject:
   enable: false
   per_page: true
 
-# Snackbar (Toast Notification —´°)
+# Snackbar (Toast Notification å½ˆçª—)
 # https://github.com/polonel/SnackBar
-# position —´°Î»ÖÃ
-# ¿Éßx top-left / top-center / top-right / bottom-left / bottom-center / bottom-right
+# position å½ˆçª—ä½ç½®
+# å¯é¸ top-left / top-center / top-right / bottom-left / bottom-center / bottom-right
 snackbar:
   enable: false
   position: bottom-left
@@ -840,16 +855,16 @@ snackbar:
   bg_dark: '#1f1f1f' # The background color of Toast Notification in dark mode
 
 # https://instant.page/
-# prefetch (îA¼Óİd)
-instantpage: false
+# prefetch (é åŠ è¼‰)
+instantpage: true
 
 # https://github.com/vinta/pangu.js
-# Insert a space between Chinese character and English character (ÖĞÓ¢ÎÄÖ®égÌí¼Ó¿Õ¸ñ)
+# Insert a space between Chinese character and English character (ä¸­è‹±æ–‡ä¹‹é–“æ·»åŠ ç©ºæ ¼)
 pangu:
   enable: false
   field: site # site/post
 
-# Lazyload (ˆDÆ¬‘Ğ¼Óİd)
+# Lazyload (åœ–ç‰‡æ‡¶åŠ è¼‰)
 # https://github.com/verlok/vanilla-lazyload
 lazyload:
   enable: false
@@ -886,23 +901,26 @@ css_prefix: true
 
 # Inject
 # Insert the code to head (before '</head>' tag) and the bottom (before '</body>' tag)
-# ²åÈë´úÂëµ½Í·²¿ </head> Ö®Ç° ºÍ µ×²¿ </body> Ö®Ç°
+# æ’å…¥ä»£ç åˆ°å¤´éƒ¨ </head> ä¹‹å‰ å’Œ åº•éƒ¨ </body> ä¹‹å‰
 inject:
   head:
     # - <link rel="stylesheet" href="/xxx.css">
+    - <meta name="google" content="notranslate">
+    - <meta name="google-site-verification" content="beaI97BzIuovEPRznvRyNR-4zDAgxpMvU8unP5EbtPc">
   bottom:
     # - <script src="xxxx"></script>
+    - <script src="/js/vendor/math-fit.js?v=2" defer></script>
 
 # CDN
 # Don't modify the following settings unless you know how they work
-# ·Ç±ØÒªÕˆ²»ÒªĞŞ¸Ä
+# éå¿…è¦è«‹ä¸è¦ä¿®æ”¹
 CDN:
-  # The CDN provider of internal scripts (Ö÷î}ƒÈ²¿ js µÄ cdn ÅäÖÃ)
+  # The CDN provider of internal scripts (ä¸»é¡Œå…§éƒ¨ js çš„ cdn é…ç½®)
   # option: local/jsdelivr/unpkg/cdnjs/custom
-  # Dev version can only choose. ( dev°æµÄÖ÷î}Ö»ÄÜÔOÖÃé local )
+  # Dev version can only choose. ( devç‰ˆçš„ä¸»é¡Œåªèƒ½è¨­ç½®ç‚º local )
   internal_provider: local
 
-  # The CDN provider of third party scripts (µÚÈı·½ js µÄ cdn ÅäÖÃ)
+  # The CDN provider of third party scripts (ç¬¬ä¸‰æ–¹ js çš„ cdn é…ç½®)
   # option: local/jsdelivr/unpkg/cdnjs/custom
   # when set it to local, you need to install hexo-butterfly-extjs
   third_party_provider: jsdelivr
@@ -915,6 +933,23 @@ CDN:
   custom_format:
 
   option:
+    # å›¾æ ‡å­—ä½“æ”¹ä¸ºæœ¬åœ°è‡ªæ‰˜ç®¡ï¼ˆsource/fontawesome/ï¼‰ï¼Œä¸å†ä¾èµ– cdn.jsdelivr.net
+    fontawesomeV6: /fontawesome/css/all.css
+    # ç¬¬ä¸‰æ–¹ JS/CSS ä¹Ÿæ”¹ä¸ºæœ¬åœ°è‡ªæ‰˜ç®¡ï¼ˆsource/js/vendorã€source/css/vendorï¼‰
+    # åŸå…ˆå…¨éƒ¨èµ° cdn.jsdelivr.netï¼Œç½‘ç»œä¸é€šæ—¶ä¼šä¸€ç›´ç­‰åˆ°è¶…æ—¶ï¼Œæ‹–æ…¢é¦–å±åŠ è½½
+    fancybox_v4: /js/vendor/fancybox.umd.min.js
+    fancybox_css_v4: /css/vendor/fancybox.min.css
+    pjax: /js/vendor/pjax.min.js
+    canvas_fluttering_ribbon: /js/vendor/canvas-fluttering-ribbon.min.js
+    canvas_nest: /js/vendor/canvas-nest.min.js
+    activate_power_mode: /js/vendor/activate-power-mode.min.js
+    ClickShowText: /js/vendor/click-show-text.min.js
+    typed: /js/vendor/typed.min.js
+    sharejs: /js/vendor/social-share.min.js
+    sharejs_css: /css/vendor/share.min.css
+    instantpage: /js/vendor/instantpage.js
+    mathjax: /mathjax/tex-mml-chtml.js
+    fireworks: /js/vendor/fireworks.min.js
     # main_css:
     # main:
     # utils:
@@ -955,7 +990,6 @@ CDN:
     # fireworks:
     # click_heart:
     # ClickShowText:
-    # fontawesomeV6:
     # flickr_justified_gallery_js:
     # flickr_justified_gallery_css:
     # aplayer_css:

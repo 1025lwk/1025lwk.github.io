@@ -1,123 +1,65 @@
 ---
-title: 介绍
+title: 个人博客简介
 date: 2023-02-02 11:24:09
 layout: "about"
-
+description: "1025 —— C++ 信奥教练，ACM 区域赛铜牌、全国邀请赛金牌。博客持续更新 C++ 语法、竞赛算法、CSP/GESP/天梯赛备考讲义。"
 ---
 
+# 你好，我是 1025 👋
 
+> C++ 信奥教练 · ACM 区域赛铜牌 · 全国邀请赛金牌
 
-# 个人博客
+## 🎯 关于我
 
+- **C++ 信息学奥赛教练**：现在的主要工作，就是教孩子们学 C++、打信奥。
+- **竞赛选手出身**：ACM 区域赛铜牌、全国邀请赛金牌。
+- **教学成果**：带出 **20+ 名 CSP 一等奖**学员、**80+ 名 GESP 高分通过**学员。
 
+从赛场到讲台，我一直在做同一件事：把信息学竞赛学好，再把学到的讲清楚。这个博客是我的讲义仓库和学习笔记，也希望能帮到正在学 C++ 的你。
 
-### 介绍
+## 📚 博客内容全景
 
-* 喜欢用cin和cout的程序猿小白(,,Ծ‸Ծ,, )
-* 致力于更有效的学习！！！
-* 博客记录学习的过程碎片~
+目前博客已整理 **221 篇**原创讲义，覆盖从 C++ 入门到信奥备考的完整路线：
 
+| 板块 | 篇数 | 讲什么 |
+| --- | :-: | --- |
+| [C++ 语法基础](/categories/C-语法基础/) | 13 | 变量、分支与循环、数组、函数、结构体、指针 |
+| [C++ 竞赛算法](/categories/C-竞赛算法/) | 14 | [基础算法](/categories/C-竞赛算法/基础算法/) 9 篇 + [数据结构](/categories/C-竞赛算法/数据结构/) 5 篇 |
+| [计算机基础知识](/categories/计算机基础知识/) | 10 | 计算机发展史、硬件、软件、进制与编码、网络、信息安全 |
+| [CSP 初赛模拟卷](/categories/CSP-初赛模拟卷/) | 10 | 2020–2025 CSP-J/S 初赛模拟卷（带答案） |
+| [GESP 1~8级客观题知识点归纳](/categories/GESP-1-8级客观题知识点归纳/) | 52 | GESP 一级~八级考纲客观题知识点梳理 |
+| [GESP 1~8编程题知识点大全](/categories/GESP-1-8编程题知识点大全/) | 35 | GESP 一级~六级编程题专题与真题 |
+| [天梯赛国奖冲刺篇](/categories/天梯赛国奖冲刺篇/) | 17 | L1 / L2 / L2~L3 分阶段训练与真题参考代码 |
+| [C++ 信奥数学基础](/categories/C-信奥数学基础/) | 53 | 数论、排列组合、概率、几何等数学拓展 |
+| [C++ 招生标准化流程步骤](/categories/C-招生标准化流程步骤/) | 5 | 体验课、学习规划模板、课后反馈与讲义制作标准 |
 
+另有 CSP-J/S 备考、语法入门、Python、深度学习、游戏开发、算法模板、经验技巧等小板块。
 
+**其中[C++ 竞赛算法](/categories/C-竞赛算法/)** 是博客接下来主要更新的方向：
+- 基础算法：STL、递归与递推、排序、位运算、前缀和与差分、二分、双指针、高精度、贪心；
+- 数据结构：栈与单调栈、队列与单调队列、链表与树/图的存储、优先队列（堆）、并查集。
 
-###  我的初始板子(๑¯ω¯๑)：
+## 🧭 推荐阅读路线
 
-```c++
-#include <bits/stdc++.h>
+1. **零基础**：从 [C++ 语法基础](/categories/C-语法基础/) 开始；
+2. **算法进阶**：[C++ 竞赛算法](/categories/C-竞赛算法/) → 基础算法 → 数据结构；
+3. **备考冲刺**：[CSP 初赛模拟卷](/categories/CSP-初赛模拟卷/) · [GESP 客观题](/categories/GESP-1-8级客观题知识点归纳/) · [GESP 编程题](/categories/GESP-1-8编程题知识点大全/) · [天梯赛国奖冲刺篇](/categories/天梯赛国奖冲刺篇/)；
+4. **学有余力**：[C++ 信奥数学基础](/categories/C-信奥数学基础/) 作为拓展内容，按需查阅。
 
-#define x first
-#define y second
+完整路线和每类直达链接见 👉 [**学习导航**](/guide/)
 
-#define int long long
+## ✍️ 我的讲义怎么写
 
-using namespace std;
+- 按「概念 → 公式/原理 → 代码示例 → 真题训练」的顺序组织，尽量讲得通俗易懂；
+- 每篇聚焦一个知识点，篇幅适中，适合课前预习、课后复习和赛前查阅；
+- 内容会持续修订，发现错误欢迎在评论区指出。
 
-typedef pair<int,int> PII;
+## 📮 联系与版权
 
-typedef long long LL;
+- 联系方式（微信）：**lwk_1025_xp**
+- 欢迎在文章评论区留言交流，指出错误或提建议；
+- 转载注明出处，不得用于商业用途；内容仅供学习参考。
 
-const int N=1e6+10;
+## ⚙️ 关于本站
 
-int a[N],b[N];
-int T,n,m,k;   
-
-
-void slove()
-{
-    //此处解题
-}
-
-
-signed main()
-{
-    ios::sync_with_stdio(false);
-	
-    cin.tie(nullptr),cout.tie(nullptr);
-	
-    cin>>T;
-	
-    while(T--) slove();
-	
-    return 0;
-}
-```
-
-  
-
-### 使用说明
-
-1. 转发注明出处！！！
-2. 自己使用的模板，望大家批评指正~
-3. 可供学习参考。
-
-
-
-### 主要功能
-
-1. Fork 本仓库；
-2. 使用 master 分支；
-3. 提交参考代码；
-4. 有问题反馈评论；
-5. 不得发表不正当言论！！！
-6. 还有好多内容没有完善。。。敬请谅解~
-
----
-
-
-
-### 提供git上传仓库教程：
-
-* git下载地址：https://npm.taobao.org/mirrors/git-for-windows/
-
-  
-
-### 基于git搭建hexo博客教程
-
-* 1.右键打开Git Bash，输入如下命令，配置git操作的用户名、邮箱：
-    $ git config --global user.name "你的名字或昵称"
-    $ git config --global user.email "你的邮箱"
-* 2.配置ssh公钥：
-    在Git Bash中输入如下命令，生成SSH key：
-    $ ssh-keygen -t rsa -C "你的邮箱"
-* 3.输入如下第1行命令，打印刚才生成的SSH key：
-    $ cat ~/.ssh/id_rsa.pub
-* 4.主页右上角 「个人设置」->「安全设置」->「SSH公钥」->「添加公钥」 ，复制生成的 public key，添加到当前账户中。
-
-* 5.测试SSH key是否配置ok：
-   $ ssh -T git@github.com
-   Hi XXX! You've successfully authenticated, but GITEE.COM does not provide shell access.
-
-### 上传文件操作
-* $ git add .                          #将当前目录所有文件添加到git暂存区
-* $ git commit -m "my commit"          #提交并备注提交信息
-* $ git push                           #将本地提交推送到远程仓库
-
-
-### 下载文件操作
-* 打开==自己账号==下的仓库，点击 “克隆/下载” 按钮，选择 “SSH”, 点击“复制”
-* $ git clone git@github.com
-
-### hexo 部署命令：
-* $ cd 你的博客文件夹
-* $ hexo cl && hexo g && hexo s 
-* $ hexo d （部署）  
+使用 Hexo + Butterfly 搭建，托管在 [GitHub Pages](https://1025lwk.github.io/)。

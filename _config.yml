@@ -1,19 +1,19 @@
-﻿# Hexo Configuration
+# Hexo Configuration
 ## Docs: https://hexo.io/docs/configuration.html
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
 title: 1025's Blog
 subtitle: Blog
-description:
-keywords: 博客，blog
+description: 1025 —— C++ 信奥教练，ACM 区域赛铜牌、全国邀请赛金牌。持续更新 C++ 语法、竞赛算法、CSP/GESP/天梯赛备考讲义。
+keywords: C++ 信奥, 信息学奥赛, C++ 竞赛算法, CSP-J/S, GESP, 天梯赛, 算法讲义, 1025
 author: 1025
-languae: zh-CN
+language: zh-CN
 timezone: 
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url:  https://lwkblog.gitee.io
+url: https://1025lwk.github.io
 # permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
@@ -119,6 +119,7 @@ markdown_it_plus:
     typographer: true
     quotes: '“”‘’'
   plugins:
+    - markdown-it-mermaid
   anchors:	
     level: 2
     collisionSuffix: 'v'
@@ -133,3 +134,67 @@ math:
     enable: true
     specific: false
     engine: katex
+
+
+# mermaid chart  
+mermaid: ## mermaid url https://github.com/knsv/mermaid  
+  enable: true  # default true  
+  version: "7.1.2" # default v7.1.2  
+  options:  # find more api options from https://github.com/knsv/mermaid/blob/master/src/mermaidAPI.js  
+    #startOnload: true  // default true
+
+# hexo-tag-aplayer
+# 关闭自动注入：插件默认会把 <link>/<script> 标签拼到 public/ 下每个静态资源的开头，
+# 导致 source 里新增的 css 文件（例如本地图标字体 source/fontawesome/css/all.css）
+# 头部混入 HTML 标签、变成非法 CSS。
+aplayer:
+  asset_inject: false
+
+# 压缩 HTML / CSS / JS（hexo-neat），减小页面体积、加快加载
+neat_enable: true
+neat_html:
+  enable: true
+  exclude:
+  removeComments: true
+  collapseWhitespace: true
+  minifyJS: false
+  minifyCSS: false
+neat_css:
+  enable: true
+  exclude:
+    - '*.min.css'
+neat_js:
+  enable: false
+  mangle: false
+  exclude:
+    - '*.min.js'
+
+# 课程原始资料目录（内含大量 Marp 幻灯片 markdown / 扫描 PDF 来源材料）：
+# 它们不是博客文章，只作为素材保留在 source/_posts 下供 import 脚本读取。
+# 这里让 Hexo 跳过这些目录，避免把素材 md 当成文章解析（会报 YAML / 重复文章）。
+ignore:
+  - "**/_posts/C++基础语法/**"
+  - "**/_posts/C++数学知识点大全/**"
+  - "**/_posts/C++算法阶段知识大纲/**"
+  - "**/_posts/C++算法之路攻略/**"
+  - "**/_posts/CSP-J-S初赛知识点大全（md）/**"
+  - "**/_posts/CSP-J-S复赛知识点大全（md）/**"
+  - "**/_posts/CSP-J初赛训练+真题题解/**"
+  - "**/_posts/CSP-J复赛真题题解/**"
+  - "**/_posts/CSP-S复赛真题题解/**"
+  - "**/_posts/GESP1~2级客观题知识点大全/**"
+  - "**/_posts/GESP1~6级编程题真题解析/**"
+  - "**/_posts/GESP1~6级编程题知识点大全/**"
+  - "**/_posts/GESP1~8级客观题知识点大全/**"
+  - "**/_posts/GESP往期真题/**"
+  - "**/_posts/蓝桥等级考前置知识/**"
+  - "**/_posts/全国青少年信息素养大赛（CIE）/**"
+  - "**/ACK编程工作室/**"
+  - "**/mathjax/**"
+
+# hexo-generator-search: custom template normalising the leading '//'
+search:
+  path: search.xml
+  field: post
+  content: true
+  template: tools/search-template.xml

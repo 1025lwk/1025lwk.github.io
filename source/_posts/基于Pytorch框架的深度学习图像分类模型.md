@@ -1,11 +1,13 @@
 ---
 title: 基于Pytorch框架的深度学习图像分类模型
 date: 2023/3/15 18:06:41
-description: 展示了图像分类数据集和图像识别经典模型，并给出了基于pytorch框架的模板。
+description: "用 PyTorch 搭建图像分类模型的实践：数据集、经典模型与训练模板。"
 
-categories: Deeplearn
+categories:
+  - "深度学习"
+  - "图像分类"
 tags: 深度学习
-cover: https://pic1.zhimg.com/v2-5ea151d43c0ebb13546985d225ac256a_1200x500.jpg
+cover: /img/posts/pytorch.jpg
 ---
 
 
@@ -14,9 +16,9 @@ cover: https://pic1.zhimg.com/v2-5ea151d43c0ebb13546985d225ac256a_1200x500.jpg
 
 ---
 
-* 1.脚本为本人总结，如有使用注明出处。
-* 2.模型基于Pytorch框架实现及训练。
-* 3.脚本内有注释。
+* 1、脚本为本人总结，如有使用注明出处。
+* 2、模型基于Pytorch框架实现及训练。
+* 3、脚本内有注释。
 
 ---
 
