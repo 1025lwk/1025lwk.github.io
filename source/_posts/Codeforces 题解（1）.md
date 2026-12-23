@@ -19,6 +19,7 @@ cover: /img/posts/codeforces.jpg
 * 1、题解为本人原作，如有使用注明出处。
 * 2、如有改进地方欢迎批评指正~
 
+---
 
 
 ## 题目一：[Problem - 1925D - Codeforces](https://codeforces.com/problemset/problem/1925/D)
