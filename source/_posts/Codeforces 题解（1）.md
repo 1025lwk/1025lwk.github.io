@@ -1,5 +1,5 @@
 ---
-title: Codeforces 题解（1）
+title: Codeforces题解（1）
 date: 2024/6/6 21:06:41
 description: "几道 Codeforces 题目的题解与思路分析，含组合数学、期望等做法。"
 
