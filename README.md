@@ -29,6 +29,16 @@ hexo g && hexo d         # 构建并部署到 main
 git add -A && git commit -m "update" && git push   # 源码也推回 hexo 分支
 ```
 
+## 日常快速部署（只有文章改动时）
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File tools\deploy-blog.ps1 -Message "content: update articles"
+```
+
+脚本会完成 clean、build、提交并推送 `hexo`、同步部署缓存和部署 `main`，最后校验远端提交。GitHub Pages 通常在 30–60 秒后自动刷新，脚本不会轮询等待。
+
+只有文章总数、分类/课程结构、学习路线、页面链接或作者信息可能变化时，才需要检查 [学习导航](source/guide/index.md) 和 [关于我](source/about/index.md)；纯正文修订、排版修复或清理未引用附件通常不需要修改它们。
+
 - `node_modules/`、`public/`、`db.json`、`.deploy_git/`、`_archive/`、`.dsh-tmp/` 不入库（见 `.gitignore`）。
 - 部署用的是 `hexo-deployer-git`：它会自己把 `public/` 同步到 `.deploy_git/` 并 push 到 `main`。
 - 如果 push 报 `Connection to github.com closed by remote host`，重试一次即可。
