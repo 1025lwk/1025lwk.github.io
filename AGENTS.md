@@ -19,6 +19,13 @@
    脚本不会等待 GitHub Pages 刷新（通常 30–60 秒自动生效）。除非用户要求确认线上页面或推送/部署失败，不需要再拉取网页逐项验证。
 4. 只汇报简短结果：源码提交号、站点提交号、生成文件数；如有必要再说明是否检查了学习导航/关于我。
 
+## 新增或整理文章时
+
+- 先参照同一分类下最新文章的格式补全 front matter，保持字段顺序和引号风格：`title`、`date`、`description`、`categories`、`tags`、`top_img`、`cover`、`permalink`、`mathjax`。
+- 封面放入 `source/images/covers/` 并写入 `cover`；固定链接使用新的 `permalink`，不要改动既有文章的地址。
+- 标题由 `title` 管理，正文不再重复同名 H1；小节从 `##` 开始，行内公式使用 `$...$`（定界符内不留首尾空格），选择题使用连续的有序列表和缩进的 A–D 选项。
+- 文章总数、分类篇数或课程结构变化时，同步更新 `source/guide/index.md` 和 `source/about/index.md` 的篇数与简介。
+
 ## 稳定的环境事实
 
 - 仓库有两个分支：`hexo` 是源码，`main` 是 Hexo 生成的静态站点，不要手改 `main`。

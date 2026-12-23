@@ -1,5 +1,5 @@
 ---
-title: Python 语法基础
+title: Python语法基础
 date: 2025/3/3 10:23:56 
 description: "Python 语法入门笔记：变量、数据类型、分支循环、函数、列表、字典等基础知识。"
 
