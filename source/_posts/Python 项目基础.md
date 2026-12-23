@@ -3,6 +3,7 @@ title: Python项目基础
 date: 2025/3/3 9:28:16 
 description: "Python 项目实践：用 turtle 绘图、小游戏等案例巩固语法，适合学完基础后上手练习。"
 
+sticky: 1
 categories:
   - "语法入门"
   - "Python 基础"
