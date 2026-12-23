@@ -91,6 +91,11 @@ span.mathjax-overflow
   padding: 0 2px
   max-width: 100%
   vertical-align: bottom
+  // Inline math shouldn't show a scrollbar for a few pixels of glyph overhang.
+  scrollbar-width: none
+
+  &::-webkit-scrollbar
+    display: none
 
 .aplayer
   color: $font-black

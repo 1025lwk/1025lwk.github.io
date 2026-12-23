@@ -950,7 +950,7 @@ CDN:
     instantpage: /js/vendor/instantpage.js
     mathjax: /mathjax/tex-mml-chtml.js
     fireworks: /js/vendor/fireworks.min.js
-    # main_css:
+    main_css: /css/index.css?v=20261223-mathfix
     # main:
     # utils:
     # translate:
