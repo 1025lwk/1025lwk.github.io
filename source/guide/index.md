@@ -32,7 +32,7 @@ description: 按学习路线快速找到想看的 C++ 信奥讲义
 | --- | --- | --- |
 | [CSP 初赛模拟卷 →](/categories/CSP-初赛模拟卷/) | 10 | 2020–2025 CSP-J/S 初赛模拟（带答案） |
 | [GESP 1~8级客观题知识点归纳 →](/categories/GESP-1-8级客观题知识点归纳/) | 52 | GESP 一级~八级客观题考点（可按级别筛选） |
-| [GESP 1~8编程题知识点大全 →](/categories/GESP-1-8编程题知识点大全/) | 35 | GESP 一级~六级编程题专题 |
+| [GESP 1~8编程题知识点大全 →](/categories/GESP-1-8编程题知识点大全/) | 40 | GESP 一级~七级编程题专题 |
 | [天梯赛国奖冲刺篇 →](/categories/天梯赛国奖冲刺篇/) | 17 | 天梯赛 L1 / L2 / L2~L3 分阶段训练与真题解析 |
 | [CSP-J/S 备考 →](/categories/CSP-J-S-备考/) | 2 | 初赛知识点速览、Codeforces 题解 |
 
