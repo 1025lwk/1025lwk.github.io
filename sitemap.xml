@@ -59,8 +59,13 @@
   <url><loc>https://1025lwk.github.io/lesson/gesp-programming/p33/</loc><lastmod>2026-12-23T08:55:42.106Z</lastmod><priority>0.8</priority></url>
   <url><loc>https://1025lwk.github.io/lesson/gesp-programming/p34/</loc><lastmod>2026-12-23T08:55:42.106Z</lastmod><priority>0.8</priority></url>
   <url><loc>https://1025lwk.github.io/lesson/gesp-programming/p35/</loc><lastmod>2026-12-23T08:55:42.107Z</lastmod><priority>0.8</priority></url>
+  <url><loc>https://1025lwk.github.io/lesson/gesp-programming/p36/</loc><lastmod>2026-12-27T09:31:20.381Z</lastmod><priority>0.8</priority></url>
+  <url><loc>https://1025lwk.github.io/lesson/gesp-programming/p37/</loc><lastmod>2026-12-27T09:28:06.639Z</lastmod><priority>0.8</priority></url>
+  <url><loc>https://1025lwk.github.io/lesson/gesp-programming/p38/</loc><lastmod>2026-12-27T09:28:06.641Z</lastmod><priority>0.8</priority></url>
   <url><loc>https://1025lwk.github.io/lesson/gesp-objective/g01/</loc><lastmod>2026-12-23T08:55:42.082Z</lastmod><priority>0.8</priority></url>
+  <url><loc>https://1025lwk.github.io/lesson/gesp-programming/p39/</loc><lastmod>2026-12-27T09:28:06.644Z</lastmod><priority>0.8</priority></url>
   <url><loc>https://1025lwk.github.io/lesson/gesp-objective/g02/</loc><lastmod>2026-12-23T08:55:42.082Z</lastmod><priority>0.8</priority></url>
+  <url><loc>https://1025lwk.github.io/lesson/gesp-programming/p40/</loc><lastmod>2026-12-27T09:28:06.645Z</lastmod><priority>0.8</priority></url>
   <url><loc>https://1025lwk.github.io/lesson/gesp-objective/g03/</loc><lastmod>2026-12-23T08:55:42.083Z</lastmod><priority>0.8</priority></url>
   <url><loc>https://1025lwk.github.io/lesson/gesp-objective/g04/</loc><lastmod>2026-12-23T08:55:42.083Z</lastmod><priority>0.8</priority></url>
   <url><loc>https://1025lwk.github.io/lesson/gesp-objective/g05/</loc><lastmod>2026-12-23T08:55:42.083Z</lastmod><priority>0.8</priority></url>
@@ -223,18 +228,18 @@
   <url><loc>https://1025lwk.github.io/2023/03/14/%E5%9F%BA%E4%BA%8EPytorch%E6%A1%86%E6%9E%B6%E7%9A%84%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%85%A5%E9%97%A8%E5%9F%BA%E7%A1%80/</loc><lastmod>2026-12-23T07:48:35.938Z</lastmod><priority>0.8</priority></url>
   <url><loc>https://1025lwk.github.io/2023/02/02/UE5%20%E5%9C%BA%E6%99%AF%E5%88%B6%E4%BD%9C/</loc><lastmod>2026-12-23T07:48:35.811Z</lastmod><priority>0.8</priority></url>
   <url><loc>https://1025lwk.github.io/2023/02/01/Unity%20%E6%B8%B8%E6%88%8F%E6%8E%A7%E5%88%B6%E5%9F%BA%E7%A1%80%E8%84%9A%E6%9C%AC/</loc><lastmod>2026-12-23T07:48:35.930Z</lastmod><priority>0.8</priority></url>
-  <url><loc>https://1025lwk.github.io/categories/index.html</loc><lastmod>2026-12-20T08:57:12.475Z</lastmod><priority>0.5</priority></url>
   <url><loc>https://1025lwk.github.io/archives/index.html</loc><lastmod>2026-12-20T08:57:12.475Z</lastmod><priority>0.5</priority></url>
-  <url><loc>https://1025lwk.github.io/about/index.html</loc><lastmod>2026-12-23T11:36:08.274Z</lastmod><priority>0.5</priority></url>
-  <url><loc>https://1025lwk.github.io/guide/index.html</loc><lastmod>2026-12-23T11:36:08.243Z</lastmod><priority>0.5</priority></url>
+  <url><loc>https://1025lwk.github.io/about/index.html</loc><lastmod>2026-12-27T09:28:29.217Z</lastmod><priority>0.5</priority></url>
+  <url><loc>https://1025lwk.github.io/categories/index.html</loc><lastmod>2026-12-20T08:57:12.475Z</lastmod><priority>0.5</priority></url>
+  <url><loc>https://1025lwk.github.io/guide/index.html</loc><lastmod>2026-12-27T09:28:29.188Z</lastmod><priority>0.5</priority></url>
   <url><loc>https://1025lwk.github.io/link/index.html</loc><lastmod>2026-12-20T08:57:12.476Z</lastmod><priority>0.5</priority></url>
-  <url><loc>https://1025lwk.github.io/tags/index.html</loc><lastmod>2026-12-23T08:54:46.382Z</lastmod><priority>0.5</priority></url>
   <url><loc>https://1025lwk.github.io/movie/index.html</loc><lastmod>2026-12-20T08:57:12.476Z</lastmod><priority>0.5</priority></url>
-  <url><loc>https://1025lwk.github.io/pictures/index.html</loc><lastmod>2026-12-23T07:48:38.186Z</lastmod><priority>0.5</priority></url>
   <url><loc>https://1025lwk.github.io/music/index.html</loc><lastmod>2026-12-20T08:57:12.476Z</lastmod><priority>0.5</priority></url>
+  <url><loc>https://1025lwk.github.io/pictures/index.html</loc><lastmod>2026-12-23T07:48:38.186Z</lastmod><priority>0.5</priority></url>
+  <url><loc>https://1025lwk.github.io/tags/index.html</loc><lastmod>2026-12-23T08:54:46.382Z</lastmod><priority>0.5</priority></url>
   <url><loc>https://1025lwk.github.io/pictures/image/index.html</loc><lastmod>2026-12-23T07:48:38.141Z</lastmod><priority>0.5</priority></url>
-  <url><loc>https://1025lwk.github.io/fontawesome/css/all.css</loc><lastmod>2026-12-23T07:48:36.408Z</lastmod><priority>0.5</priority></url>
   <url><loc>https://1025lwk.github.io/pictures/%E5%A3%81%E7%BA%B8/index.html</loc><lastmod>2026-12-23T07:48:38.187Z</lastmod><priority>0.5</priority></url>
+  <url><loc>https://1025lwk.github.io/fontawesome/css/all.css</loc><lastmod>2026-12-23T07:48:36.408Z</lastmod><priority>0.5</priority></url>
   <url><loc>https://1025lwk.github.io/categories/</loc><priority>0.4</priority></url>
   <url><loc>https://1025lwk.github.io/tags/</loc><priority>0.4</priority></url>
   <url><loc>https://1025lwk.github.io/archives/</loc><priority>0.4</priority></url>
