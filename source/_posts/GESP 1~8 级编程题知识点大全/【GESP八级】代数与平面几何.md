@@ -256,22 +256,14 @@ int main() {
 ## 七、洛谷练习索引
 | 层次 | 题目 | 对应方法 |
 | --- | --- | --- |
-| 基础 | <!-- 这是一个链接，标题为：B2014 与圆相关的计算 -->
-[B2014 与圆相关的计算](https://www.luogu.com.cn/problem/B2014) | 指定圆周率，区分直径、周长和面积 |
-| 基础 | <!-- 这是一个链接，标题为：AT_abc121_a White Cells -->
-[AT_abc121_a White Cells](https://www.luogu.com.cn/problem/AT_abc121_a) | 用剩余行数乘剩余列数，避免重复扣除 |
-| 基础 | <!-- 这是一个链接，标题为：B2030 计算线段长度 -->
-[B2030 计算线段长度](https://www.luogu.com.cn/problem/B2030) | 坐标差与勾股定理 |
-| 基础 | <!-- 这是一个链接，标题为：P5708 三角形面积 -->
-[P5708 三角形面积](https://www.luogu.com.cn/problem/P5708) | 三边求面积，保留半周长的小数 |
-| 应用 | <!-- 这是一个链接，标题为：B2031 计算三角形面积 -->
-[B2031 计算三角形面积](https://www.luogu.com.cn/problem/B2031) | 浮点坐标、两倍面积与绝对值 |
-| 应用 | <!-- 这是一个链接，标题为：B2029 大象喝水 -->
-[B2029 大象喝水](https://www.luogu.com.cn/problem/B2029) | 圆柱容积、升与立方厘米、桶数向上取整 |
-| 应用 | <!-- 这是一个链接，标题为：P1022 计算器的改良 -->
-[P1022 计算器的改良](https://www.luogu.com.cn/problem/P1022) | 解析字符串，合并系数，处理省略的 1 |
-| 拓展 | <!-- 这是一个链接，标题为：B3754 鸡兔同笼 -->
-[B3754 鸡兔同笼](https://www.luogu.com.cn/problem/B3754) | 三种动物，消元后求非负整数解的上下界 |
+| 基础 | [B2014 与圆相关的计算](https://www.luogu.com.cn/problem/B2014) | 指定圆周率，区分直径、周长和面积 |
+| 基础 | [AT_abc121_a White Cells](https://www.luogu.com.cn/problem/AT_abc121_a) | 用剩余行数乘剩余列数，避免重复扣除 |
+| 基础 | [B2030 计算线段长度](https://www.luogu.com.cn/problem/B2030) | 坐标差与勾股定理 |
+| 基础 | [P5708 三角形面积](https://www.luogu.com.cn/problem/P5708) | 三边求面积，保留半周长的小数 |
+| 应用 | [B2031 计算三角形面积](https://www.luogu.com.cn/problem/B2031) | 浮点坐标、两倍面积与绝对值 |
+| 应用 | [B2029 大象喝水](https://www.luogu.com.cn/problem/B2029) | 圆柱容积、升与立方厘米、桶数向上取整 |
+| 应用 | [P1022 计算器的改良](https://www.luogu.com.cn/problem/P1022) | 解析字符串，合并系数，处理省略的 1 |
+| 拓展 | [B3754 鸡兔同笼](https://www.luogu.com.cn/problem/B3754) | 三种动物，消元后求非负整数解的上下界 |
 
 
 ## 八、自测与答案

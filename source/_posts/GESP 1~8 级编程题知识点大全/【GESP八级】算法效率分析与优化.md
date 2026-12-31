@@ -339,22 +339,14 @@ int main() {
 ## 八、洛谷练习索引
 | 层次 | 题目 | 对应方法 |
 | --- | --- | --- |
-| 基础 | <!-- 这是一个链接，标题为：B2032 等差数列末项计算 -->
-[B2032 等差数列末项计算](https://www.luogu.com.cn/problem/B2032) | 前两项确定公差，直接求第 $n$ 项 |
-| 基础 | <!-- 这是一个链接，标题为：P2669 金币 -->
-[P2669 金币](https://www.luogu.com.cn/problem/P2669) | 按连续天数分组，处理最后一个不完整的组 |
-| 基础 | <!-- 这是一个链接，标题为：P2249 查找 -->
-[P2249 查找](https://www.luogu.com.cn/problem/P2249) | 第一个不小于目标的位置，检查末尾和相等条件 |
-| 应用 | <!-- 这是一个链接，标题为：P2415 集合求和 -->
-[P2415 集合求和](https://www.luogu.com.cn/problem/P2415) | 从枚举子集转成计算每个元素的贡献 |
-| 应用 | <!-- 这是一个链接，标题为：P1048 采药 -->
-[P1048 采药](https://www.luogu.com.cn/problem/P1048) | 容量倒序，一维数组保留上一轮数据 |
-| 八级样题 | <!-- 这是一个链接，标题为：P10288 区间 -->
-[P10288 区间](https://www.luogu.com.cn/problem/P10288) | 多组数据、有序位置表和两次二分 |
-| 进阶 | <!-- 这是一个链接，标题为：P1908 逆序对 -->
-[P1908 逆序对](https://www.luogu.com.cn/problem/P1908) | 合并有序段时批量计数，答案用 64 位整数 |
-| 拓展 | <!-- 这是一个链接，标题为：AT_abc293_e Geometric Progression -->
-[AT_abc293_e Geometric Progression](https://www.luogu.com.cn/problem/AT_abc293_e) | 等比数列按长度翻倍，同时维护幂与和 |
+| 基础 | [B2032 等差数列末项计算](https://www.luogu.com.cn/problem/B2032) | 前两项确定公差，直接求第 $n$ 项 |
+| 基础 | [P2669 金币](https://www.luogu.com.cn/problem/P2669) | 按连续天数分组，处理最后一个不完整的组 |
+| 基础 | [P2249 查找](https://www.luogu.com.cn/problem/P2249) | 第一个不小于目标的位置，检查末尾和相等条件 |
+| 应用 | [P2415 集合求和](https://www.luogu.com.cn/problem/P2415) | 从枚举子集转成计算每个元素的贡献 |
+| 应用 | [P1048 采药](https://www.luogu.com.cn/problem/P1048) | 容量倒序，一维数组保留上一轮数据 |
+| 八级样题 | [P10288 区间](https://www.luogu.com.cn/problem/P10288) | 多组数据、有序位置表和两次二分 |
+| 进阶 | [P1908 逆序对](https://www.luogu.com.cn/problem/P1908) | 合并有序段时批量计数，答案用 64 位整数 |
+| 拓展 | [AT_abc293_e Geometric Progression](https://www.luogu.com.cn/problem/AT_abc293_e) | 等比数列按长度翻倍，同时维护幂与和 |
 
 
 ## 九、自测与答案

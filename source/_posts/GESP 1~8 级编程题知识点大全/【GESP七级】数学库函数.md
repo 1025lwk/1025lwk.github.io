@@ -227,20 +227,13 @@ int main() {
 ## 六、洛谷分层练习
 | 层次 | 题目 | 课堂任务 |
 | --- | --- | --- |
-| 热身 | <!-- 这是一个链接，标题为：B2030 计算线段长度 -->
-[B2030 计算线段长度](https://www.luogu.com.cn/problem/B2030) | 用 `hypot` 和平方和开根号各写一次，核对输出格式 |
-| 热身 | <!-- 这是一个链接，标题为：P1888 三角函数 -->
-[P1888 三角函数](https://www.luogu.com.cn/problem/P1888) | 识别较小锐角的对边和斜边，按要求输出约分后的精确分数 |
-| 基础 | <!-- 这是一个链接，标题为：B2079 求出 e 的值 -->
-[B2079 求出 e 的值](https://www.luogu.com.cn/problem/B2079) | 按题意累加有限项，用 `exp(1.0)` 观察近似误差，不能直接用常数代替部分和 |
-| 核心 | <!-- 这是一个链接，标题为：AT_abc215_b log2(N) -->
-[AT_abc215_b log2(N)](https://www.luogu.com.cn/problem/AT_abc215_b) | 写出指数不等式，用整数方法核对二次幂前后的答案 |
-| 核心 | <!-- 这是一个链接，标题为：AT_abc259_b Counterclockwise Rotation -->
-[AT_abc259_b Counterclockwise Rotation](https://www.luogu.com.cn/problem/AT_abc259_b) | 练习角度转弧度、旋转方向和坐标更新 |
-| 拓展 | <!-- 这是一个链接，标题为：P1045 麦森数 -->
-[P1045 麦森数](https://www.luogu.com.cn/problem/P1045) | 本节只做第一问的位数计算。完整提交还需计算末 500 位 |
-| 拓展 | <!-- 这是一个链接，标题为：P16055 坐标变换（其二） -->
-[P16055 坐标变换（其二）](https://www.luogu.com.cn/problem/P16055) | 题目已给弧度。先做一次变换，再研究多次旋转与缩放的合并 |
+| 热身 | [B2030 计算线段长度](https://www.luogu.com.cn/problem/B2030) | 用 `hypot` 和平方和开根号各写一次，核对输出格式 |
+| 热身 | [P1888 三角函数](https://www.luogu.com.cn/problem/P1888) | 识别较小锐角的对边和斜边，按要求输出约分后的精确分数 |
+| 基础 | [B2079 求出 e 的值](https://www.luogu.com.cn/problem/B2079) | 按题意累加有限项，用 `exp(1.0)` 观察近似误差，不能直接用常数代替部分和 |
+| 核心 | [AT_abc215_b log2(N)](https://www.luogu.com.cn/problem/AT_abc215_b) | 写出指数不等式，用整数方法核对二次幂前后的答案 |
+| 核心 | [AT_abc259_b Counterclockwise Rotation](https://www.luogu.com.cn/problem/AT_abc259_b) | 练习角度转弧度、旋转方向和坐标更新 |
+| 拓展 | [P1045 麦森数](https://www.luogu.com.cn/problem/P1045) | 本节只做第一问的位数计算。完整提交还需计算末 500 位 |
+| 拓展 | [P16055 坐标变换（其二）](https://www.luogu.com.cn/problem/P16055) | 题目已给弧度。先做一次变换，再研究多次旋转与缩放的合并 |
 
 
 ---

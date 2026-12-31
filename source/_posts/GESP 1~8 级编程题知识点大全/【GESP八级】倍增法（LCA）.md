@@ -308,22 +308,14 @@ int main() {
 ## 七、洛谷练习索引
 | 层次 | 题目 | 对应方法 |
 | --- | --- | --- |
-| 基础 | <!-- 这是一个链接，标题为：P1226 快速幂 -->
-[P1226 快速幂](https://www.luogu.com.cn/problem/P1226) | 二进制拆指数，原题要求按指定格式输出整个等式 |
-| 基础 | <!-- 这是一个链接，标题为：AT_abc167_d Teleporter -->
-[AT_abc167_d Teleporter](https://www.luogu.com.cn/problem/AT_abc167_d) | 固定转移、超大步数，可与找环法对照 |
-| 八级真题 | <!-- 这是一个链接，标题为：P13019 树上旅行 -->
-[P13019 树上旅行](https://www.luogu.com.cn/problem/P13019) · 2025 年 6 月 | 分别构建父节点表与最小编号孩子表 |
-| 应用 | <!-- 这是一个链接，标题为：P1816 忠诚 -->
-[P1816 忠诚](https://www.luogu.com.cn/problem/P1816) | 把静态最大值改为最小值，注意输出在同一行 |
-| 应用 | <!-- 这是一个链接，标题为：P3865 ST 表与 RMQ -->
-[P3865 ST 表与 RMQ](https://www.luogu.com.cn/problem/P3865) | 长度翻倍，重叠覆盖区间最大值 |
-| 八级进阶 | <!-- 这是一个链接，标题为：P18515 环形灯带 -->
-[P18515 环形灯带](https://www.luogu.com.cn/problem/P18515) · 2026 年 12 月 | 用异或抵消推导翻倍后的转移 |
-| 拓展 | <!-- 这是一个链接，标题为：P3379 最近公共祖先 -->
-[P3379 最近公共祖先](https://www.luogu.com.cn/problem/P3379) | 对齐深度后同时上跳，根节点由输入指定 |
-| 拓展 | <!-- 这是一个链接，标题为：P1613 跑路 -->
-[P1613 跑路](https://www.luogu.com.cn/problem/P1613) | 一步有多个可能终点，记录可达关系并结合最少步数搜索 |
+| 基础 | [P1226 快速幂](https://www.luogu.com.cn/problem/P1226) | 二进制拆指数，原题要求按指定格式输出整个等式 |
+| 基础 | [AT_abc167_d Teleporter](https://www.luogu.com.cn/problem/AT_abc167_d) | 固定转移、超大步数，可与找环法对照 |
+| 八级真题 | [P13019 树上旅行](https://www.luogu.com.cn/problem/P13019) · 2025 年 6 月 | 分别构建父节点表与最小编号孩子表 |
+| 应用 | [P1816 忠诚](https://www.luogu.com.cn/problem/P1816) | 把静态最大值改为最小值，注意输出在同一行 |
+| 应用 | [P3865 ST 表与 RMQ](https://www.luogu.com.cn/problem/P3865) | 长度翻倍，重叠覆盖区间最大值 |
+| 八级进阶 | [P18515 环形灯带](https://www.luogu.com.cn/problem/P18515) · 2026 年 12 月 | 用异或抵消推导翻倍后的转移 |
+| 拓展 | [P3379 最近公共祖先](https://www.luogu.com.cn/problem/P3379) | 对齐深度后同时上跳，根节点由输入指定 |
+| 拓展 | [P1613 跑路](https://www.luogu.com.cn/problem/P1613) | 一步有多个可能终点，记录可达关系并结合最少步数搜索 |
 
 
 ## 八、自测与答案

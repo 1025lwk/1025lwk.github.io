@@ -195,16 +195,11 @@ while (!q.empty()) {
 ## 三、GESP 六级 BFS 真题汇总
 | 序号 | 题目名称 | 洛谷题号 | 考试时间 | 核心考点 | 建议难度 |
 | :---: | :--- | :---: | :--- | :--- | :---: |
-| 1 | 环线 | <!-- 这是一个链接，标题为：P11963 -->
-[P11963](https://www.luogu.com.cn/problem/P11963) | 2025.03 | BFS/DFS 求环、树上距离计算、邻接表建图 | ★★★☆☆ |
-| 2 | 闯关游戏 | <!-- 这是一个链接，标题为：P10108 -->
-[P10108](https://www.luogu.com.cn/problem/P10108) | 2023.12 | BFS/拓扑排序求最短通关路径 | ★★★☆☆ |
-| 3 | 工作沟通 | <!-- 这是一个链接，标题为：P10109 -->
-[P10109](https://www.luogu.com.cn/problem/P10109) | 2023.12 | 树结构、最近公共祖先（LCA）、BFS 求深度 | ★★★☆☆ |
-| 4 | 完全二叉树 | <!-- 这是一个链接，标题为：P15801 -->
-[P15801](https://www.luogu.com.cn/problem/P15801) | 2026.03 | BFS/DFS 判定完全二叉树、层序遍历、空节点处理 | ★★★☆☆ |
-| 5 | 树上漫步 | <!-- 这是一个链接，标题为：P11962 -->
-[P11962](https://www.luogu.com.cn/problem/P11962) | 2025.03 | BFS/DFS 求深度、奇偶性统计 | ★★☆☆☆ |
+| 1 | 环线 | [P11963](https://www.luogu.com.cn/problem/P11963) | 2025.03 | BFS/DFS 求环、树上距离计算、邻接表建图 | ★★★☆☆ |
+| 2 | 闯关游戏 | [P10108](https://www.luogu.com.cn/problem/P10108) | 2023.12 | BFS/拓扑排序求最短通关路径 | ★★★☆☆ |
+| 3 | 工作沟通 | [P10109](https://www.luogu.com.cn/problem/P10109) | 2023.12 | 树结构、最近公共祖先（LCA）、BFS 求深度 | ★★★☆☆ |
+| 4 | 完全二叉树 | [P15801](https://www.luogu.com.cn/problem/P15801) | 2026.03 | BFS/DFS 判定完全二叉树、层序遍历、空节点处理 | ★★★☆☆ |
+| 5 | 树上漫步 | [P11962](https://www.luogu.com.cn/problem/P11962) | 2025.03 | BFS/DFS 求深度、奇偶性统计 | ★★☆☆☆ |
 
 
 > **说明**：上表涵盖 GESP 六级近两年与 BFS 直接相关的 5 道真题。其中“闯关游戏”可用 BFS 求最短路径，“工作沟通”需要 BFS 计算深度辅助 LCA，“完全二叉树”可用 BFS 层序遍历判定，“树上漫步”用 BFS 求深度结合奇偶性分析，“环线”用 BFS/DFS 在树上查找环。
@@ -400,16 +395,11 @@ for (int i = 1; i <= n; i++) {
 ## 五、洛谷 GESP 六级 BFS 真题题单
 | 序号 | 题目名称 | 洛谷题号 | 练习目标 | 建议难度 |
 | :---: | :--- | :---: | :--- | :---: |
-| 1 | 树上漫步 | <!-- 这是一个链接，标题为：P11962 -->
-[P11962](https://www.luogu.com.cn/problem/P11962) | BFS 入门第一题，掌握邻接表建图 + 深度计算 | ★★☆☆☆ |
-| 2 | 闯关游戏 | <!-- 这是一个链接，标题为：P10108 -->
-[P10108](https://www.luogu.com.cn/problem/P10108) | BFS 求最少步数、转化为图论模型 | ★★★☆☆ |
-| 3 | 完全二叉树 | <!-- 这是一个链接，标题为：P15801 -->
-[P15801](https://www.luogu.com.cn/problem/P15801) | BFS/DFS 判定、层序遍历、DFS 后序回溯对比 | ★★★☆☆ |
-| 4 | 工作沟通 | <!-- 这是一个链接，标题为：P10109 -->
-[P10109](https://www.luogu.com.cn/problem/P10109) | 树结构 + BFS 求深度 + LCA | ★★★☆☆ |
-| 5 | 环线 | <!-- 这是一个链接，标题为：P11963 -->
-[P11963](https://www.luogu.com.cn/problem/P11963) | 基环树 + BFS/DFS 找环 + 树上距离 | ★★★☆☆ |
+| 1 | 树上漫步 | [P11962](https://www.luogu.com.cn/problem/P11962) | BFS 入门第一题，掌握邻接表建图 + 深度计算 | ★★☆☆☆ |
+| 2 | 闯关游戏 | [P10108](https://www.luogu.com.cn/problem/P10108) | BFS 求最少步数、转化为图论模型 | ★★★☆☆ |
+| 3 | 完全二叉树 | [P15801](https://www.luogu.com.cn/problem/P15801) | BFS/DFS 判定、层序遍历、DFS 后序回溯对比 | ★★★☆☆ |
+| 4 | 工作沟通 | [P10109](https://www.luogu.com.cn/problem/P10109) | 树结构 + BFS 求深度 + LCA | ★★★☆☆ |
+| 5 | 环线 | [P11963](https://www.luogu.com.cn/problem/P11963) | 基环树 + BFS/DFS 找环 + 树上距离 | ★★★☆☆ |
 
 
 ### 练习路线建议

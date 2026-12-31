@@ -343,22 +343,14 @@ P17016 中两站间仅当 $(x_i-x_j)^2+(y_i-y_j)^2\le L^2$ 时才可直连。目
 ## 八、洛谷练习索引
 | 层次 | 题目 | 对应方法 |
 | --- | --- | --- |
-| 模板 | <!-- 这是一个链接，标题为：P3366 最小生成树 -->
-[P3366 最小生成树](https://www.luogu.com.cn/problem/P3366) | 先用 Kruskal，对小图可与 Prim 互相核对 |
-| 模板 | <!-- 这是一个链接，标题为：B3647 Floyd -->
-[B3647 Floyd](https://www.luogu.com.cn/problem/B3647) | 无向连通图，处理重边，输出完整矩阵 |
-| 模板 | <!-- 这是一个链接，标题为：P4779 单源最短路径（标准版） -->
-[P4779 单源最短路径（标准版）](https://www.luogu.com.cn/problem/P4779) | 有向图，保留一条正向邻接记录 |
-| 八级真题 | <!-- 这是一个链接，标题为：P11966 上学 -->
-[P11966 上学](https://www.luogu.com.cn/problem/P11966) · 2025 年 3 月 | 共同终点转为共同起点 |
-| 八级真题 | <!-- 这是一个链接，标题为：P17016 线网建设 -->
-[P17016 线网建设](https://www.luogu.com.cn/problem/P17016) · 2026 年 6 月 | 距离阈值、不连通判定、实数总长 |
-| 应用 | <!-- 这是一个链接，标题为：P1265 公路修建 -->
-[P1265 公路修建](https://www.luogu.com.cn/problem/P1265) | 几何图按需算边，减少内存消耗 |
-| 应用 | <!-- 这是一个链接，标题为：P1629 邮递员送信 -->
-[P1629 邮递员送信](https://www.luogu.com.cn/problem/P1629) | 正图与反图各跑一次单源最短路 |
-| 拓展 | <!-- 这是一个链接，标题为：P1119 灾后重建 -->
-[P1119 灾后重建](https://www.luogu.com.cn/problem/P1119) | 按时间开放中间点，还要检验端点是否可用 |
+| 模板 | [P3366 最小生成树](https://www.luogu.com.cn/problem/P3366) | 先用 Kruskal，对小图可与 Prim 互相核对 |
+| 模板 | [B3647 Floyd](https://www.luogu.com.cn/problem/B3647) | 无向连通图，处理重边，输出完整矩阵 |
+| 模板 | [P4779 单源最短路径（标准版）](https://www.luogu.com.cn/problem/P4779) | 有向图，保留一条正向邻接记录 |
+| 八级真题 | [P11966 上学](https://www.luogu.com.cn/problem/P11966) · 2025 年 3 月 | 共同终点转为共同起点 |
+| 八级真题 | [P17016 线网建设](https://www.luogu.com.cn/problem/P17016) · 2026 年 6 月 | 距离阈值、不连通判定、实数总长 |
+| 应用 | [P1265 公路修建](https://www.luogu.com.cn/problem/P1265) | 几何图按需算边，减少内存消耗 |
+| 应用 | [P1629 邮递员送信](https://www.luogu.com.cn/problem/P1629) | 正图与反图各跑一次单源最短路 |
+| 拓展 | [P1119 灾后重建](https://www.luogu.com.cn/problem/P1119) | 按时间开放中间点，还要检验端点是否可用 |
 
 
 ## 九、自测与答案

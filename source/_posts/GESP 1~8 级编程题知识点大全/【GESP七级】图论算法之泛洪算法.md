@@ -381,18 +381,12 @@ int main() {
 ## 八、洛谷分层练习
 | 层次 | 题目 | 练习目标 |
 | --- | --- | --- |
-| 热身 | <!-- 这是一个链接，标题为：P1683 入门 -->
-[P1683 入门](https://www.luogu.com.cn/problem/P1683) | 指定起点的四方向可达面积。留意输入先给宽再给高，起点也计数 |
-| 基础 | <!-- 这是一个链接，标题为：P1451 求细胞数量 -->
-[P1451 求细胞数量](https://www.luogu.com.cn/problem/P1451) | 所有非零数字都代表有效格，不要求数字相同 |
-| 基础 | <!-- 这是一个链接，标题为：P1596 Lake Counting S -->
-[P1596 Lake Counting S](https://www.luogu.com.cn/problem/P1596) | 八方向水塘计数，核对字符与对角线 |
-| 核心 | <!-- 这是一个链接，标题为：P1162 填涂颜色 -->
-[P1162 填涂颜色](https://www.luogu.com.cn/problem/P1162) | 从外向内找未被封闭的空格 |
-| 进阶 | <!-- 这是一个链接，标题为：P1331 海战 -->
-[P1331 海战](https://www.luogu.com.cn/problem/P1331) | 记录每块最小、最大行列号，用外接矩形面积检验形状 |
-| 进阶 | <!-- 这是一个链接，标题为：P1141 01迷宫 -->
-[P1141 01迷宫](https://www.luogu.com.cn/problem/P1141) | 按相邻格数字不同建边，预处理多次询问。原题为正方形，首行只给边长和询问数 |
+| 热身 | [P1683 入门](https://www.luogu.com.cn/problem/P1683) | 指定起点的四方向可达面积。留意输入先给宽再给高，起点也计数 |
+| 基础 | [P1451 求细胞数量](https://www.luogu.com.cn/problem/P1451) | 所有非零数字都代表有效格，不要求数字相同 |
+| 基础 | [P1596 Lake Counting S](https://www.luogu.com.cn/problem/P1596) | 八方向水塘计数，核对字符与对角线 |
+| 核心 | [P1162 填涂颜色](https://www.luogu.com.cn/problem/P1162) | 从外向内找未被封闭的空格 |
+| 进阶 | [P1331 海战](https://www.luogu.com.cn/problem/P1331) | 记录每块最小、最大行列号，用外接矩形面积检验形状 |
+| 进阶 | [P1141 01迷宫](https://www.luogu.com.cn/problem/P1141) | 按相邻格数字不同建边，预处理多次询问。原题为正方形，首行只给边长和询问数 |
 
 
 ---
