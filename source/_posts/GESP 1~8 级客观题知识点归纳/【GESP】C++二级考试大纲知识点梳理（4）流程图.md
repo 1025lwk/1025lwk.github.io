@@ -76,9 +76,9 @@ GESP C++二级官方考试大纲中，共有9条考点，本文针对C++（4）�
 + 包含循环条件判断。
 + 循环体可以重复执行。
 
-以下是几种常见的循环结构的流程图示意，包括 `**while**`<strong>循环</strong>、`**do-while**`<strong>循环</strong> 和 `**for**`<strong>循环</strong>等
+以下是几种常见的循环结构的流程图示意，包括 <strong><code>while</code></strong><strong>循环</strong>、<strong><code>do-while</code></strong><strong>循环</strong> 和 <strong><code>for</code></strong><strong>循环</strong>等
 
-#### 1. `**while**`<strong>循环</strong>
+#### 1. <strong><code>while</code></strong><strong>循环</strong>
 `while` 循环首先判断条件是否满足，如果满足则执行循环体，否则跳出循环。
 
 <!-- 这是一张图片，ocr 内容为： -->
@@ -87,7 +87,7 @@ GESP C++二级官方考试大纲中，共有9条考点，本文针对C++（4）�
 + 在`while`循环中，判断条件位于循环开始之前。
 + 如果条件不满足，直接跳出循环。
 
-#### 2. `**do-while**`<strong>循环</strong>
+#### 2. <strong><code>do-while</code></strong><strong>循环</strong>
 `do-while` 循环与 `while` 循环的主要区别是，`do-while` 会先执行一次循环体，再判断条件。
 
 <!-- 这是一张图片，ocr 内容为： -->
@@ -98,7 +98,7 @@ GESP C++二级官方考试大纲中，共有9条考点，本文针对C++（4）�
 
 ---
 
-#### 3. `**for**`<strong>循环</strong>
+#### 3. <strong><code>for</code></strong><strong>循环</strong>
 `for` 循环通常用于已知循环次数的情况，通过初始化、条件判断和更新三个步骤来控制循环。
 
 <!-- 这是一张图片，ocr 内容为： -->

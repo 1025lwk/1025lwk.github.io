@@ -71,7 +71,7 @@ int arr[] = {10, 20, 30};  // 推导长度为3
 
 ---
 
-### ✅ 2. <strong>动态数组（运行时分配内存，使用</strong>`**new**`<strong>）</strong>
+### ✅ 2. <strong>动态数组（运行时分配内存，使用</strong><strong><code>new</code></strong><strong>）</strong>
 适用于程序运行过程中，数组长度需要根据用户输入或其他条件动态确定的场景。例如：
 
 + 用户输入一个数字 n，需要创建长度为 n 的数组
@@ -97,7 +97,7 @@ delete[] arr;              // 释放内存
 
 ---
 
-### ✅ 3. <strong>使用</strong>`**std::array**`<strong>（C++11）</strong>
+### ✅ 3. <strong>使用</strong><strong><code>std::array</code></strong><strong>（C++11）</strong>
 现代 C++ 推荐的固定长度数组类型，提供容器接口。
 
 ```cpp
@@ -112,7 +112,7 @@ arr[1] = 42;  // 访问第二个元素
 
 ---
 
-### ✅ 4. <strong>使用</strong>`**std::vector**`<strong>（动态长度数组）</strong>
+### ✅ 4. <strong>使用</strong><strong><code>std::vector</code></strong><strong>（动态长度数组）</strong>
 `std::vector` 是动态数组的首选方式。
 
 ```cpp

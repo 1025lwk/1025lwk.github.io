@@ -112,7 +112,7 @@ int main() {
 }
 ```
 
-    - **读文件 (输入)**：需要创建 `ifstream` 对象，并检查文件是否成功打开。
+- **读文件 (输入)**：需要创建 `ifstream` 对象，并检查文件是否成功打开。
 
 ```cpp
 #include <fstream>
@@ -139,6 +139,7 @@ int main() {
 + **真题示例1（判断题）** ："若有 `ofstream file("out.txt");` 和 `cout << "Hello";`，则 'Hello' 会被写入文件 out.txt。" 
 
 <details class="lake-collapse"><summary id="u34770ffa">答案：</summary><p id="uf199f17a" class="ne-p"><strong>错误。</strong> <code class="ne-code">cout</code> 是标准输出，并不会写入你创建的文件对象。</p></details>
+
 + **真题示例2**
 
 > **CSP-J 2021 年模拟题**：  
@@ -150,6 +151,7 @@ D. `freopen("log.txt", "r", stdin);`
 >
 
 <details class="lake-collapse"><summary id="u4e1089f2">答案：</summary><p id="ud424e2d6" class="ne-p"><strong>C</strong></p></details>
+
 ---
 
 ## 🛡️ 二、异常处理机制（try-catch）
@@ -230,6 +232,7 @@ int main() {
 >
 
 <details class="lake-collapse"><summary id="ufeed7eb1">答案 + 解析</summary><p id="u24c2a9ed" class="ne-p">✅ <strong>答案：C</strong></p><p id="u897a59a5" class="ne-p">📌 <strong>考点解析</strong>：</p><ul class="ne-ul"><li id="u0501af88" data-lake-index-type="0"><code class="ne-code">ifstream</code> 是输入文件流，用于<strong>读取</strong>文件，其对象<code class="ne-code">fin</code>搭配<code class="ne-code">&gt;&gt;</code>操作符，而不能用于写入。</li><li id="u8681f25d" data-lake-index-type="0"><strong>重定向</strong>是在程序运行时由操作系统完成的，与程序代码无关，因此即使在代码中混用<code class="ne-code">cout</code>，其输出也可能被重定向。</li></ul></details>
+
 **2. 文件流写入字节数计算** (GESP-C++四级专项练习)
 
 > 下面C++代码执行后生成的文件其字节数为（ ）。
@@ -256,6 +259,7 @@ for (int i = 1; i <= 10; i++) {
 >
 
 <details class="lake-collapse"><summary id="ufbd3aae6">答案 + 解析</summary><p id="u3d3a01ee" class="ne-p">✅ <strong>答案：B</strong></p><p id="ue4bfb9e3" class="ne-p">📌 <strong>考点解析</strong>：</p><ol class="ne-ol"><li id="u0a2cd3ad" data-lake-index-type="0"><code class="ne-code">fout &lt;&lt; x</code> 写入的是整数字符，<code class="ne-code">6</code> 占1字节。</li><li id="u52d32020" data-lake-index-type="0"><code class="ne-code">fout &lt;&lt; ch</code> 写入的是字符，<code class="ne-code">'A'</code> 占1字节。</li><li id="u7490143d" data-lake-index-type="0">循环中 <code class="ne-code">i</code> 从1到10，有8次输出字符 'A'（8字节）和2次输出数字 6（8字节），共10次输出，总字节数为 <code class="ne-code">8 + 8 = 16</code><strong>答案选B（16）;</strong><br />💥 <strong>在GESP考试中，此类题的字节数计算往往涉及到</strong><code class="ne-code">sizeof()</code><strong>运算符或不同类型数据的存储方式</strong>，需要特别留意题目具体要求的计算方式，建议复习“变量类型在内存中的大小”相关知识点。</li></ol></details>
+
 ### 判断题
 **3. 文件重定向与**`cout` (2023年9月GESP C++四级认证真题)
 
@@ -263,6 +267,7 @@ for (int i = 1; i <= 10; i++) {
 >
 
 <details class="lake-collapse"><summary id="uebf4be87">答案 + 解析</summary><p id="ue8c80a4a" class="ne-p">✅ <strong>答案：√</strong></p><p id="uadc37e94" class="ne-p">📌 <strong>考点解析</strong>：重定向是在运行程序时，通过命令行（如 <code class="ne-code">./program &gt; output.txt</code>）将原本输出到屏幕的<code class="ne-code">cout</code>内容转存到文件中，是记录程序运行日志的常用方法，且这种操作不受代码控制。</p></details>
+
 ## 🛡️ 二、异常处理机制 (Try-Catch-Throw)
 这部分主要考察对`try`、`catch`、`throw`三个关键字的理解、异常与编译错误的区别，以及异常传播机制。
 
@@ -278,6 +283,7 @@ for (int i = 1; i <= 10; i++) {
 >
 
 <details class="lake-collapse"><summary id="u5cf503fa">答案 + 解析</summary><p id="u51f9b778" class="ne-p">✅ <strong>答案：A</strong></p><p id="ud609cff9" class="ne-p">📌 <strong>考点解析</strong>：</p><ul class="ne-ul"><li id="u11b20bb1" data-lake-index-type="0"><strong>✅</strong><strong> A选项</strong>：一个<code class="ne-code">try</code>块可以后跟多个<code class="ne-code">catch</code>块，用于捕获不同类型的异常，这是<code class="ne-code">try-catch</code>结构的标准语法。</li><li id="u0af5e87f" data-lake-index-type="0"><strong>❌</strong><strong> B选项</strong>：如果<code class="ne-code">try</code>块抛出的异常类型没有被任何<code class="ne-code">catch</code>块捕获，程序会调用<code class="ne-code">std::terminate</code>而终止，而不是一定会进入某个<code class="ne-code">catch</code>子句。</li><li id="ufbb074f3" data-lake-index-type="0"><strong>❌</strong><strong> C选项</strong>：<code class="ne-code">try</code>块中即使没有可能抛出异常的代码，也不会产生编译错误。</li><li id="ud561dced" data-lake-index-type="0"><strong>❌</strong><strong> D选项</strong>：<code class="ne-code">catch</code>块执行完毕后，会继续执行<code class="ne-code">catch</code>块之后的代码，而<strong>不会</strong>重新执行<code class="ne-code">try</code>块。</li></ul></details>
+
 **5. 异常捕获的必然性** (GESP202412 四级 客观题)
 
 > 运行下面代码，将出现什么情况？（ ）
@@ -303,6 +309,7 @@ int main() {
 >
 
 <details class="lake-collapse"><summary id="udbd17d04">答案 + 解析</summary><p id="u488ee1a5" class="ne-p">✅ <strong>答案：B</strong></p><p id="u1fe54d74" class="ne-p">📌 <strong>考点解析</strong>：</p><ol class="ne-ol"><li id="ua612e57b" data-lake-index-type="0">代码抛出了一个字符串字面量 <code class="ne-code">&quot;Runtime error occurred&quot;</code>，其类型是 <code class="ne-code">const char*</code>。</li><li id="uc40e9c70" data-lake-index-type="0"><code class="ne-code">catch (int)</code> 捕获的是 <code class="ne-code">int</code> 类型，不匹配。</li><li id="uc65abc38" data-lake-index-type="0"><code class="ne-code">catch (...)</code> 是<strong>万能捕获</strong>，可以捕获任何未被其他<code class="ne-code">catch</code>捕获的异常，因此会输出 &quot;Caught an unknown exception&quot;。</li></ol></details>
+
 ### 判断题
 **6. 异常与编译错误的区别** (异常处理全解析：GESP C++四级必考考点精讲)
 
@@ -310,18 +317,21 @@ int main() {
 >
 
 <details class="lake-collapse"><summary id="ucab1e92d">答案 + 解析</summary><p id="u3c0b3fe3" class="ne-p">✅ <strong>答案：×</strong></p><p id="ua841b607" class="ne-p">📌 <strong>考点解析</strong>：变量未定义属于<strong>编译错误</strong>，会在编译阶段被编译器检查出来。<strong>异常处理机制</strong>只负责处理程序<strong>运行时</strong>发生的错误（如打开文件失败、除数为0），无法处理编译时错误。</p></details>
+
 **7. 异常捕获的类型匹配** (GESP-C++四级专项练习)
 
 > 在C++语言中 try 子句里抛出的结构体等类型的异常无法被 catch 捕获。
 >
 
 <details class="lake-collapse"><summary id="u7467c0c9">答案 + 解析</summary><p id="uf6b98df5" class="ne-p">✅ <strong>答案：×</strong></p><p id="ue35c356f" class="ne-p">📌 <strong>考点解析</strong>：C++异常处理机制支持<strong>任何类型</strong>的异常，包括基本类型、自定义类型、结构体、类对象等。</p></details>
+
 **8. 函数声明与**`try` (GESP202412 四级 客观题)
 
 > 在 C++ 中，如果一个函数可能抛出异常，那么必须在 try 子句里调用它。
 >
 
 <details class="lake-collapse"><summary id="u3afba71c">答案 + 解析</summary><p id="uf2447ca9" class="ne-p">✅ <strong>答案：×</strong></p><p id="ufcfa3510" class="ne-p">📌 <strong>考点解析</strong>：</p><ul class="ne-ul"><li id="u6c01d9ff" data-lake-index-type="0">如果函数可能抛出异常，可以在其定义中使用<code class="ne-code">throw</code>，但这<strong>不强制</strong>调用者必须用<code class="ne-code">try-catch</code>块包围它。</li><li id="u879e0d9a" data-lake-index-type="0">如果不使用<code class="ne-code">try-catch</code>块，一旦异常发生且未被捕获，程序将调用<code class="ne-code">std::terminate</code>函数而终止。</li><li id="u63cdc0bc" data-lake-index-type="0">因此，建议在调用可能抛出异常的函数时使用<code class="ne-code">try-catch</code>，但非语法强制。</li></ul></details>
+
 ---
 
 ### 💡 考试技巧与核心总结
@@ -333,4 +343,3 @@ int main() {
 + <strong>万能捕获</strong>`catch (...)`：必须放在所有`catch`块的最后，作为“保底”选项。
 
 ---
-

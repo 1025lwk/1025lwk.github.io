@@ -352,11 +352,11 @@ priority_queue<int, vector<int>, cmp> q;
 ## 一、STL工具在四级中的考查概况
 | STL工具 | 四级考查频率 | 典型应用 |
 | --- | --- | --- |
-| `**sort**` | ⭐⭐⭐⭐⭐ 最高频 | 自定义排序（结构体 + `cmp`<br/>）、区间排序 |
-| `**unique**` | ⭐⭐⭐ | 排序后去重，配合 `sort`<br/> 使用 |
-| `**priority_queue**` | ⭐⭐ | 贪心问题中动态取最值（如合并果子） |
-| `**vector**` | ⭐ | 动态数组，作为隐性工具配合使用 |
-| `**stack**` | ⭐ | 进制转换中的倒序输出、括号匹配等 |
+| <strong><code>sort</code></strong> | ⭐⭐⭐⭐⭐ 最高频 | 自定义排序（结构体 + `cmp`<br/>）、区间排序 |
+| <strong><code>unique</code></strong> | ⭐⭐⭐ | 排序后去重，配合 `sort`<br/> 使用 |
+| <strong><code>priority_queue</code></strong> | ⭐⭐ | 贪心问题中动态取最值（如合并果子） |
+| <strong><code>vector</code></strong> | ⭐ | 动态数组，作为隐性工具配合使用 |
+| <strong><code>stack</code></strong> | ⭐ | 进制转换中的倒序输出、括号匹配等 |
 
 
 ## 二、GESP四级 STL 工具应用真题汇总

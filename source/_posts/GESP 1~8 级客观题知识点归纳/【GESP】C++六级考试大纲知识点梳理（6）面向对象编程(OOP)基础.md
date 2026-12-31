@@ -192,12 +192,12 @@ class 子类名 : 访问修饰符 父类名 {
 ```
 
 
-+ `**子类名**`：正在定义的新的类。
-+ `**访问修饰符**`：指定继承方式，可以是 `public`、`protected` 或 `private`。
-    - `**public**`** ****继承 (最常用)**：父类的 `public` 成员在子类中依然是 `public`；父类的 `protected` 成员在子类中依然是 `protected`。父类的 `private` 成员子类不能直接访问。
-    - `**protected**`** ****继承**：父类的 `public` 和 `protected` 成员在子类中都变为 `protected`。
-    - `**private**`** ****继承**：父类的 `public` 和 `protected` 成员在子类中都变为 `private`。
-+ `**父类名**`：被继承的那个类。
++ <strong><code>子类名</code></strong>：正在定义的新的类。
++ <strong><code>访问修饰符</code></strong>：指定继承方式，可以是 `public`、`protected` 或 `private`。
+    - <strong><code>public</code> 继承 (最常用)</strong>：父类的 `public` 成员在子类中依然是 `public`；父类的 `protected` 成员在子类中依然是 `protected`。父类的 `private` 成员子类不能直接访问。
+    - <strong><code>protected</code> 继承</strong>：父类的 `public` 和 `protected` 成员在子类中都变为 `protected`。
+    - <strong><code>private</code> 继承</strong>：父类的 `public` 和 `protected` 成员在子类中都变为 `private`。
++ <strong><code>父类名</code></strong>：被继承的那个类。
 
 简单来说，考试中我们通常使用 `public` 继承，它表示“儿子”完全公开地继承“爸爸”的衣钵，该公开的还是公开，该保护的还是保护。
 
@@ -338,8 +338,8 @@ int main() {
 
 | 特性 | `struct`<br/> (结构体) | `class`<br/> (类) |
 | :--- | :--- | :--- |
-| <strong>成员默认权限</strong> | `**public**`<br/><strong>(公有)</strong> | `**private**`<br/><strong>(私有)</strong> |
-| <strong>继承默认权限</strong> | `**public**`<br/><strong>(公有继承)</strong> | `**private**`<br/><strong>(私有继承)</strong> |
+| <strong>成员默认权限</strong> | <strong><code>public</code></strong><br/><strong>(公有)</strong> | <strong><code>private</code></strong><br/><strong>(私有)</strong> |
+| <strong>继承默认权限</strong> | <strong><code>public</code></strong><br/><strong>(公有继承)</strong> | <strong><code>private</code></strong><br/><strong>(私有继承)</strong> |
 
 
 **代码对比：**
@@ -378,12 +378,12 @@ C++ 被设计为 C 语言的超集。
 ### 3. 我们该如何选择？（最佳实践）
 虽然你可以在 `struct` 里写复杂的逻辑，也可以在 `class` 里全写 `public`，但为了代码的可读性和规范性，业界通常遵循以下约定：
 
-#### <strong>使用</strong>`**struct**`<strong>的场景</strong>
+#### <strong>使用</strong><strong><code>struct</code></strong><strong>的场景</strong>
 + **纯数据集合 (POD - Plain Old Data)**：仅仅是为了把几个数据捆绑在一起，不包含复杂的逻辑或私有变量。
 + 例如：二维坐标点 `Point { int x; int y; }`，颜色 `Color { int r; int g; int b; }`。
 + **作为“大号”参数包**：函数参数太多时，打包成一个 struct 传递。
 
-#### <strong>使用</strong>`**class**`<strong>的场景</strong>
+#### <strong>使用</strong><strong><code>class</code></strong><strong>的场景</strong>
 + **真正的“对象”**：包含数据（属性）和行为（方法）。
 + **需要封装**：有私有成员，不希望外部直接修改内部数据（例如学生的分数不能随意被随意改为负数，需要通过函数修改）。
 + **涉及继承和多态**：构建复杂的类层次结构。

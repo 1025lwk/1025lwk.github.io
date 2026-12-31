@@ -66,9 +66,9 @@ GESP C++六级官方考试大纲中，第`3`条考点要求掌握两种具体的
 
 **正确理解方法**：
 
-+ <strong>格雷码</strong>`**011**`<strong>本身没有直接的十进制含义。</strong>
++ <strong>格雷码</strong><strong><code>011</code></strong><strong>本身没有直接的十进制含义。</strong>
 + **它代表的十进制值**，需要通过**将其转换回普通二进制码**才能知道。
-+ <strong>在我们的对比示例表格中，你可以看到</strong>`**011**`<strong>对应的十进制值是</strong>`**2**`<strong>。这是因为</strong>`**011**`<strong>转换回普通二进制是</strong>`**010**`<strong>，而</strong>`**010**`<strong>就是十进制的</strong>`**2**`<strong>。</strong>
++ <strong>在我们的对比示例表格中，你可以看到</strong><strong><code>011</code></strong><strong>对应的十进制值是</strong><strong><code>2</code></strong><strong>。这是因为</strong><strong><code>011</code></strong><strong>转换回普通二进制是</strong><strong><code>010</code></strong><strong>，而</strong><strong><code>010</code></strong><strong>就是十进制的</strong><strong><code>2</code></strong><strong>。</strong>
 
 ### 2.2 为什么需要格雷码？
 格雷码最早由贝尔实验室的弗兰克·格雷（Frank Gray）在1940年代提出，格雷码的主要优势在于它的“一位变化”特性，这使得它在**物理世界中进行状态编码时**非常有用，尤其是在：
@@ -219,7 +219,7 @@ $ 𝐺=𝐵⊕(𝐵>>1) $
 + **不同** → 记为 **1**
 + **相同** → 记为 **0** _(注：最高位的左边没有数，我们默认它是 0)_
 
-<strong>2. 手动推导实例 (以 二进制</strong>`**1100**`<strong>为例)</strong>
+<strong>2. 手动推导实例 (以 二进制</strong><strong><code>1100</code></strong><strong>为例)</strong>
 
 我们不需要任何公式，只用上面的逻辑，就能推导出它的格雷码：
 
@@ -240,7 +240,7 @@ $ 𝐺=𝐵⊕(𝐵>>1) $
     - 它左边(第1位)也是 `0`。
     - **一样** → 格雷码记 **0**。
 
-**结果**：拼起来就是 `**1010**`。
+**结果**：拼起来就是 <strong><code>1010</code></strong>。
 
 **3. 如何把逻辑变成算法？**
 
@@ -263,7 +263,7 @@ unsigned long long binaryToGray(unsigned long long n) {
 
 **图解演示**：
 
-<strong>例1：将十进制 6 (二进制</strong>`**110**`<strong>) 转为格雷码</strong>
+<strong>例1：将十进制 6 (二进制</strong><strong><code>110</code></strong><strong>) 转为格雷码</strong>
 
 1. **写出二进制**：`1 1 0`
 2. **右移一位**： `0 1 1` (最高位补0)
@@ -280,7 +280,7 @@ unsigned long long binaryToGray(unsigned long long n) {
 ```
 
 
-<strong>例2：将十进制 7 (二进制</strong>`**111**`<strong>) 转为格雷码</strong>
+<strong>例2：将十进制 7 (二进制</strong><strong><code>111</code></strong><strong>) 转为格雷码</strong>
 
 ```plain
 1 1 1
@@ -308,7 +308,7 @@ unsigned long long binaryToGray(unsigned long long n) {
 + **格雷码是 0** → 表示“与左边相同” → **照抄左边**刚刚算出来的二进制位。
 + **格雷码是 1** → 表示“与左边不同” → **翻转左边**刚刚算出来的二进制位。
 
-<strong>图解实例：将格雷码</strong>`**1010**`<strong>还原为二进制</strong>
+<strong>图解实例：将格雷码</strong><strong><code>1010</code></strong><strong>还原为二进制</strong>
 
 + **第3位 (最高位)**：
     - 格雷码是 `1`。
@@ -333,8 +333,8 @@ unsigned long long binaryToGray(unsigned long long n) {
 
 #### 代码实现
 1. **数学推导 (剥洋葱法)**：
-    - 根据手动逻辑：**当前二进制**** ****𝐵****𝑖**** ****= 左边二进制**** ****𝐵****𝑖****+****1**** ****⊕**** ****当前格雷码**** ****𝐺****𝑖**。 _(异或 0 = 保持原值，异或 1 = 翻转，完全符合手动规则)_
-    - 那 **左边二进制** 𝐵𝑖+1 是哪来的？它又是 **更左边二进制**** ****𝐵****𝑖****+****2**** ****⊕**** ****𝐺****𝑖****+****1**。
+    - 根据手动逻辑：<strong>当前二进制 $ B_i $ = 左边二进制 $ B_{i+1} $ ⊕ 当前格雷码 $ G_i $</strong>。 _(异或 0 = 保持原值，异或 1 = 翻转，完全符合手动规则)_
+    - 那 **左边二进制** $ B_{i+1} $ 是哪来的？它又是 <strong>更左边二进制 $ B_{i+2} \oplus G_{i+1} $</strong>。
     - 一层层剥开，最终你会发现： 𝐵 ∗𝑖 =𝐺𝑖 ⊕𝐺 ∗𝑖+1 ⊕𝐺 ∗𝑖+2 ⊕⋯ ⊕𝐺 ∗最⁢高⁢位
     - **结论**：**某一位的二进制值，实际上等于该位及左边所有位格雷码的“异或和”。**
 2. **代码示例**：

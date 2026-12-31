@@ -124,6 +124,7 @@ C. 树中任意两个节点之间至少存在两条不同的路径
 D. 树中不可能存在度为 $ 2 $ 的节点
 
 <details class="lake-collapse"><summary id="ub4a277ab">答案</summary><p id="u7f57f0e0" class="ne-p"><strong>答案</strong>：B</p><p id="uda140641" class="ne-p"><strong>解析</strong>：树的基本性质之一是“<img src="/images/yuque/gesp-programming/5b22ebd49ff3.svg"> 个节点的树一定有 <img src="/images/yuque/gesp-programming/49db97722479.svg"> 条边”，这是树的定义决定的。A错误——只有叶子节点的度为0，但并非所有树都一定有叶子？实际上非空树一定有叶子节点，但若 <img src="/images/yuque/gesp-programming/9ba57e775881.svg">，根节点同时是叶子，度为0，A在非空树下是对的？严格来说，<img src="/images/yuque/gesp-programming/e85b32180db7.svg"> 时叶子节点一定存在，A也正确，但B是树最核心的性质。C错误——树中任意两点之间路径<strong>唯一</strong>。D错误——树中完全可以存在度为2的节点（如二叉树中的非叶子节点）。</p></details>
+
 ### 第2题（完全二叉树的数组存储）
 一棵完全二叉树用数组从下标 $ 1 $ 开始存储，若某个节点的下标为 $ i $，则其父节点的下标为（ ），左孩子的下标为（ ）。
 
@@ -133,6 +134,7 @@ C. $ i-1 $，$ i+1 $
 D. $ \lfloor i/2 \rfloor $，$ 2i+1 $
 
 <details class="lake-collapse"><summary id="ue3563cb3">答案</summary><p id="u582e7ba6" class="ne-p"><strong>答案</strong>：B</p><p id="u5b566708" class="ne-p"><strong>解析</strong>：完全二叉树从下标 <img src="/images/yuque/gesp-programming/62319579e280.svg"> 开始存储时：父节点为 <img src="/images/yuque/gesp-programming/f0f39e4d5137.svg">，左孩子为 <img src="/images/yuque/gesp-programming/a3ab4693f5a7.svg">，右孩子为 <img src="/images/yuque/gesp-programming/96f646d53e9b.svg">。A缺少向下取整符号，对于奇数下标不准确；D中左孩子公式写反了（那是下标从 <img src="/images/yuque/gesp-programming/b1aa5eb36dc7.svg"> 开始的情况）。</p></details>
+
 ### 第3题（二叉搜索树的性质）
 对一棵二叉搜索树（BST）进行中序遍历，得到的结果是（ ）
 
@@ -142,6 +144,7 @@ C. 先序序列
 D. 后序序列
 
 <details class="lake-collapse"><summary id="u79387ee5">答案</summary><p id="u551988ad" class="ne-p"><strong>答案</strong>：B</p><p id="ub3aa6710" class="ne-p"><strong>解析</strong>：BST的性质是“左小右大”，即左子树所有节点值 &lt; 根节点值 &lt; 右子树所有节点值。中序遍历的顺序是“左 → 根 → 右”，恰好按照从小到大的顺序访问所有节点，因此得到<strong>升序序列</strong>。这是BST最重要的性质，也是六级客观题的高频考点。</p></details>
+
 ### 第4题（遍历方式辨析）
 若需要“先处理完左右子树的所有信息，再汇总到父节点”，最适合采用的遍历方式是（ ）
 
@@ -151,6 +154,7 @@ C. 后序遍历
 D. 层序遍历
 
 <details class="lake-collapse"><summary id="u4a2bd307">答案</summary><p id="u399bffe1" class="ne-p"><strong>答案</strong>：C</p><p id="u8403ae1c" class="ne-p"><strong>解析</strong>：后序遍历的顺序是“左 → 右 → 根”，即<strong>先遍历左右子树，最后访问根节点</strong>。这种“孩子先算完，父节点再汇总”的模式非常适合<strong>子树信息合并</strong>（如树形DP、求树的高度、统计子树大小等）。前序遍历是“先根后孩子”，中序遍历是按序输出，层序遍历是按层处理，都不符合“先孩子后父亲”的需求。</p></details>
+
 ### 第5题（根据遍历序列还原二叉树）
 已知某二叉树的前序遍历序列为 `ABDECFG`，中序遍历序列为 `DBEAFCG`，则该二叉树的根节点是（ ），左子树包含的节点是（ ）
 
@@ -160,6 +164,7 @@ C. A，DBEA
 D. B，DBEA
 
 <details class="lake-collapse"><summary id="u667e87d2">答案</summary><p id="u9261f075" class="ne-p"><strong>答案</strong>：A</p><p id="uec57a4bd" class="ne-p"><strong>解析</strong>：前序遍历的第一个节点一定是<strong>根节点</strong>，因此根节点为 A。在中序遍历序列中，根节点 A 的左边是 <code class="ne-code">DBE</code>，这就是左子树的所有节点；右边是 <code class="ne-code">FCG</code>，是右子树的所有节点。本题中左子树根节点为 B（由前序第二个节点确定），其左右孩子为 D 和 E，但本题只问左子树包含的节点，答案为 <code class="ne-code">DBE</code>。</p></details>
+
 ### 第6题（树的深度与递归）
 已知一棵树的深度定义为从根节点到叶子节点的最大路径长度（根深度为1）。若该树每个非叶子节点都有2个子节点，深度为 $ k $，则该树至少有多少个节点？
 
@@ -169,6 +174,7 @@ C. $ k $
 D. $ 2k $
 
 <details class="lake-collapse"><summary id="uec31f6af">答案</summary><p id="ud7818270" class="ne-p"><strong>答案</strong>：A</p><p id="ua4264299" class="ne-p"><strong>解析</strong>：每个非叶子节点有2个子节点，要使节点数最少，路径应尽可能“单薄”——即每个父节点只保留一个孩子延续到下一层，另一个孩子直接作为叶子节点。这样每增加一层只增加1个节点（延续路径的节点），加上每层还有一个“备用”叶子节点。深度为 <img src="/images/yuque/gesp-programming/5f91a8a15d05.svg"> 时，最少节点数为 <img src="/images/yuque/gesp-programming/c7dafb71c4b2.svg">。如果要求每层都铺满，才是 <img src="/images/yuque/gesp-programming/4e3fccb85985.svg">（满二叉树），但题问“至少”，所以选A。</p></details>
+
 ---
 
 ## 四、树的存储方式
